@@ -1,0 +1,32 @@
+JOB 3596099 start 2026-11-19T19:16:40Z host c301-002.ls6.tacc.utexas.edu
+== 2026-11-19T19:16:40Z c301-002.ls6.tacc.utexas.edu job 3596099
+== cat /sys/class/powercap/intel-rapl:0/energy_uj
+14760499879
+== nvidia-smi
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-6bb2536d-5714-6221-78d1-2d47b24a93b0)
+GPU 1: NVIDIA A100-PCIE-40GB (UUID: GPU-f16cb56f-aaa7-fa33-ecca-fed0c2b1c2b5)
+GPU 2: NVIDIA A100-PCIE-40GB (UUID: GPU-ddd9cd58-554e-7987-93ff-b66ca982d2de)
+index, clocks.max.sm [MHz], power.limit [W], temperature.gpu
+0, 1410 MHz, 250.00 W, 30
+1, 1410 MHz, 250.00 W, 30
+2, 1410 MHz, 250.00 W, 30
+== 10 s power log lines: 247
+SPLIT s0_compute_large_r01 exit=0 211622 ms SPLIT {"what": "compute", "size": "large", "params": 705133568, "tokens_per_step": 1024, "fwd_bwd_s_mean": 0.056503847503336146, "fwd_bwd_s_min": 0.05642142199212685, "adamw_third_shard_s_mean": 0.02288761199451983, "compute_per_step_s": 0.07939145949785598, "peak_alloc_gib_fwd_bwd": 2.6950440406799
+SPLIT s0_coll_large_SYS_r01 exit=0 59313 ms SPLIT {"what": "coll", "size": "large", "world": 3, "block_params": 28331520, "root_params": 25177088, "layers": 24, "results": [{"label": "probe_repeat_1.4GB_bf16", "op": "all_reduce", "dtype": "torch.bfloat16", "bytes": 1410000000, "seconds": 0.12849272397579625, "busbw_GBps": 14.631178652217923},
+RUN g0_smoke_large_fsdp2_3g_SYS_prof_r01 exit=0 57244 ms {"run_id": "g0_smoke_large_fsdp2_3g_SYS_prof_r01", "status": "C", "steady_tok_s": 17276.835272506873, "peak_alloc_gib": 7.62, "failure": ""}
+SPLIT s1_compute_xl_r01 exit=0 57377 ms SPLIT {"what": "compute", "size": "xl", "params": 2559603712, "tokens_per_step": 1024, "fwd_bwd_s_mean": 0.10831839265301824, "fwd_bwd_s_min": 0.10743113397620618, "adamw_third_shard_s_mean": 0.05843399329751264, "compute_per_step_s": 0.16675238595053088, "peak_alloc_gib_fwd_bwd": 9.636829376220703,
+SPLIT s1_compute_xl_r02 exit=0 63595 ms SPLIT {"what": "compute", "size": "xl", "params": 2559603712, "tokens_per_step": 1024, "fwd_bwd_s_mean": 0.10840257283998653, "fwd_bwd_s_min": 0.1069485240150243, "adamw_third_shard_s_mean": 0.058750524400966245, "compute_per_step_s": 0.16715309724095279, "peak_alloc_gib_fwd_bwd": 9.636829376220703,
+SPLIT s1_compute_xl_r03 exit=0 52995 ms SPLIT {"what": "compute", "size": "xl", "params": 2559603712, "tokens_per_step": 1024, "fwd_bwd_s_mean": 0.10843396304408089, "fwd_bwd_s_min": 0.10689277900382876, "adamw_third_shard_s_mean": 0.05835868050344288, "compute_per_step_s": 0.16679264354752377, "peak_alloc_gib_fwd_bwd": 9.636829376220703,
+SPLIT s2_coll_xl_SYS_r01 exit=0 45396 ms SPLIT {"what": "coll", "size": "xl", "world": 3, "block_params": 78676480, "root_params": 41956352, "layers": 32, "results": [{"label": "probe_repeat_1.4GB_bf16", "op": "all_reduce", "dtype": "torch.bfloat16", "bytes": 1410000000, "seconds": 0.12681663769762963, "busbw_GBps": 14.824553261556309}, {"
+SPLIT s2_coll_xl_default_r01 exit=0 148347 ms SPLIT {"what": "coll", "size": "xl", "world": 3, "block_params": 78676480, "root_params": 41956352, "layers": 32, "results": [{"label": "probe_repeat_1.4GB_bf16", "op": "all_reduce", "dtype": "torch.bfloat16", "bytes": 1410000000, "seconds": 1.930551287799608, "busbw_GBps": 0.9738151023911802}, {"la
+SPLIT s2_coll_xl_SYS_r02 exit=0 68986 ms SPLIT {"what": "coll", "size": "xl", "world": 3, "block_params": 78676480, "root_params": 41956352, "layers": 32, "results": [{"label": "probe_repeat_1.4GB_bf16", "op": "all_reduce", "dtype": "torch.bfloat16", "bytes": 1410000000, "seconds": 0.12710301189799794, "busbw_GBps": 14.791152246720385}, {"
+SPLIT s2_coll_xl_default_r02 exit=0 132081 ms SPLIT {"what": "coll", "size": "xl", "world": 3, "block_params": 78676480, "root_params": 41956352, "layers": 32, "results": [{"label": "probe_repeat_1.4GB_bf16", "op": "all_reduce", "dtype": "torch.bfloat16", "bytes": 1410000000, "seconds": 1.5737795706023463, "busbw_GBps": 1.1945764420365754}, {"l
+RUN g3_xl_fsdp2_3g_SYS_long_r01 exit=0 484286 ms {"run_id": "g3_xl_fsdp2_3g_SYS_long_r01", "status": "C", "steady_tok_s": 1109.6855657611627, "peak_alloc_gib": 13.58, "failure": ""}
+RUN g3_xl_fsdp2_3g_SYS_long_r02 exit=0 570877 ms {"run_id": "g3_xl_fsdp2_3g_SYS_long_r02", "status": "C", "steady_tok_s": 1071.972878361814, "peak_alloc_gib": 13.58, "failure": ""}
+RUN g3_xl_fsdp2_3g_SYS_long_r03 exit=0 533739 ms {"run_id": "g3_xl_fsdp2_3g_SYS_long_r03", "status": "C", "steady_tok_s": 1186.6563461749593, "peak_alloc_gib": 13.58, "failure": ""}
+RUN g3_xl_fsdp2_3g_SYS_long_r04 exit=0 501208 ms {"run_id": "g3_xl_fsdp2_3g_SYS_long_r04", "status": "C", "steady_tok_s": 1195.5837206342308, "peak_alloc_gib": 13.58, "failure": ""}
+RUN g3_xl_fsdp2_3g_SYS_long_r05 exit=0 475991 ms {"run_id": "g3_xl_fsdp2_3g_SYS_long_r05", "status": "C", "steady_tok_s": 1260.8488460012093, "peak_alloc_gib": 13.58, "failure": ""}
+RUN g2_xl_fsdp2_3g_SYS_prof_r01 exit=0 188684 ms {"run_id": "g2_xl_fsdp2_3g_SYS_prof_r01", "status": "C", "steady_tok_s": 1176.8321416437677, "peak_alloc_gib": 13.58, "failure": ""}
+RUN g2_xl_fsdp2_3g_SYS_prof_r02 exit=0 145334 ms {"run_id": "g2_xl_fsdp2_3g_SYS_prof_r02", "status": "C", "steady_tok_s": 1170.5333662016199, "peak_alloc_gib": 13.58, "failure": ""}
+RUN g2_xl_fsdp2_3g_SYS_prof_r03 exit=0 140747 ms {"run_id": "g2_xl_fsdp2_3g_SYS_prof_r03", "status": "C", "steady_tok_s": 1317.6925740759773, "peak_alloc_gib": 13.58, "failure": ""}
+ALL DONE 2026-11-19T20:22:46Z runs=9 splits=9

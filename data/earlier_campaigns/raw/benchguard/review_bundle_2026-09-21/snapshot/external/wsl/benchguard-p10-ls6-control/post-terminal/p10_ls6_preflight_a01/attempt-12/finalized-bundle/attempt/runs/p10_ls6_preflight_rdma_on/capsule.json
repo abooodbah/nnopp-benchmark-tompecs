@@ -1,0 +1,1951 @@
+{
+  "identity": {
+    "allocation_id": "3418932",
+    "archive": "live",
+    "capsule_id": "bg-0b489ac7a25e3ae0c7ae",
+    "config_id": "p10_ls6_preflight_rdma_on",
+    "execution_path": "live/p10_ls6_preflight_rdma_on/attempt-12",
+    "hostnames": [
+      "c301-003",
+      "c301-004"
+    ],
+    "repeat_id": "attempt-12",
+    "timestamp": "2026-09-06T10:15:11.912456Z"
+  },
+  "integrity": {
+    "artifacts": [
+      {
+        "path": "bound/referenced_artifact/compute_environment.json",
+        "role": "referenced_artifact",
+        "sha256": "6e9fcaa419867d2aa96d8ee5aea2129f8d299d8c70d94f743d93ea51626cf546",
+        "size_bytes": 5697
+      },
+      {
+        "path": "bound/referenced_artifact/expected_hosts.json",
+        "role": "referenced_artifact",
+        "sha256": "e3687392fe226880a3f32752d95391ff4a98eb095823925d4ea80244cb02dadf",
+        "size_bytes": 2041
+      },
+      {
+        "path": "bound/referenced_artifact/p10_ls6_environment_login_profile_v2_2026-09-03.json",
+        "role": "referenced_artifact",
+        "sha256": "c4eedb93a542ce9a5f709dbd1eb2c51abc1d97b6efa9108f8c076dc6806ea26c",
+        "size_bytes": 5401
+      },
+      {
+        "path": "bound/referenced_artifact/p10_ls6_source_manifest.sha256",
+        "role": "referenced_artifact",
+        "sha256": "5a2637a24192d922a2e72f1e3c6a6342953c797e0ff7c6fa2b6ebc4a87cba2a9",
+        "size_bytes": 9215
+      },
+      {
+        "path": "bound/referenced_artifact/p10_ls6_stage_record.json",
+        "role": "referenced_artifact",
+        "sha256": "e9322eaedb33b0924d362237b812101120014f2b733b9a7b3f8e0fc70d4f0542",
+        "size_bytes": 837
+      },
+      {
+        "path": "bound/requested_configuration/p10_ls6_preflight_rdma_on.json",
+        "role": "requested_configuration",
+        "sha256": "bb3b30bcb8499bd84c2e945abf6d5b1d3891774cb29597f9d5fdf217bd0a622c",
+        "size_bytes": 7920
+      },
+      {
+        "path": "execution/collector/power_samples_rank_zero_node.csv",
+        "role": "referenced_artifact",
+        "sha256": "bf08b53676a6fc924bcbf97387fbc030ab83933dea0abb2f490ba08f59d0d70d",
+        "size_bytes": 477
+      },
+      {
+        "path": "execution/hardware_inventory.json",
+        "role": "referenced_artifact",
+        "sha256": "2a02bf45f00c42f50e6b96f8ef21593f2155b9319b6d4bdfd63a9f36d28fc9fe",
+        "size_bytes": 3703
+      },
+      {
+        "path": "execution/harness_result.json",
+        "role": "referenced_artifact",
+        "sha256": "741a4c6ecf354ea0b92f28d7427215fc00d394856c9eaa9e39628d704bfce5e8",
+        "size_bytes": 393
+      },
+      {
+        "path": "execution/nccl_logs/node-00000.log",
+        "role": "referenced_artifact",
+        "sha256": "32bdcc9e588c88970957d66704fb51db4de850d957cce38becd78ce5389b1ebf",
+        "size_bytes": 19368
+      },
+      {
+        "path": "execution/nccl_logs/node-00001.log",
+        "role": "referenced_artifact",
+        "sha256": "68eda0302e63b589a4149d743a1a7407db6b3ce39f882c249d69f0fb11990f2b",
+        "size_bytes": 19476
+      },
+      {
+        "path": "execution/nccl_raw_logs.tar",
+        "role": "referenced_artifact",
+        "sha256": "916104088e635b0fd5510aded7b622d6d89e6ed4f3ef086a61b4e3de2adbc378",
+        "size_bytes": 51200
+      },
+      {
+        "path": "execution/nccl_raw_logs_manifest.json",
+        "role": "referenced_artifact",
+        "sha256": "abf71d2eb05fc13c97388856af5a11fab650b6d573926ca327a2eaf9b33e18dd",
+        "size_bytes": 1229
+      },
+      {
+        "path": "execution/node_launch_records/pre-node-00000.json",
+        "role": "referenced_artifact",
+        "sha256": "fde414b86c6cdac9681acafda290f305e8d9ab8dd8e4879771fa5fb36d35e676",
+        "size_bytes": 2222
+      },
+      {
+        "path": "execution/node_launch_records/pre-node-00001.json",
+        "role": "referenced_artifact",
+        "sha256": "de9c4364880031051682216aba426925eb467cdb3d21927ac343be7b5899eb2b",
+        "size_bytes": 2222
+      },
+      {
+        "path": "execution/node_launch_records/terminal-node-00000.json",
+        "role": "referenced_artifact",
+        "sha256": "e4ad72d9b4352bd8414982bda00a499518303b74ef07fe2aaea959d4e157a34d",
+        "size_bytes": 2817
+      },
+      {
+        "path": "execution/node_launch_records/terminal-node-00001.json",
+        "role": "referenced_artifact",
+        "sha256": "f699fc782272c0d84a5bdf7af5650b4834f2a6a9da91b3688a2738429d824cb1",
+        "size_bytes": 2820
+      },
+      {
+        "path": "execution/post_run_manifest.json",
+        "role": "referenced_artifact",
+        "sha256": "a0d939f56d709df20ee7f674d0ab2a86e8592b2efc9f0bf8a3b607381434f17c",
+        "size_bytes": 13505
+      },
+      {
+        "path": "execution/rank_metrics/rank-00000.json",
+        "role": "referenced_artifact",
+        "sha256": "993093f2c65e94825ab9a458fdb490261cbe08cd4f869cd6dc43eb4f77937f62",
+        "size_bytes": 3667
+      },
+      {
+        "path": "execution/rank_metrics/rank-00001.json",
+        "role": "referenced_artifact",
+        "sha256": "49f57fb0a9041e5e709de28cbcdebbaa62dd86065640221d3a1cdf78802dab42",
+        "size_bytes": 3665
+      },
+      {
+        "path": "execution/rank_metrics/rank-00002.json",
+        "role": "referenced_artifact",
+        "sha256": "4b54a6a6728cdf1a2a3d1cce33c294c9735354a329b469e152b89f025abf8f3c",
+        "size_bytes": 3664
+      },
+      {
+        "path": "execution/rank_metrics/rank-00003.json",
+        "role": "referenced_artifact",
+        "sha256": "5da249636ce715499038a16bc3c940bd11afb7139559072d9d3b8894f2b1bf63",
+        "size_bytes": 3661
+      },
+      {
+        "path": "execution/rank_metrics/rank-00004.json",
+        "role": "referenced_artifact",
+        "sha256": "9858f43628f139e4af834e225deafe6f8008e69dfcc7cf60b754b2d30d81e842",
+        "size_bytes": 3669
+      },
+      {
+        "path": "execution/rank_metrics/rank-00005.json",
+        "role": "referenced_artifact",
+        "sha256": "b8b5a2eef08f5b60b89e4e9d01d1ccdb64417f081b6f87c33561e2c23bf39ba1",
+        "size_bytes": 3651
+      },
+      {
+        "path": "execution/rank_records/rank-00000.json",
+        "role": "referenced_artifact",
+        "sha256": "abb47f1d21a2be3a9199419502769d82d6600060361b1421e595e1833cdc67e0",
+        "size_bytes": 3169
+      },
+      {
+        "path": "execution/rank_records/rank-00001.json",
+        "role": "referenced_artifact",
+        "sha256": "0da519e41828cda86e8140eecf9a5f67a62c1e96d4ddcdddadb08ec8048d08a5",
+        "size_bytes": 3169
+      },
+      {
+        "path": "execution/rank_records/rank-00002.json",
+        "role": "referenced_artifact",
+        "sha256": "827a14616c37536a8d415f9db4b2b89c5b9a1338ec79afdb46f8b917411456b7",
+        "size_bytes": 3169
+      },
+      {
+        "path": "execution/rank_records/rank-00003.json",
+        "role": "referenced_artifact",
+        "sha256": "6004a64803b13f92fa925f0da45f96e5f0c74b6d9e5d08abcff1e97bbf601c56",
+        "size_bytes": 3170
+      },
+      {
+        "path": "execution/rank_records/rank-00004.json",
+        "role": "referenced_artifact",
+        "sha256": "83c77168dbceac2495f0e5c63012f17d21a1195d5c0875ebe66ee2cc5ebd6009",
+        "size_bytes": 3170
+      },
+      {
+        "path": "execution/rank_records/rank-00005.json",
+        "role": "referenced_artifact",
+        "sha256": "2ebe151e739273da65a1f4cc9d67c25ab8a3ae5c7c7996577034482832171228",
+        "size_bytes": 3170
+      },
+      {
+        "path": "execution/rank_terminal/rank-00000.json",
+        "role": "referenced_artifact",
+        "sha256": "559f6cb54a06790fba3505d0a678bedcff13673dfb9cfb601fe4075413cd8cf2",
+        "size_bytes": 3263
+      },
+      {
+        "path": "execution/rank_terminal/rank-00001.json",
+        "role": "referenced_artifact",
+        "sha256": "c43d21757cc7a44aaf50cd19e45c8fcca2b7e19a59e9ecfb54677fba16a373c2",
+        "size_bytes": 3263
+      },
+      {
+        "path": "execution/rank_terminal/rank-00002.json",
+        "role": "referenced_artifact",
+        "sha256": "e73ee0ad4eed7928850da37ce59542d6b079c7a122edb5b20a993967e5339ff6",
+        "size_bytes": 3263
+      },
+      {
+        "path": "execution/rank_terminal/rank-00003.json",
+        "role": "referenced_artifact",
+        "sha256": "cbef6c4fad6883ec6d4d7a9dea91965864e8de1e8de9b70da1e517f93625e74c",
+        "size_bytes": 3264
+      },
+      {
+        "path": "execution/rank_terminal/rank-00004.json",
+        "role": "referenced_artifact",
+        "sha256": "c24908cdfbf7840384232e2909639ebc34b7d389a7b9b90438e400bfe0eda11c",
+        "size_bytes": 3264
+      },
+      {
+        "path": "execution/rank_terminal/rank-00005.json",
+        "role": "referenced_artifact",
+        "sha256": "aa8fefabea78166d1b9eeef296efb0b4838f2527031bb1720bab5b9a85d1491c",
+        "size_bytes": 3264
+      },
+      {
+        "path": "execution/raw_metrics.json",
+        "role": "raw_metrics",
+        "sha256": "6d99bff23d7794162b9672bd842883e14d579561633dc0a86bd60bb8f7b745c2",
+        "size_bytes": 8672
+      },
+      {
+        "path": "execution/remaining_walltime.json",
+        "role": "referenced_artifact",
+        "sha256": "490af07b00a9e53bdb36ec046d66b7447a20b51a057fbe2a0aac4b7283d3674a",
+        "size_bytes": 365
+      },
+      {
+        "path": "execution/resolved.bound.json",
+        "role": "resolved_configuration",
+        "sha256": "e3ec88699128985a30e6623636e806e600f3854743d65bcbd899e1e4c40dac14",
+        "size_bytes": 23381
+      },
+      {
+        "path": "execution/resolved.early.json",
+        "role": "referenced_artifact",
+        "sha256": "0c28cdb6481a9693378de725fb573ddf7d7c8f5f041b1dcf99546b7b6432fead",
+        "size_bytes": 3134
+      },
+      {
+        "path": "execution/runtime.log",
+        "role": "runtime_log",
+        "sha256": "946085d9bd294d33267e9adc986eb077ef4bf8c04280f27178422de8acc2c607",
+        "size_bytes": 39521
+      },
+      {
+        "path": "execution/status.json",
+        "role": "harness_status",
+        "sha256": "98b6460623ae2cb3ab38edf32f1b5de5738a68bac4b6c6ba646981fadf1e9ef5",
+        "size_bytes": 92
+      },
+      {
+        "path": "execution/supervisor_rank_records/rank-00000.json",
+        "role": "referenced_artifact",
+        "sha256": "1221b658122b6817777279b8953e88934e1247c85ba05b0518500e7d3f1e171c",
+        "size_bytes": 355
+      },
+      {
+        "path": "execution/supervisor_rank_records/rank-00001.json",
+        "role": "referenced_artifact",
+        "sha256": "4910314ee60b13ca6493d6c68bd88247e80496e499361595aafc1eaeed00c9c5",
+        "size_bytes": 355
+      },
+      {
+        "path": "execution/supervisor_rank_records/rank-00002.json",
+        "role": "referenced_artifact",
+        "sha256": "ef6432613c7019473ba56ffdddda070986e3e40c923d5187cebecaec64ddc037",
+        "size_bytes": 355
+      },
+      {
+        "path": "execution/supervisor_rank_records/rank-00003.json",
+        "role": "referenced_artifact",
+        "sha256": "93aab4ae2328d05db24a32758cdcec9cbe0e8e95bda61aef7e57f55a0cfacf1f",
+        "size_bytes": 356
+      },
+      {
+        "path": "execution/supervisor_rank_records/rank-00004.json",
+        "role": "referenced_artifact",
+        "sha256": "922d2a98d160dd0e53fe413ed7bd5b102a25630e8d6b5491cf0d38c42b1c0c31",
+        "size_bytes": 356
+      },
+      {
+        "path": "execution/supervisor_rank_records/rank-00005.json",
+        "role": "referenced_artifact",
+        "sha256": "6e795b1090628a8db6cdd492d69148be03261d03308675a296cf3d709755b438",
+        "size_bytes": 356
+      },
+      {
+        "path": "execution/transport_receipt.json",
+        "role": "referenced_artifact",
+        "sha256": "51fa33a97b77e1db398a6da978888a3c1ff1c9c9e59f8570a0eb3e6e8cb5631c",
+        "size_bytes": 16627
+      }
+    ],
+    "capsule_hash": "d86a2215661c26762648e6cccd34e37ea822f9a5441498482b6ad463c6967825"
+  },
+  "observation": {
+    "communication": null,
+    "measurement_boundary": {
+      "estimator": {
+        "function": "statistics.median",
+        "input": "30_authoritative_rank_zero_measured_step_durations",
+        "measured_steps_included": 30,
+        "warmup_steps_excluded": 5
+      },
+      "id": "device-synchronized-full-training-step-v1",
+      "measured_steps_included": 30,
+      "profile_schema": "benchguard.p10.ls6.structured-timing-profile.v1",
+      "source_artifacts": [
+        "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/runs/p10_ls6_preflight_rdma_on/raw_metrics.json"
+      ],
+      "timer": {
+        "authoritative_global_rank": 0,
+        "clock": "time.perf_counter",
+        "duration_unit": "milliseconds",
+        "excluded": [
+          "input_and_target_generation",
+          "gradient_zeroing",
+          "pre_start_device_synchronization",
+          "loss_scalar_transfer_and_step_recording",
+          "collector_start_and_stop",
+          "post_loop_rank_barrier"
+        ],
+        "included_ordered": [
+          "bf16_autocast_model_forward",
+          "fp32_logits_cross_entropy_loss",
+          "loss_backward_with_ddp_gradient_reduction",
+          "adamw_optimizer_step",
+          "final_torch_cuda_synchronize_rank_local_device"
+        ],
+        "per_step_barrier": false,
+        "post_loop_barrier": "outside_all_step_timers",
+        "pre_start_ordered": [
+          "generate_rank_local_inputs_and_targets",
+          "optimizer.zero_grad(set_to_none=True)",
+          "torch.cuda.synchronize(rank_local_device)"
+        ],
+        "recorded_on_every_rank": true,
+        "scope": "rank_local_cuda_device",
+        "start": "immediately_before_bf16_autocast_forward",
+        "stop": "immediately_after_final_device_synchronization",
+        "warmup_durations_retained_as_diagnostics": true
+      },
+      "warmup_steps_excluded": 5
+    },
+    "memory_bytes": [
+      2383134208
+    ],
+    "power_watts": [
+      71.27,
+      78.17,
+      61.78,
+      110.05,
+      103.01,
+      61.98,
+      107.71,
+      106.61,
+      62.19,
+      73.15,
+      68.75,
+      65.42,
+      73.84,
+      68.64,
+      66.29,
+      107.81,
+      137.46,
+      62.28,
+      111.47,
+      144.62,
+      62.28,
+      72.56,
+      69.04,
+      71.62,
+      75.6,
+      69.12,
+      72.12,
+      98.48,
+      163.61,
+      62.58,
+      99.55,
+      184.26,
+      62.28,
+      72.76,
+      69.04,
+      71.42,
+      72.07,
+      69.02,
+      72.71,
+      103.06,
+      219.33,
+      62.58,
+      105.3,
+      202.46,
+      62.59,
+      109.85,
+      69.71,
+      92.73,
+      109.86,
+      69.71,
+      100.66,
+      72.86,
+      129.62,
+      61.98,
+      77.25,
+      125.58,
+      62.08,
+      107.21,
+      69.78,
+      125.12,
+      116.24,
+      69.9,
+      140.13,
+      75.33,
+      69.14,
+      62.28,
+      74.23,
+      69.14,
+      62.28,
+      109.22,
+      70.38,
+      202.44,
+      112.96,
+      70.18,
+      210.18
+    ],
+    "step_time_ms": [
+      202.10569095797837,
+      202.43836904410273,
+      203.27445003204048,
+      202.74836500175297,
+      201.4798689633608,
+      204.21602006535977,
+      202.05527602229267,
+      201.48855494335294,
+      205.7989810127765,
+      199.91136400494725,
+      198.84386600460857,
+      202.84067105967551,
+      199.83177294488996,
+      202.89195701479912,
+      205.41941397823393,
+      201.41293201595545,
+      204.8619600245729,
+      204.31110996287316,
+      201.24510396271944,
+      200.3752610180527,
+      206.70098601840436,
+      201.01736404467374,
+      202.79601507354528,
+      204.53578408341855,
+      203.6316350568086,
+      200.37793600931764,
+      203.57562904246151,
+      203.6415630718693,
+      201.01402793079615,
+      204.35323903802782
+    ],
+    "throughput_tokens_per_s": [
+      243199.48521498902,
+      242799.82214879367,
+      241801.1707435567,
+      242428.5887561906,
+      243954.89362234157,
+      240686.30847016213,
+      243260.16606751253,
+      243944.3769588736,
+      238835.00179696482,
+      245868.96420147293,
+      247188.91755434292,
+      242318.26755069022,
+      245966.89142899835,
+      242257.0156214463,
+      239276.3130227219,
+      244035.96883295604,
+      239927.41255674936,
+      240574.2889308945,
+      244239.48226390334,
+      245299.74284386175,
+      237792.76986914602,
+      244516.19009926202,
+      242371.6263959857,
+      240310.02799956847,
+      241377.0335158764,
+      245296.4681586221,
+      241443.4391345928,
+      241365.26580604396,
+      244520.24819343328,
+      240524.69259297315
+    ],
+    "tokens": [
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152,
+      49152
+    ]
+  },
+  "outcome": {
+    "error_signature": null,
+    "failure_stage": null,
+    "source": {
+      "authority": "runtime_log",
+      "evidence": {
+        "line": 404,
+        "path": "runtime.log",
+        "text": "BENCHGUARD_RUN_COMPLETE run_id=p10_ls6_preflight_rdma_on attempt_id=p10_ls6_preflight_a01_a12_preflight_rdma_on"
+      },
+      "launcher_evidence": {
+        "exit_code": 0,
+        "path": "status.json",
+        "role": "harness_status"
+      },
+      "process_exit_code": 0,
+      "runtime_fact_evidence": {
+        "backend": {
+          "line": 401,
+          "path": "runtime.log",
+          "text": "BENCHGUARD_P10_NCCL_LOG_END path=nccl.c301-004.3103962.log"
+        },
+        "transport": {
+          "line": 403,
+          "path": "runtime.log",
+          "text": "BENCHGUARD_P10_NCCL_DATA Channel 00 via NET/IB runtime_receipt_verified=true"
+        }
+      }
+    },
+    "status": "native_success"
+  },
+  "planned_vs_resolved": {
+    "requested": {
+      "config_id": "p10_ls6_preflight_rdma_on",
+      "measurement": {
+        "boundary": "device-synchronized-full-training-step-v1",
+        "collector_intervention": {
+          "availability_probe_argv": [
+            "nvidia-smi",
+            "-L"
+          ],
+          "availability_probe_requires_empty_stderr": true,
+          "availability_probe_requires_returncode_zero": true,
+          "collector_off_starts_no_sampler": true,
+          "collector_on_requires_at_least_one_finite_nonnegative_sample": true,
+          "conditions": [
+            "off",
+            "on"
+          ],
+          "period_ms": 250,
+          "process_model": "concurrent_subprocess",
+          "responsible_global_rank": 0,
+          "sample_count_unit": "numeric_gpu_readings_not_polling_intervals",
+          "sample_value": "finite_nonnegative_power_draw_watts_per_reported_gpu",
+          "sampler_argv": [
+            "nvidia-smi",
+            "--query-gpu=power.draw",
+            "--format=csv,noheader,nounits",
+            "-lms",
+            "250"
+          ],
+          "scope": "all_gpus_on_global_rank_zero_node",
+          "start": "after_warmup_and_pre_start_device_sync_before_first_measured_timer",
+          "stderr": "subprocess.DEVNULL",
+          "stdout_artifact": "collector/power_samples_rank_zero_node.csv",
+          "stop": "after_all_30_measured_steps"
+        },
+        "collector_period_ms": 250,
+        "collector_scope": "global-rank-zero-node",
+        "estimator": {
+          "function": "statistics.median",
+          "input": "30_authoritative_rank_zero_measured_step_durations",
+          "measured_steps_included": 30,
+          "warmup_steps_excluded": 5
+        },
+        "measured_steps": 30,
+        "profile_schema": "benchguard.p10.ls6.structured-timing-profile.v1",
+        "run_estimator": "median",
+        "timer": {
+          "authoritative_global_rank": 0,
+          "clock": "time.perf_counter",
+          "duration_unit": "milliseconds",
+          "excluded": [
+            "input_and_target_generation",
+            "gradient_zeroing",
+            "pre_start_device_synchronization",
+            "loss_scalar_transfer_and_step_recording",
+            "collector_start_and_stop",
+            "post_loop_rank_barrier"
+          ],
+          "included_ordered": [
+            "bf16_autocast_model_forward",
+            "fp32_logits_cross_entropy_loss",
+            "loss_backward_with_ddp_gradient_reduction",
+            "adamw_optimizer_step",
+            "final_torch_cuda_synchronize_rank_local_device"
+          ],
+          "per_step_barrier": false,
+          "post_loop_barrier": "outside_all_step_timers",
+          "pre_start_ordered": [
+            "generate_rank_local_inputs_and_targets",
+            "optimizer.zero_grad(set_to_none=True)",
+            "torch.cuda.synchronize(rank_local_device)"
+          ],
+          "recorded_on_every_rank": true,
+          "scope": "rank_local_cuda_device",
+          "start": "immediately_before_bf16_autocast_forward",
+          "stop": "immediately_after_final_device_synchronization",
+          "warmup_durations_retained_as_diagnostics": true
+        },
+        "warmup_steps": 5
+      },
+      "node_count": 2,
+      "p10_binding": {
+        "attempt": 12,
+        "cell_id": "p10_ls6_preflight_a01",
+        "cell_kind": "preflight",
+        "include_in": [
+          "preflight"
+        ],
+        "node_rank_variable": null,
+        "order": 2,
+        "protocol_sha256": "1aa01243bcd3d1864db24a0fabf8ffe56caa75f40c2cfe8424cd547a802038a2",
+        "scaling_regime": "weak",
+        "site": "lonestar6"
+      },
+      "paradigm": "ddp",
+      "platform": "lonestar6-a100",
+      "repeat_id": "attempt-12",
+      "requested": {
+        "collector_mode": "on",
+        "global_batch_size": 48,
+        "measurement_boundary": "device-synchronized-full-training-step-v1",
+        "node_count": 2,
+        "per_rank_batch_size": 8,
+        "rank_semantics": "one-process-per-physical-gpu",
+        "sequence_length": 1024,
+        "transport": "rdma",
+        "world_size": 6
+      },
+      "requested_transport": "rdma",
+      "required_environment": {
+        "cuda_module": "cuda/12.8",
+        "python_module": "python/3.12.11",
+        "torch_version": "2.9.1"
+      },
+      "schema": "benchguard.p10.ls6.request.v1",
+      "workload": {
+        "activation_checkpointing": false,
+        "dataset": "counter-seeded synthetic tokens",
+        "ddp_profile": {
+          "class": "torch.nn.parallel.DistributedDataParallel",
+          "constructor_defaults": {
+            "broadcast_buffers": true,
+            "bucket_cap_mb": null,
+            "check_reduction": false,
+            "delay_all_reduce_named_params": null,
+            "device_ids": null,
+            "device_mesh": null,
+            "dim": 0,
+            "find_unused_parameters": false,
+            "gradient_as_bucket_view": false,
+            "init_sync": true,
+            "mixed_precision": null,
+            "output_device": null,
+            "param_to_hook_all_reduce": null,
+            "process_group": null,
+            "skip_all_reduce_unused_params": false,
+            "static_graph": false
+          },
+          "default_process_group_backend": "nccl",
+          "input_placement": "rank_local_cuda",
+          "model_placement_before_wrap": "rank_local_cuda",
+          "semantic_constructor_call": "DistributedDataParallel(model)",
+          "torch_version": "2.9.1"
+        },
+        "foreach": false,
+        "global_batch_size": 48,
+        "hidden_size": 512,
+        "learning_rate": 0.001,
+        "loss": {
+          "function": "torch.nn.functional.cross_entropy",
+          "ignore_index": -100,
+          "label_smoothing": 0.0,
+          "logits_transform": [
+            "float32",
+            "view(-1,8192)"
+          ],
+          "reduce": null,
+          "reduction": "mean",
+          "size_average": null,
+          "target_relation": "independent_uniform_draw_not_shifted_from_input",
+          "targets_transform": "view(-1)",
+          "weight": null
+        },
+        "measured_steps": 30,
+        "mlp_ratio": 4,
+        "model": {
+          "activation_checkpointing": false,
+          "causal_attention_mask": false,
+          "class": "TinyTransformerLM",
+          "construction_device": "cpu",
+          "embedding_head_weight_tying": false,
+          "final_layer_norm": {
+            "bias": true,
+            "elementwise_affine": true,
+            "eps": 1e-05,
+            "normalized_shape": 512
+          },
+          "language_model_head": {
+            "bias": true,
+            "class": "torch.nn.Linear",
+            "in_features": 512,
+            "out_features": 8192
+          },
+          "parameter_initialization": "pytorch_2.9.1_module_defaults",
+          "placement_before_ddp": "rank_local_cuda",
+          "positional_encoding": false,
+          "token_embedding": {
+            "class": "torch.nn.Embedding",
+            "embedding_dim": 512,
+            "max_norm": null,
+            "norm_type": 2.0,
+            "num_embeddings": 8192,
+            "padding_idx": null,
+            "scale_grad_by_freq": false,
+            "sparse": false
+          },
+          "trainable_parameter_count": 27312128,
+          "training_mode": true,
+          "transformer_blocks": {
+            "attention_residual": true,
+            "count": 6,
+            "first_layer_norm": {
+              "bias": true,
+              "elementwise_affine": true,
+              "eps": 1e-05,
+              "normalized_shape": 512
+            },
+            "layout": "pre_norm_self_attention_then_pre_norm_mlp",
+            "mlp": {
+              "activation": "torch.nn.GELU",
+              "gelu_approximate": "none",
+              "hidden_features": 2048,
+              "input_features": 512,
+              "linear_bias": true,
+              "output_features": 512
+            },
+            "mlp_residual": true,
+            "second_layer_norm": {
+              "bias": true,
+              "elementwise_affine": true,
+              "eps": 1e-05,
+              "normalized_shape": 512
+            },
+            "self_attention": {
+              "add_bias_kv": false,
+              "add_zero_attn": false,
+              "batch_first": true,
+              "bias": true,
+              "class": "torch.nn.MultiheadAttention",
+              "dropout": 0.0,
+              "embed_dim": 512,
+              "forward_attention_mask": null,
+              "forward_is_causal": false,
+              "forward_key_padding_mask": null,
+              "forward_need_weights": false,
+              "head_dim": 64,
+              "kdim": null,
+              "num_heads": 8,
+              "vdim": null
+            }
+          }
+        },
+        "name": "TinyTransformerLM",
+        "num_heads": 8,
+        "num_layers": 6,
+        "optimizer": "AdamW",
+        "optimizer_profile": {
+          "amsgrad": false,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "capturable": false,
+          "class": "torch.optim.AdamW",
+          "differentiable": false,
+          "eps": 1e-08,
+          "foreach": false,
+          "fused": null,
+          "gradient_accumulation_steps": 1,
+          "gradient_clipping": null,
+          "lr": 0.001,
+          "maximize": false,
+          "optimizer_steps_per_generated_batch": 1,
+          "parameter_source": "distributed_model.parameters",
+          "scheduler": null,
+          "weight_decay": 0.01,
+          "zero_grad_set_to_none": true
+        },
+        "per_rank_batch_size": 8,
+        "precision": "bf16",
+        "precision_profile": {
+          "autocast": {
+            "cache_enabled": null,
+            "device_type": "cuda",
+            "dtype": "torch.bfloat16",
+            "enabled": true,
+            "function": "torch.autocast",
+            "scope": [
+              "model_forward",
+              "loss_evaluation"
+            ]
+          },
+          "backward_outside_autocast_context": true,
+          "gradient_scaler": false,
+          "loss_dtype": "torch.float32",
+          "loss_logits_cast": "torch.float32",
+          "parameter_dtype": "torch.float32"
+        },
+        "profile_schema": "benchguard.p10.ls6.w-small-execution-profile.v1",
+        "seed": 2485610278513140778,
+        "sequence_length": 1024,
+        "synthetic_data": {
+          "determinism_scope": "input_and_target_stream_under_bound_torch_cuda_stack",
+          "generator_class": "torch.Generator",
+          "generator_device": "rank_local_cuda",
+          "generator_reset_between_warmup_and_measurement": false,
+          "generator_seed_frequency": "once_per_rank_before_all_35_steps",
+          "generator_seed_rule": "registered_base_seed_plus_global_rank",
+          "inputs": {
+            "device": "rank_local_cuda",
+            "dtype": "torch.int64",
+            "function": "torch.randint",
+            "high_exclusive": 8192,
+            "layout": "torch.strided",
+            "low_inclusive": 0,
+            "pin_memory": false,
+            "requires_grad": false,
+            "shape": [
+              8,
+              1024
+            ]
+          },
+          "model_initialization_seed_api": "torch.manual_seed",
+          "model_initialization_seed_rule": "registered_base_seed",
+          "per_step_call_order": [
+            "inputs",
+            "targets"
+          ],
+          "stream_relation": "successive_draws_from_one_rank_local_generator",
+          "targets": {
+            "device": "rank_local_cuda",
+            "dtype": "torch.int64",
+            "function": "torch.randint",
+            "high_exclusive": 8192,
+            "layout": "torch.strided",
+            "low_inclusive": 0,
+            "pin_memory": false,
+            "requires_grad": false,
+            "shape": [
+              8,
+              1024
+            ]
+          }
+        },
+        "tokens_per_step": 49152,
+        "vocab_size": 8192,
+        "warmup_steps": 5,
+        "workload_kind": "synthetic_transformer_training"
+      },
+      "world_size": 6
+    },
+    "resolved": {
+      "attempt_id": "p10_ls6_preflight_a01_a12_preflight_rdma_on",
+      "benchguard_resolution": {
+        "rank_record_count": 6,
+        "source": "post_run_manifest",
+        "source_path": "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/runs/p10_ls6_preflight_rdma_on/post_run_manifest.json",
+        "source_sha256": "a0d939f56d709df20ee7f674d0ab2a86e8592b2efc9f0bf8a3b607381434f17c"
+      },
+      "cell_id": "p10_ls6_preflight_a01",
+      "config_id": "p10_ls6_preflight_rdma_on",
+      "instrumentation": {
+        "collector_mode": "on",
+        "collector_period_ms": 250,
+        "collector_scope": "global-rank-zero-node",
+        "comparison_semantics": "collector-on versus collector-off concurrent sampler overhead",
+        "intervention": "concurrent_rank_zero_node_power_sampler",
+        "registered_profile": {
+          "availability_probe_argv": [
+            "nvidia-smi",
+            "-L"
+          ],
+          "availability_probe_requires_empty_stderr": true,
+          "availability_probe_requires_returncode_zero": true,
+          "collector_off_starts_no_sampler": true,
+          "collector_on_requires_at_least_one_finite_nonnegative_sample": true,
+          "conditions": [
+            "off",
+            "on"
+          ],
+          "period_ms": 250,
+          "process_model": "concurrent_subprocess",
+          "responsible_global_rank": 0,
+          "sample_count_unit": "numeric_gpu_readings_not_polling_intervals",
+          "sample_value": "finite_nonnegative_power_draw_watts_per_reported_gpu",
+          "sampler_argv": [
+            "nvidia-smi",
+            "--query-gpu=power.draw",
+            "--format=csv,noheader,nounits",
+            "-lms",
+            "250"
+          ],
+          "scope": "all_gpus_on_global_rank_zero_node",
+          "start": "after_warmup_and_pre_start_device_sync_before_first_measured_timer",
+          "stderr": "subprocess.DEVNULL",
+          "stdout_artifact": "collector/power_samples_rank_zero_node.csv",
+          "stop": "after_all_30_measured_steps"
+        }
+      },
+      "measurement_boundary": "device-synchronized-full-training-step-v1",
+      "measurement_profile": {
+        "boundary": "device-synchronized-full-training-step-v1",
+        "collector_intervention": {
+          "availability_probe_argv": [
+            "nvidia-smi",
+            "-L"
+          ],
+          "availability_probe_requires_empty_stderr": true,
+          "availability_probe_requires_returncode_zero": true,
+          "collector_off_starts_no_sampler": true,
+          "collector_on_requires_at_least_one_finite_nonnegative_sample": true,
+          "conditions": [
+            "off",
+            "on"
+          ],
+          "period_ms": 250,
+          "process_model": "concurrent_subprocess",
+          "responsible_global_rank": 0,
+          "sample_count_unit": "numeric_gpu_readings_not_polling_intervals",
+          "sample_value": "finite_nonnegative_power_draw_watts_per_reported_gpu",
+          "sampler_argv": [
+            "nvidia-smi",
+            "--query-gpu=power.draw",
+            "--format=csv,noheader,nounits",
+            "-lms",
+            "250"
+          ],
+          "scope": "all_gpus_on_global_rank_zero_node",
+          "start": "after_warmup_and_pre_start_device_sync_before_first_measured_timer",
+          "stderr": "subprocess.DEVNULL",
+          "stdout_artifact": "collector/power_samples_rank_zero_node.csv",
+          "stop": "after_all_30_measured_steps"
+        },
+        "collector_period_ms": 250,
+        "collector_scope": "global-rank-zero-node",
+        "estimator": {
+          "function": "statistics.median",
+          "input": "30_authoritative_rank_zero_measured_step_durations",
+          "measured_steps_included": 30,
+          "warmup_steps_excluded": 5
+        },
+        "measured_steps": 30,
+        "profile_schema": "benchguard.p10.ls6.structured-timing-profile.v1",
+        "run_estimator": "median",
+        "timer": {
+          "authoritative_global_rank": 0,
+          "clock": "time.perf_counter",
+          "duration_unit": "milliseconds",
+          "excluded": [
+            "input_and_target_generation",
+            "gradient_zeroing",
+            "pre_start_device_synchronization",
+            "loss_scalar_transfer_and_step_recording",
+            "collector_start_and_stop",
+            "post_loop_rank_barrier"
+          ],
+          "included_ordered": [
+            "bf16_autocast_model_forward",
+            "fp32_logits_cross_entropy_loss",
+            "loss_backward_with_ddp_gradient_reduction",
+            "adamw_optimizer_step",
+            "final_torch_cuda_synchronize_rank_local_device"
+          ],
+          "per_step_barrier": false,
+          "post_loop_barrier": "outside_all_step_timers",
+          "pre_start_ordered": [
+            "generate_rank_local_inputs_and_targets",
+            "optimizer.zero_grad(set_to_none=True)",
+            "torch.cuda.synchronize(rank_local_device)"
+          ],
+          "recorded_on_every_rank": true,
+          "scope": "rank_local_cuda_device",
+          "start": "immediately_before_bf16_autocast_forward",
+          "stop": "immediately_after_final_device_synchronization",
+          "warmup_durations_retained_as_diagnostics": true
+        },
+        "warmup_steps": 5
+      },
+      "monotonic_finished_ns": 930952051120288,
+      "monotonic_started_ns": 930940489174684,
+      "node_count": 2,
+      "paradigm": "ddp",
+      "platform": "lonestar6-a100",
+      "protocol_sha256": "1aa01243bcd3d1864db24a0fabf8ffe56caa75f40c2cfe8424cd547a802038a2",
+      "rank_semantics": {
+        "basis": "one verified A100 UUID per local CUDA rank",
+        "value": "device"
+      },
+      "repeat_id": "attempt-12",
+      "requested": {
+        "assigned_transport": "rdma",
+        "collector_mode": "on",
+        "measurement_boundary": "device-synchronized-full-training-step-v1"
+      },
+      "run_id": "p10_ls6_preflight_rdma_on",
+      "runtime_topology": {
+        "rank_record_artifacts": [
+          {
+            "path": "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/runs/p10_ls6_preflight_rdma_on/supervisor_rank_records/rank-00000.json",
+            "sha256": "1221b658122b6817777279b8953e88934e1247c85ba05b0518500e7d3f1e171c",
+            "size_bytes": 355
+          },
+          {
+            "path": "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/runs/p10_ls6_preflight_rdma_on/supervisor_rank_records/rank-00001.json",
+            "sha256": "4910314ee60b13ca6493d6c68bd88247e80496e499361595aafc1eaeed00c9c5",
+            "size_bytes": 355
+          },
+          {
+            "path": "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/runs/p10_ls6_preflight_rdma_on/supervisor_rank_records/rank-00002.json",
+            "sha256": "ef6432613c7019473ba56ffdddda070986e3e40c923d5187cebecaec64ddc037",
+            "size_bytes": 355
+          },
+          {
+            "path": "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/runs/p10_ls6_preflight_rdma_on/supervisor_rank_records/rank-00003.json",
+            "sha256": "93aab4ae2328d05db24a32758cdcec9cbe0e8e95bda61aef7e57f55a0cfacf1f",
+            "size_bytes": 356
+          },
+          {
+            "path": "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/runs/p10_ls6_preflight_rdma_on/supervisor_rank_records/rank-00004.json",
+            "sha256": "922d2a98d160dd0e53fe413ed7bd5b102a25630e8d6b5491cf0d38c42b1c0c31",
+            "size_bytes": 356
+          },
+          {
+            "path": "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/runs/p10_ls6_preflight_rdma_on/supervisor_rank_records/rank-00005.json",
+            "sha256": "6e795b1090628a8db6cdd492d69148be03261d03308675a296cf3d709755b438",
+            "size_bytes": 356
+          }
+        ],
+        "rank_records": [
+          {
+            "accelerator": {
+              "backend": "nccl",
+              "cuda_ordinal": 0,
+              "device_name": "NVIDIA A100-PCIE-40GB",
+              "gpu_uuid": "GPU-68905ce7-c192-4b9d-e032-d852548f0dbb",
+              "pci_bus_id": "00000000:21:00.0",
+              "pid": 282795
+            },
+            "device": "GPU-68905ce7-c192-4b9d-e032-d852548f0dbb",
+            "hostname": "c301-003.ls6.tacc.utexas.edu",
+            "local_rank": 0,
+            "phase": "pre_process_group_init",
+            "rank": 0,
+            "world_size": 6
+          },
+          {
+            "accelerator": {
+              "backend": "nccl",
+              "cuda_ordinal": 1,
+              "device_name": "NVIDIA A100-PCIE-40GB",
+              "gpu_uuid": "GPU-ee7a93a5-58ed-433a-3598-298621b998fb",
+              "pci_bus_id": "00000000:81:00.0",
+              "pid": 282796
+            },
+            "device": "GPU-ee7a93a5-58ed-433a-3598-298621b998fb",
+            "hostname": "c301-003.ls6.tacc.utexas.edu",
+            "local_rank": 1,
+            "phase": "pre_process_group_init",
+            "rank": 1,
+            "world_size": 6
+          },
+          {
+            "accelerator": {
+              "backend": "nccl",
+              "cuda_ordinal": 2,
+              "device_name": "NVIDIA A100-PCIE-40GB",
+              "gpu_uuid": "GPU-43b27998-c1c8-c792-1e65-d52af0825309",
+              "pci_bus_id": "00000000:e2:00.0",
+              "pid": 282797
+            },
+            "device": "GPU-43b27998-c1c8-c792-1e65-d52af0825309",
+            "hostname": "c301-003.ls6.tacc.utexas.edu",
+            "local_rank": 2,
+            "phase": "pre_process_group_init",
+            "rank": 2,
+            "world_size": 6
+          },
+          {
+            "accelerator": {
+              "backend": "nccl",
+              "cuda_ordinal": 0,
+              "device_name": "NVIDIA A100-PCIE-40GB",
+              "gpu_uuid": "GPU-bc48391b-c6ad-685d-9607-fd02aff2e8d6",
+              "pci_bus_id": "00000000:21:00.0",
+              "pid": 3103960
+            },
+            "device": "GPU-bc48391b-c6ad-685d-9607-fd02aff2e8d6",
+            "hostname": "c301-004.ls6.tacc.utexas.edu",
+            "local_rank": 0,
+            "phase": "pre_process_group_init",
+            "rank": 3,
+            "world_size": 6
+          },
+          {
+            "accelerator": {
+              "backend": "nccl",
+              "cuda_ordinal": 1,
+              "device_name": "NVIDIA A100-PCIE-40GB",
+              "gpu_uuid": "GPU-da07da9d-6305-11d9-5b72-799f42474172",
+              "pci_bus_id": "00000000:81:00.0",
+              "pid": 3103961
+            },
+            "device": "GPU-da07da9d-6305-11d9-5b72-799f42474172",
+            "hostname": "c301-004.ls6.tacc.utexas.edu",
+            "local_rank": 1,
+            "phase": "pre_process_group_init",
+            "rank": 4,
+            "world_size": 6
+          },
+          {
+            "accelerator": {
+              "backend": "nccl",
+              "cuda_ordinal": 2,
+              "device_name": "NVIDIA A100-PCIE-40GB",
+              "gpu_uuid": "GPU-ca6a9400-eafa-2b23-33a0-362266b830e6",
+              "pci_bus_id": "00000000:e2:00.0",
+              "pid": 3103962
+            },
+            "device": "GPU-ca6a9400-eafa-2b23-33a0-362266b830e6",
+            "hostname": "c301-004.ls6.tacc.utexas.edu",
+            "local_rank": 2,
+            "phase": "pre_process_group_init",
+            "rank": 5,
+            "world_size": 6
+          }
+        ],
+        "rank_to_device": [
+          {
+            "device": "GPU-68905ce7-c192-4b9d-e032-d852548f0dbb",
+            "hostname": "c301-003.ls6.tacc.utexas.edu",
+            "rank": 0
+          },
+          {
+            "device": "GPU-ee7a93a5-58ed-433a-3598-298621b998fb",
+            "hostname": "c301-003.ls6.tacc.utexas.edu",
+            "rank": 1
+          },
+          {
+            "device": "GPU-43b27998-c1c8-c792-1e65-d52af0825309",
+            "hostname": "c301-003.ls6.tacc.utexas.edu",
+            "rank": 2
+          },
+          {
+            "device": "GPU-bc48391b-c6ad-685d-9607-fd02aff2e8d6",
+            "hostname": "c301-004.ls6.tacc.utexas.edu",
+            "rank": 3
+          },
+          {
+            "device": "GPU-da07da9d-6305-11d9-5b72-799f42474172",
+            "hostname": "c301-004.ls6.tacc.utexas.edu",
+            "rank": 4
+          },
+          {
+            "device": "GPU-ca6a9400-eafa-2b23-33a0-362266b830e6",
+            "hostname": "c301-004.ls6.tacc.utexas.edu",
+            "rank": 5
+          }
+        ],
+        "world_size": 6
+      },
+      "schema": "benchguard.instrumented_anchor.v1",
+      "schema_version": "benchguard.p10.ls6.workload-manifest.v1",
+      "stack": {
+        "cuda_version": "12.8",
+        "distributed_backend": "nccl",
+        "python_version": "3.12.11",
+        "torch_version": "2.9.1+cu128",
+        "training_implementation": "torch.nn.parallel.DistributedDataParallel"
+      },
+      "status": "completed",
+      "workload": {
+        "dataset_config": {
+          "base_seed": 2485610278513140778,
+          "profile": {
+            "determinism_scope": "input_and_target_stream_under_bound_torch_cuda_stack",
+            "generator_class": "torch.Generator",
+            "generator_device": "rank_local_cuda",
+            "generator_reset_between_warmup_and_measurement": false,
+            "generator_seed_frequency": "once_per_rank_before_all_35_steps",
+            "generator_seed_rule": "registered_base_seed_plus_global_rank",
+            "inputs": {
+              "device": "rank_local_cuda",
+              "dtype": "torch.int64",
+              "function": "torch.randint",
+              "high_exclusive": 8192,
+              "layout": "torch.strided",
+              "low_inclusive": 0,
+              "pin_memory": false,
+              "requires_grad": false,
+              "shape": [
+                8,
+                1024
+              ]
+            },
+            "model_initialization_seed_api": "torch.manual_seed",
+            "model_initialization_seed_rule": "registered_base_seed",
+            "per_step_call_order": [
+              "inputs",
+              "targets"
+            ],
+            "stream_relation": "successive_draws_from_one_rank_local_generator",
+            "targets": {
+              "device": "rank_local_cuda",
+              "dtype": "torch.int64",
+              "function": "torch.randint",
+              "high_exclusive": 8192,
+              "layout": "torch.strided",
+              "low_inclusive": 0,
+              "pin_memory": false,
+              "requires_grad": false,
+              "shape": [
+                8,
+                1024
+              ]
+            }
+          }
+        },
+        "ddp_config": {
+          "class": "torch.nn.parallel.DistributedDataParallel",
+          "constructor_defaults": {
+            "broadcast_buffers": true,
+            "bucket_cap_mb": null,
+            "check_reduction": false,
+            "delay_all_reduce_named_params": null,
+            "device_ids": null,
+            "device_mesh": null,
+            "dim": 0,
+            "find_unused_parameters": false,
+            "gradient_as_bucket_view": false,
+            "init_sync": true,
+            "mixed_precision": null,
+            "output_device": null,
+            "param_to_hook_all_reduce": null,
+            "process_group": null,
+            "skip_all_reduce_unused_params": false,
+            "static_graph": false
+          },
+          "default_process_group_backend": "nccl",
+          "input_placement": "rank_local_cuda",
+          "model_placement_before_wrap": "rank_local_cuda",
+          "semantic_constructor_call": "DistributedDataParallel(model)",
+          "torch_version": "2.9.1"
+        },
+        "global_batch_size": 48,
+        "loss_config": {
+          "function": "torch.nn.functional.cross_entropy",
+          "ignore_index": -100,
+          "label_smoothing": 0.0,
+          "logits_transform": [
+            "float32",
+            "view(-1,8192)"
+          ],
+          "reduce": null,
+          "reduction": "mean",
+          "size_average": null,
+          "target_relation": "independent_uniform_draw_not_shifted_from_input",
+          "targets_transform": "view(-1)",
+          "weight": null
+        },
+        "measured_steps": 30,
+        "model_config": {
+          "activation_checkpointing": false,
+          "causal_attention_mask": false,
+          "class": "TinyTransformerLM",
+          "construction_device": "cpu",
+          "embedding_head_weight_tying": false,
+          "final_layer_norm": {
+            "bias": true,
+            "elementwise_affine": true,
+            "eps": 1e-05,
+            "normalized_shape": 512
+          },
+          "language_model_head": {
+            "bias": true,
+            "class": "torch.nn.Linear",
+            "in_features": 512,
+            "out_features": 8192
+          },
+          "parameter_initialization": "pytorch_2.9.1_module_defaults",
+          "placement_before_ddp": "rank_local_cuda",
+          "positional_encoding": false,
+          "token_embedding": {
+            "class": "torch.nn.Embedding",
+            "embedding_dim": 512,
+            "max_norm": null,
+            "norm_type": 2.0,
+            "num_embeddings": 8192,
+            "padding_idx": null,
+            "scale_grad_by_freq": false,
+            "sparse": false
+          },
+          "trainable_parameter_count": 27312128,
+          "training_mode": true,
+          "transformer_blocks": {
+            "attention_residual": true,
+            "count": 6,
+            "first_layer_norm": {
+              "bias": true,
+              "elementwise_affine": true,
+              "eps": 1e-05,
+              "normalized_shape": 512
+            },
+            "layout": "pre_norm_self_attention_then_pre_norm_mlp",
+            "mlp": {
+              "activation": "torch.nn.GELU",
+              "gelu_approximate": "none",
+              "hidden_features": 2048,
+              "input_features": 512,
+              "linear_bias": true,
+              "output_features": 512
+            },
+            "mlp_residual": true,
+            "second_layer_norm": {
+              "bias": true,
+              "elementwise_affine": true,
+              "eps": 1e-05,
+              "normalized_shape": 512
+            },
+            "self_attention": {
+              "add_bias_kv": false,
+              "add_zero_attn": false,
+              "batch_first": true,
+              "bias": true,
+              "class": "torch.nn.MultiheadAttention",
+              "dropout": 0.0,
+              "embed_dim": 512,
+              "forward_attention_mask": null,
+              "forward_is_causal": false,
+              "forward_key_padding_mask": null,
+              "forward_need_weights": false,
+              "head_dim": 64,
+              "kdim": null,
+              "num_heads": 8,
+              "vdim": null
+            }
+          }
+        },
+        "optimizer_config": {
+          "amsgrad": false,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "capturable": false,
+          "class": "torch.optim.AdamW",
+          "differentiable": false,
+          "eps": 1e-08,
+          "foreach": false,
+          "fused": null,
+          "gradient_accumulation_steps": 1,
+          "gradient_clipping": null,
+          "lr": 0.001,
+          "maximize": false,
+          "optimizer_steps_per_generated_batch": 1,
+          "parameter_source": "distributed_model.parameters",
+          "scheduler": null,
+          "weight_decay": 0.01,
+          "zero_grad_set_to_none": true
+        },
+        "optimizer_runtime": {
+          "class": "torch.optim.AdamW",
+          "defaults": {
+            "amsgrad": false,
+            "betas": [
+              0.9,
+              0.999
+            ],
+            "capturable": false,
+            "decoupled_weight_decay": true,
+            "differentiable": false,
+            "eps": 1e-08,
+            "foreach": false,
+            "fused": null,
+            "lr": 0.001,
+            "maximize": false,
+            "weight_decay": 0.01
+          },
+          "matches_registered_profile": true
+        },
+        "per_rank_batch_size": 8,
+        "precision": "bf16",
+        "precision_config": {
+          "autocast": {
+            "cache_enabled": null,
+            "device_type": "cuda",
+            "dtype": "torch.bfloat16",
+            "enabled": true,
+            "function": "torch.autocast",
+            "scope": [
+              "model_forward",
+              "loss_evaluation"
+            ]
+          },
+          "backward_outside_autocast_context": true,
+          "gradient_scaler": false,
+          "loss_dtype": "torch.float32",
+          "loss_logits_cast": "torch.float32",
+          "parameter_dtype": "torch.float32"
+        },
+        "profile_schema": "benchguard.p10.ls6.w-small-execution-profile.v1",
+        "seed": 2485610278513140778,
+        "sequence_length": 1024,
+        "synthetic_data_config": {
+          "determinism_scope": "input_and_target_stream_under_bound_torch_cuda_stack",
+          "generator_class": "torch.Generator",
+          "generator_device": "rank_local_cuda",
+          "generator_reset_between_warmup_and_measurement": false,
+          "generator_seed_frequency": "once_per_rank_before_all_35_steps",
+          "generator_seed_rule": "registered_base_seed_plus_global_rank",
+          "inputs": {
+            "device": "rank_local_cuda",
+            "dtype": "torch.int64",
+            "function": "torch.randint",
+            "high_exclusive": 8192,
+            "layout": "torch.strided",
+            "low_inclusive": 0,
+            "pin_memory": false,
+            "requires_grad": false,
+            "shape": [
+              8,
+              1024
+            ]
+          },
+          "model_initialization_seed_api": "torch.manual_seed",
+          "model_initialization_seed_rule": "registered_base_seed",
+          "per_step_call_order": [
+            "inputs",
+            "targets"
+          ],
+          "stream_relation": "successive_draws_from_one_rank_local_generator",
+          "targets": {
+            "device": "rank_local_cuda",
+            "dtype": "torch.int64",
+            "function": "torch.randint",
+            "high_exclusive": 8192,
+            "layout": "torch.strided",
+            "low_inclusive": 0,
+            "pin_memory": false,
+            "requires_grad": false,
+            "shape": [
+              8,
+              1024
+            ]
+          }
+        },
+        "timing_config": {
+          "boundary": "device-synchronized-full-training-step-v1",
+          "collector_intervention": {
+            "availability_probe_argv": [
+              "nvidia-smi",
+              "-L"
+            ],
+            "availability_probe_requires_empty_stderr": true,
+            "availability_probe_requires_returncode_zero": true,
+            "collector_off_starts_no_sampler": true,
+            "collector_on_requires_at_least_one_finite_nonnegative_sample": true,
+            "conditions": [
+              "off",
+              "on"
+            ],
+            "period_ms": 250,
+            "process_model": "concurrent_subprocess",
+            "responsible_global_rank": 0,
+            "sample_count_unit": "numeric_gpu_readings_not_polling_intervals",
+            "sample_value": "finite_nonnegative_power_draw_watts_per_reported_gpu",
+            "sampler_argv": [
+              "nvidia-smi",
+              "--query-gpu=power.draw",
+              "--format=csv,noheader,nounits",
+              "-lms",
+              "250"
+            ],
+            "scope": "all_gpus_on_global_rank_zero_node",
+            "start": "after_warmup_and_pre_start_device_sync_before_first_measured_timer",
+            "stderr": "subprocess.DEVNULL",
+            "stdout_artifact": "collector/power_samples_rank_zero_node.csv",
+            "stop": "after_all_30_measured_steps"
+          },
+          "collector_period_ms": 250,
+          "collector_scope": "global-rank-zero-node",
+          "estimator": {
+            "function": "statistics.median",
+            "input": "30_authoritative_rank_zero_measured_step_durations",
+            "measured_steps_included": 30,
+            "warmup_steps_excluded": 5
+          },
+          "measured_steps": 30,
+          "profile_schema": "benchguard.p10.ls6.structured-timing-profile.v1",
+          "run_estimator": "median",
+          "timer": {
+            "authoritative_global_rank": 0,
+            "clock": "time.perf_counter",
+            "duration_unit": "milliseconds",
+            "excluded": [
+              "input_and_target_generation",
+              "gradient_zeroing",
+              "pre_start_device_synchronization",
+              "loss_scalar_transfer_and_step_recording",
+              "collector_start_and_stop",
+              "post_loop_rank_barrier"
+            ],
+            "included_ordered": [
+              "bf16_autocast_model_forward",
+              "fp32_logits_cross_entropy_loss",
+              "loss_backward_with_ddp_gradient_reduction",
+              "adamw_optimizer_step",
+              "final_torch_cuda_synchronize_rank_local_device"
+            ],
+            "per_step_barrier": false,
+            "post_loop_barrier": "outside_all_step_timers",
+            "pre_start_ordered": [
+              "generate_rank_local_inputs_and_targets",
+              "optimizer.zero_grad(set_to_none=True)",
+              "torch.cuda.synchronize(rank_local_device)"
+            ],
+            "recorded_on_every_rank": true,
+            "scope": "rank_local_cuda_device",
+            "start": "immediately_before_bf16_autocast_forward",
+            "stop": "immediately_after_final_device_synchronization",
+            "warmup_durations_retained_as_diagnostics": true
+          },
+          "warmup_steps": 5
+        },
+        "tokens_per_step": 49152,
+        "warmup_steps": 5,
+        "workload_kind": "synthetic_transformer_training"
+      },
+      "workload_source_sha256": "9a76df0982517a13a91bd94d5d057d7a1b71c682342512751fbe266dc19d2910",
+      "world_size": 6
+    }
+  },
+  "schema_version": "1.1.0",
+  "software": {
+    "code_commit": null,
+    "collective_library": {
+      "observed_backend": "nccl",
+      "packages": {}
+    },
+    "driver": {
+      "accelerator_vendor": "nvidia",
+      "accelerators": [
+        {
+          "index": 0,
+          "memory_mib": 40960,
+          "name": "NVIDIA A100-PCIE-40GB",
+          "pci_bus_id": "00000000:21:00.0",
+          "uuid": "GPU-68905ce7-c192-4b9d-e032-d852548f0dbb"
+        },
+        {
+          "index": 1,
+          "memory_mib": 40960,
+          "name": "NVIDIA A100-PCIE-40GB",
+          "pci_bus_id": "00000000:81:00.0",
+          "uuid": "GPU-ee7a93a5-58ed-433a-3598-298621b998fb"
+        },
+        {
+          "index": 2,
+          "memory_mib": 40960,
+          "name": "NVIDIA A100-PCIE-40GB",
+          "pci_bus_id": "00000000:E2:00.0",
+          "uuid": "GPU-43b27998-c1c8-c792-1e65-d52af0825309"
+        }
+      ],
+      "host": {
+        "logical_cpu_count": 128,
+        "machine": "x86_64",
+        "processor": "x86_64",
+        "release": "4.18.0-553.150.1.el8_10.x86_64",
+        "system": "Linux"
+      },
+      "probe_evidence": {
+        "nvidia_smi": {
+          "available": true,
+          "returncode": 0,
+          "stderr": ""
+        },
+        "xpu_smi": {
+          "result": {
+            "available": false,
+            "device_count": 0,
+            "devices": [],
+            "runtime_version": null
+          },
+          "returncode": 0,
+          "source": "torch_xpu"
+        }
+      },
+      "version": "570.195.03"
+    },
+    "environment_digest": "e29320e402d129d9c471c9a3dbd67bcb73a08da375ef2ca849812a26221773e1",
+    "framework": {
+      "packages": {
+        "torch": "2.9.1"
+      },
+      "runtime": {
+        "cuda_available": true,
+        "cuda_runtime": "12.8",
+        "distributed_available": true,
+        "hip_runtime": null,
+        "version": "2.9.1+cu128",
+        "xpu_available": false
+      }
+    },
+    "launcher": {
+      "kind": "slurm",
+      "python_executable": "/opt/apps/python/3.12.11/bin/python3",
+      "python_version": "3.12.11"
+    },
+    "nondefault_environment": {
+      "BENCHGUARD_P10_COMPUTE_ENVIRONMENT_PATH": "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/compute_environment.json",
+      "BENCHGUARD_P10_COMPUTE_ENVIRONMENT_SHA256": "6e9fcaa419867d2aa96d8ee5aea2129f8d299d8c70d94f743d93ea51626cf546",
+      "LD_LIBRARY_PATH": "/opt/apps/cuda/12.8/lib64:/opt/apps/python/3.12.11/lib:/usr/lib64",
+      "MASTER_ADDR": "c301-003",
+      "MASTER_PORT": "24104",
+      "NCCL_DEBUG": "INFO",
+      "NCCL_DEBUG_FILE": "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/runs/p10_ls6_preflight_rdma_on/nccl.%h.%p.log",
+      "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV",
+      "NCCL_IB_DISABLE": "0",
+      "OMP_NUM_THREADS": "1",
+      "PATH": "/opt/apps/cuda/12.8/bin:/opt/apps/python/3.12.11/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin",
+      "SLURM_CLUSTER_NAME": "lonestar6",
+      "SLURM_COMMAND": "sbatch",
+      "SLURM_CONF": "/etc/slurm/slurm.conf",
+      "SLURM_CPUS_ON_NODE": "128",
+      "SLURM_CPUS_PER_TASK": "128",
+      "SLURM_GTIDS": "0",
+      "SLURM_JOBID": "3418932",
+      "SLURM_JOB_ACCOUNT": "<account>",
+      "SLURM_JOB_CPUS_PER_NODE": "128(x2)",
+      "SLURM_JOB_END_TIME": "1788691080",
+      "SLURM_JOB_GID": "816108",
+      "SLURM_JOB_ID": "3418932",
+      "SLURM_JOB_NAME": "bg-p10-ls6-preflight-a01-a12",
+      "SLURM_JOB_NODELIST": "c301-[003-004]",
+      "SLURM_JOB_NUM_NODES": "2",
+      "SLURM_JOB_PARTITION": "gpu-a100-dev",
+      "SLURM_JOB_QOS": "qdefault",
+      "SLURM_JOB_START_TIME": "1788689640",
+      "SLURM_JOB_UID": "877463",
+      "SLURM_JOB_USER": "<user>",
+      "SLURM_LOCALID": "0",
+      "SLURM_NNODES": "2",
+      "SLURM_NODEID": "0",
+      "SLURM_NODELIST": "c301-[003-004]",
+      "SLURM_NPROCS": "2",
+      "SLURM_NTASKS": "2",
+      "SLURM_NTASKS_PER_NODE": "1",
+      "SLURM_PRIO_PROCESS": "0",
+      "SLURM_PROCID": "0",
+      "SLURM_QUEUE": "gpu-a100-dev",
+      "SLURM_SUBMIT_DIR": "/home1/08447/<user>",
+      "SLURM_SUBMIT_HOST": "login1.ls6.tacc.utexas.edu",
+      "SLURM_TACC_ACCOUNT": "<account>",
+      "SLURM_TACC_CORES": "2",
+      "SLURM_TACC_JOBNAME": "bg-p10-ls6-preflight-a01-a12",
+      "SLURM_TACC_NCORES_SET": "1",
+      "SLURM_TACC_NNODES_SET": "1",
+      "SLURM_TACC_NODES": "2",
+      "SLURM_TACC_RUNLIMIT_MINS": "24",
+      "SLURM_TASKS_PER_NODE": "1(x2)",
+      "SLURM_TASK_PID": "282398",
+      "SLURM_TOPOLOGY_ADDR": "c301-003",
+      "SLURM_TOPOLOGY_ADDR_PATTERN": "node",
+      "SLURM_TRES_PER_TASK": "cpu:128",
+      "TORCH_NCCL_ASYNC_ERROR_HANDLING": "1"
+    }
+  },
+  "topology": {
+    "devices_per_node": 3,
+    "interconnect": {
+      "infiniband_devices": [
+        {
+          "firmware_version": "20.32.2004",
+          "name": "mlx5_0",
+          "node_guid": "b8ce:f603:0050:5f70",
+          "node_type": "1: CA"
+        }
+      ],
+      "network_interfaces": [
+        "em1",
+        "eno12399",
+        "eno12409",
+        "eno12419",
+        "eno12429",
+        "eno8403",
+        "ib0",
+        "lo"
+      ]
+    },
+    "node_count": 2,
+    "rank_semantics": "card",
+    "rank_to_device": [
+      {
+        "device": "GPU-68905ce7-c192-4b9d-e032-d852548f0dbb",
+        "hostname": "c301-003.ls6.tacc.utexas.edu",
+        "rank": 0
+      },
+      {
+        "device": "GPU-ee7a93a5-58ed-433a-3598-298621b998fb",
+        "hostname": "c301-003.ls6.tacc.utexas.edu",
+        "rank": 1
+      },
+      {
+        "device": "GPU-43b27998-c1c8-c792-1e65-d52af0825309",
+        "hostname": "c301-003.ls6.tacc.utexas.edu",
+        "rank": 2
+      },
+      {
+        "device": "GPU-bc48391b-c6ad-685d-9607-fd02aff2e8d6",
+        "hostname": "c301-004.ls6.tacc.utexas.edu",
+        "rank": 3
+      },
+      {
+        "device": "GPU-da07da9d-6305-11d9-5b72-799f42474172",
+        "hostname": "c301-004.ls6.tacc.utexas.edu",
+        "rank": 4
+      },
+      {
+        "device": "GPU-ca6a9400-eafa-2b23-33a0-362266b830e6",
+        "hostname": "c301-004.ls6.tacc.utexas.edu",
+        "rank": 5
+      }
+    ],
+    "world_size": 6
+  },
+  "transport": {
+    "deciding_environment": {
+      "NCCL_DEBUG": "INFO",
+      "NCCL_DEBUG_FILE": "/work/08447/<user>/ls6/benchguard-p10-ls6/submissions/p10_ls6_preflight_a01/attempt-12/runs/p10_ls6_preflight_rdma_on/nccl.%h.%p.log",
+      "NCCL_DEBUG_SUBSYS": "INIT,NET,ENV",
+      "NCCL_IB_DISABLE": "0"
+    },
+    "observed_backend": "nccl",
+    "observed_transport": "rdma",
+    "requested_backend": null
+  },
+  "workload": {
+    "dataset": {
+      "base_seed": 2485610278513140778,
+      "profile": {
+        "determinism_scope": "input_and_target_stream_under_bound_torch_cuda_stack",
+        "generator_class": "torch.Generator",
+        "generator_device": "rank_local_cuda",
+        "generator_reset_between_warmup_and_measurement": false,
+        "generator_seed_frequency": "once_per_rank_before_all_35_steps",
+        "generator_seed_rule": "registered_base_seed_plus_global_rank",
+        "inputs": {
+          "device": "rank_local_cuda",
+          "dtype": "torch.int64",
+          "function": "torch.randint",
+          "high_exclusive": 8192,
+          "layout": "torch.strided",
+          "low_inclusive": 0,
+          "pin_memory": false,
+          "requires_grad": false,
+          "shape": [
+            8,
+            1024
+          ]
+        },
+        "model_initialization_seed_api": "torch.manual_seed",
+        "model_initialization_seed_rule": "registered_base_seed",
+        "per_step_call_order": [
+          "inputs",
+          "targets"
+        ],
+        "stream_relation": "successive_draws_from_one_rank_local_generator",
+        "targets": {
+          "device": "rank_local_cuda",
+          "dtype": "torch.int64",
+          "function": "torch.randint",
+          "high_exclusive": 8192,
+          "layout": "torch.strided",
+          "low_inclusive": 0,
+          "pin_memory": false,
+          "requires_grad": false,
+          "shape": [
+            8,
+            1024
+          ]
+        }
+      }
+    },
+    "global_batch_size": 48,
+    "model": {
+      "activation_checkpointing": false,
+      "causal_attention_mask": false,
+      "class": "TinyTransformerLM",
+      "construction_device": "cpu",
+      "embedding_head_weight_tying": false,
+      "final_layer_norm": {
+        "bias": true,
+        "elementwise_affine": true,
+        "eps": 1e-05,
+        "normalized_shape": 512
+      },
+      "language_model_head": {
+        "bias": true,
+        "class": "torch.nn.Linear",
+        "in_features": 512,
+        "out_features": 8192
+      },
+      "parameter_initialization": "pytorch_2.9.1_module_defaults",
+      "placement_before_ddp": "rank_local_cuda",
+      "positional_encoding": false,
+      "token_embedding": {
+        "class": "torch.nn.Embedding",
+        "embedding_dim": 512,
+        "max_norm": null,
+        "norm_type": 2.0,
+        "num_embeddings": 8192,
+        "padding_idx": null,
+        "scale_grad_by_freq": false,
+        "sparse": false
+      },
+      "trainable_parameter_count": 27312128,
+      "training_mode": true,
+      "transformer_blocks": {
+        "attention_residual": true,
+        "count": 6,
+        "first_layer_norm": {
+          "bias": true,
+          "elementwise_affine": true,
+          "eps": 1e-05,
+          "normalized_shape": 512
+        },
+        "layout": "pre_norm_self_attention_then_pre_norm_mlp",
+        "mlp": {
+          "activation": "torch.nn.GELU",
+          "gelu_approximate": "none",
+          "hidden_features": 2048,
+          "input_features": 512,
+          "linear_bias": true,
+          "output_features": 512
+        },
+        "mlp_residual": true,
+        "second_layer_norm": {
+          "bias": true,
+          "elementwise_affine": true,
+          "eps": 1e-05,
+          "normalized_shape": 512
+        },
+        "self_attention": {
+          "add_bias_kv": false,
+          "add_zero_attn": false,
+          "batch_first": true,
+          "bias": true,
+          "class": "torch.nn.MultiheadAttention",
+          "dropout": 0.0,
+          "embed_dim": 512,
+          "forward_attention_mask": null,
+          "forward_is_causal": false,
+          "forward_key_padding_mask": null,
+          "forward_need_weights": false,
+          "head_dim": 64,
+          "kdim": null,
+          "num_heads": 8,
+          "vdim": null
+        }
+      }
+    },
+    "optimizer": {
+      "amsgrad": false,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "capturable": false,
+      "class": "torch.optim.AdamW",
+      "differentiable": false,
+      "eps": 1e-08,
+      "foreach": false,
+      "fused": null,
+      "gradient_accumulation_steps": 1,
+      "gradient_clipping": null,
+      "lr": 0.001,
+      "maximize": false,
+      "optimizer_steps_per_generated_batch": 1,
+      "parameter_source": "distributed_model.parameters",
+      "scheduler": null,
+      "weight_decay": 0.01,
+      "zero_grad_set_to_none": true
+    },
+    "per_rank_batch_size": 8,
+    "precision": "torch.int64",
+    "sequence_length": 1024,
+    "tokens_per_step": 49152,
+    "workload_hash": "b163fa008d209fd2ccc9e1df92240a360015b0e9e4ba2bc3301e4ed6217dfe8d"
+  }
+}

@@ -1,0 +1,44 @@
+﻿=== 1. 11-19 JSON summary keys for W-large (E3, retention, energy ratio) ===
+ddp: E3_SYS 0.5117 [0.5109, 0.5126]; E3_default 0.0493 [0.0470, 0.0517]; rho3_SYS 1.3714 [1.2619, 1.4809]; energy_ratio3_SYS 1.5100 [1.4850, 1.5350]
+fsdp2: E3_SYS 0.4893 [0.3851, 0.5935]; E3_default 0.1027 [0.0918, 0.1136]; rho3_SYS 1.4328 [1.0463, 1.8193]; energy_ratio3_SYS 1.5384 [1.4310, 1.6458]
+megatron: E3_SYS 0.4810 [0.4802, 0.4818]; E3_default 0.0590 [0.0579, 0.0600]; rho3_SYS 1.9162 [1.6614, 2.1710]; energy_ratio3_SYS 1.3713 [1.3680, 1.3746]
+tp: E3_SYS 0.3741 [0.3147, 0.4334]; E3_default 0.0800 [0.0744, 0.0855]; rho3_SYS 1.9570 [1.2862, 2.6279]; energy_ratio3_SYS 1.8851 [1.7818, 1.9885]
+
+=== 2. 11-22 W-large E3 on 3 GPUs, own one-GPU base, paired by position in the values lists (n=3, t=4.303) ===
+gpu run row keys: ['attempt', 'failure', 'final', 'gpus', 'host', 'job_id', 'job_node_s', 'launch_to_exit_s', 'loss_first', 'loss_flat', 'loss_last', 'loss_max', 'method', 'n_measured', 'nccl', 'overhead_s', 'phase', 'round', 'run_id', 'status', 'step_s', 'tok_s', 'valid']
+ddp 3g_SYS: E3 0.512 [0.506, 0.518]
+ddp 3g_default: E3 0.052 [0.043, 0.061]
+ddp 2g_SYS: E2 0.602 [0.596, 0.608]
+ddp 2g_default: E2 0.601 [0.593, 0.610]
+fsdp2 3g_SYS: E3 0.474 [0.308, 0.640]
+fsdp2 3g_default: E3 0.099 [0.081, 0.118]
+fsdp2 2g_SYS: E2 0.514 [0.261, 0.768]
+fsdp2 2g_default: E2 0.571 [0.394, 0.748]
+megatron 3g_SYS: E3 0.482 [0.480, 0.483]
+megatron 3g_default: E3 0.060 [0.057, 0.062]
+megatron 2g_SYS: E2 0.545 [0.544, 0.546]
+megatron 2g_default: E2 0.544 [0.540, 0.548]
+tp 3g_SYS: E3 0.390 [0.270, 0.510]
+tp 3g_default: E3 0.083 [0.076, 0.090]
+tp 2g_SYS: E2 0.413 [0.205, 0.620]
+tp 2g_default: E2 0.486 [0.388, 0.584]
+
+=== 3. Tex 618: steady-state efficiency at 112 workers over the 0.75 ceiling (analysis/cpu_metrics.csv) ===
+Lonestar6 (AMD EPYC 7763) loky: E_ss 0.5138; over 0.75 0.685
+Lonestar6 (AMD EPYC 7763) threading: E_ss 0.4486; over 0.75 0.598
+Lonestar6 (AMD EPYC 7763) dask: E_ss 0.4599; over 0.75 0.613
+Lonestar6 (AMD EPYC 7763) ray: E_ss 0.4952; over 0.75 0.660
+Stampede3 SPR (Xeon Max 9480) loky: E_ss 0.5035; over 0.75 0.671
+Stampede3 SPR (Xeon Max 9480) threading: E_ss 0.4678; over 0.75 0.624
+Stampede3 SPR (Xeon Max 9480) dask: E_ss 0.4162; over 0.75 0.555
+Stampede3 SPR (Xeon Max 9480) ray: E_ss 0.4324; over 0.75 0.577
+
+=== 4. Tex 586: retention rho = (T1_sess / T1_ss) x (T_ss / T_sess), Lonestar6, 112 workers ===
+Paper values from tab_cpu_perf (T1_ss 236.85, T1_sess 952.44); 11-19 values from cpu_runs_2026-11-19.csv means.
+loky: paper rho 0.714; with the 11-19 T_ss and T_sess and the paper's serial times 0.612
+threading: paper rho 0.710; with the 11-19 T_ss and T_sess and the paper's serial times 0.637
+dask: paper rho 0.657; with the 11-19 T_ss and T_sess and the paper's serial times 0.567
+ray: paper rho 0.480; with the 11-19 T_ss and T_sess and the paper's serial times 0.418
+
+=== 5. Dask complete session on Table V workload, extrapolated with the 11-23 default/benchmark ratio (not measured) ===
+28.16 x 27.15 / 31.05 = 24.62 s (threading 26.66, Loky 23.22, Ray 35.80 in tab_cpu_perf)

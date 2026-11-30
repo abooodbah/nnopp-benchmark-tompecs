@@ -1,0 +1,30 @@
+Warning: The cache directory for DeepSpeed Triton autotune, /home1/08447/<user>/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.
+Warning: The cache directory for DeepSpeed Triton autotune, /home1/08447/<user>/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.
+SEED_LAYERS=False BASE_SEED=1234 SEED_FN=None
+Using topology: {ProcessCoord(pipe=0, data=0): 0, ProcessCoord(pipe=1, data=0): 1}
+stage=0 layers=4
+     0: Embed
+     1: Block
+     2: Block
+     3: Block
+stage=1 layers=4
+     4: Block
+     5: Block
+     6: Block
+     7: Head
+  loss: loss_fn
+[2026-10-22 17:12:13,717] [WARNING] [engine.py:1963:_do_optimizer_sanity_check] **** BF16 gradient accumulation is not safe numerically with large number of accumulation steps, proceed with caution *****
+[2026-10-22 17:12:13,717] [WARNING] [engine.py:1963:_do_optimizer_sanity_check] **** BF16 gradient accumulation is not safe numerically with large number of accumulation steps, proceed with caution *****
+begin bf16_optimizer
+MA 0.04 GB         Max_MA 0.07 GB         CA 0.08 GB         Max_CA 0 GB 
+CPU Virtual Memory:  used = 21.02 GB, percent = 2.1%
+before initializing group 0
+MA 0.04 GB         Max_MA 0.04 GB         CA 0.08 GB         Max_CA 0 GB 
+CPU Virtual Memory:  used = 21.02 GB, percent = 2.1%
+after initializing group 0
+MA 0.12 GB         Max_MA 0.12 GB         CA 0.19 GB         Max_CA 0 GB 
+CPU Virtual Memory:  used = 21.02 GB, percent = 2.1%
+end bf16_ optimizer
+MA 0.12 GB         Max_MA 0.12 GB         CA 0.19 GB         Max_CA 0 GB 
+CPU Virtual Memory:  used = 21.02 GB, percent = 2.1%
+{"config": "ext_pp_1node_stages2", "repeat": "r01", "mean_ms": 42.04, "mtok_s": 0.195, "steps_w": 335.7375, "ga": 8}

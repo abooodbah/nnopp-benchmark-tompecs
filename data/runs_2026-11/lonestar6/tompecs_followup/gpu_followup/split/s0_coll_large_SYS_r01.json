@@ -1,0 +1,75 @@
+{
+ "what": "coll",
+ "size": "large",
+ "world": 3,
+ "block_params": 28331520,
+ "root_params": 25177088,
+ "layers": 24,
+ "results": [
+  {
+   "label": "probe_repeat_1.4GB_bf16",
+   "op": "all_reduce",
+   "dtype": "torch.bfloat16",
+   "bytes": 1410000000,
+   "seconds": 0.12849272397579625,
+   "busbw_GBps": 14.631178652217923
+  },
+  {
+   "label": "block_all_gather_bf16",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 56663040,
+   "seconds": 0.002720046992180869,
+   "busbw_GBps": 13.887760067598174
+  },
+  {
+   "label": "block_reduce_scatter_fp32",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 113326080,
+   "seconds": 0.0055382940045092255,
+   "busbw_GBps": 13.641514866940492
+  },
+  {
+   "label": "root_all_gather_bf16",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 50354172,
+   "seconds": 0.004233309504343197,
+   "busbw_GBps": 7.9298355023555835
+  },
+  {
+   "label": "root_reduce_scatter_fp32",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 100708344,
+   "seconds": 0.004917053505778313,
+   "busbw_GBps": 13.654294369809321
+  },
+  {
+   "label": "sweep_all_gather_1MB",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 1048572,
+   "seconds": 0.0001321540039498359,
+   "busbw_GBps": 5.289646768972284
+  },
+  {
+   "label": "sweep_reduce_scatter_1MB",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 1048572,
+   "seconds": 0.0001010604901239276,
+   "busbw_GBps": 6.917124577001135
+  }
+ ],
+ "exchange_per_step_s_if_serial": 0.27263167474302463,
+ "nccl_env": {
+  "NCCL_P2P_LEVEL": "SYS"
+ },
+ "host": "c301-002.ls6.tacc.utexas.edu",
+ "torch": "2.11.0+cu128",
+ "nccl": "(2, 28, 9)",
+ "job": "3596099",
+ "label": "s0_coll_large_SYS_r01"
+}

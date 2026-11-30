@@ -1,0 +1,95 @@
+=== CPU defaults run (cpu_defaults_2026-11-23.json), 112 task slots, Lonestar6, four-case sum, node-s, 3 rounds ===
+alternative = the benchmark's harness settings; default = the library's plain default at the same 112 slots
+Loky [end_to_end]: C 69.3; R_benchmark 64.7 [62.6, 66.7]; R_default 65.4 [58.3, 72.5]; R* 64.2 [62.3, 66.1]; pick default
+   R_default - R_benchmark 0.8 [-4.5, 6.0]; per round 3.1, -1.1, 0.3; one sign False; distinguishable False
+   raw, per-case hindsight (run file): U 0.982 [0.906, 1.058] (mean of per-round ratios; per round 0.947, 1.005, 0.993); H* of means 55.41
+   raw, section 3.1 as written: min(1, mean R_benchmark / mean R_default) = 0.988; R_benchmark / R_default per round 0.989 [0.911, 1.067] (of means 0.988); H* 89.95
+   after the rule: U 1.000, H* never (not distinguishable)
+   current U(H), count fixed: tau = C/R 1.06; U(1) 0.476 [0.466, 0.487], U(10) 0.888 [0.828, 0.947], U(100) 0.971 [0.897, 1.045]
+   note C payoff 0.000 (before the cap at 0: -1.061 [-1.173, -0.948]); cost-inclusive A(1) 1.000
+Loky [launch_to_exit]: C 78.6; R_benchmark 69.3 [67.0, 71.6]; R_default 71.5 [61.6, 81.4]; R* 69.2 [65.5, 72.9]; pick default
+   R_default - R_benchmark 2.2 [-6.3, 10.7]; per round 4.9, -1.7, 3.3; one sign False; distinguishable False
+   raw, per-case hindsight (run file): U 0.969 [0.880, 1.058] (mean of per-round ratios; per round 0.941, 1.010, 0.956); H* of means 33.99
+   raw, section 3.1 as written: min(1, mean R_benchmark / mean R_default) = 0.969; R_benchmark / R_default per round 0.971 [0.854, 1.088] (of means 0.969); H* 36.01
+   after the rule: U 1.000, H* never (not distinguishable)
+   current U(H), count fixed: tau = C/R 1.10; U(1) 0.461 [0.450, 0.472], U(10) 0.873 [0.804, 0.941], U(100) 0.958 [0.872, 1.045]
+   note C payoff 0.000 (before the cap at 0: -1.102 [-1.257, -0.948]); cost-inclusive A(1) 1.000
+Threading [end_to_end]: C 73.2; R_benchmark 72.3 [64.2, 80.4]; R_default 72.0 [70.4, 73.6]; R* 71.8 [66.4, 77.3]; pick default
+   R_default - R_benchmark -0.3 [-7.7, 7.0]; per round -0.7, 2.8, -3.1; one sign False; distinguishable False
+   raw, per-case hindsight (run file): U 0.998 [0.933, 1.063] (mean of per-round ratios; per round 1.004, 0.969, 1.021); H* of means 516.50
+   raw, section 3.1 as written: min(1, mean R_benchmark / mean R_default) = 1.000; R_benchmark / R_default per round 1.004 [0.903, 1.106] (of means 1.004); H* never
+   after the rule: U 1.000, H* never (not distinguishable)
+   current U(H), count fixed: tau = C/R 1.02; U(1) 0.495 [0.460, 0.529], U(10) 0.906 [0.846, 0.966], U(100) 0.988 [0.923, 1.053]
+   note C payoff 0.000 (before the cap at 0: -1.017 [-1.040, -0.995]); cost-inclusive A(1) 1.000
+Threading [launch_to_exit]: C 77.9; R_benchmark 78.1 [71.1, 85.1]; R_default 76.1 [74.9, 77.2]; R* 76.1 [74.9, 77.2]; pick default
+   R_default - R_benchmark -2.0 [-8.8, 4.7]; per round -3.7, 1.1, -3.5; one sign False; distinguishable False
+   raw, per-case hindsight (run file): U 1.000 [1.000, 1.000] (mean of per-round ratios; per round 1.000, 1.000, 1.000); H* of means never
+   raw, section 3.1 as written: min(1, mean R_benchmark / mean R_default) = 1.000; R_benchmark / R_default per round 1.027 [0.939, 1.115] (of means 1.027); H* never
+   after the rule: U 1.000, H* never (not distinguishable)
+   current U(H), count fixed: tau = C/R 1.02; U(1) 0.494 [0.490, 0.498], U(10) 0.907 [0.906, 0.908], U(100) 0.990 [0.990, 0.990]
+   note C payoff 0.000 (before the cap at 0: -1.024 [-1.040, -1.009]); cost-inclusive A(1) 1.000
+Dask [end_to_end]: C 75.2; R_benchmark 80.3 [78.2, 82.3]; R_default 68.5 [66.5, 70.5]; R* 68.5 [66.5, 70.5]; pick default
+   R_default - R_benchmark -11.8 [-15.2, -8.3]; per round -12.7, -10.2, -12.5; one sign True; distinguishable True
+   raw, per-case hindsight (run file): U 1.000 [1.000, 1.000] (mean of per-round ratios; per round 1.000, 1.000, 1.000); H* of means never
+   raw, section 3.1 as written: min(1, mean R_benchmark / mean R_default) = 1.000; R_benchmark / R_default per round 1.172 [1.118, 1.226] (of means 1.172); H* never
+   after the rule: U 1.000, H* never (default faster)
+   current U(H), count fixed: tau = C/R 1.10; U(1) 0.477 [0.469, 0.484], U(10) 0.901 [0.898, 0.904], U(100) 0.989 [0.989, 0.989]
+   note C payoff 0.000 (before the cap at 0: -1.098 [-1.130, -1.066]); cost-inclusive A(1) 1.000
+Dask [launch_to_exit]: C 80.7; R_benchmark 84.8 [83.1, 86.4]; R_default 73.3 [70.1, 76.4]; R* 73.3 [70.1, 76.4]; pick default
+   R_default - R_benchmark -11.5 [-15.0, -8.0]; per round -10.9, -10.5, -13.1; one sign True; distinguishable True
+   raw, per-case hindsight (run file): U 1.000 [1.000, 1.000] (mean of per-round ratios; per round 1.000, 1.000, 1.000); H* of means never
+   raw, section 3.1 as written: min(1, mean R_benchmark / mean R_default) = 1.000; R_benchmark / R_default per round 1.157 [1.103, 1.211] (of means 1.157); H* never
+   after the rule: U 1.000, H* never (default faster)
+   current U(H), count fixed: tau = C/R 1.10; U(1) 0.476 [0.465, 0.487], U(10) 0.901 [0.897, 0.905], U(100) 0.989 [0.989, 0.990]
+   note C payoff 0.000 (before the cap at 0: -1.102 [-1.149, -1.054]); cost-inclusive A(1) 1.000
+Ray [end_to_end]: C 115.5; R_benchmark 114.6 [104.5, 124.6]; R_default 113.8 [112.7, 114.8]; R* 113.2 [110.3, 116.2]; pick default
+   R_default - R_benchmark -0.8 [-10.1, 8.5]; per round 1.2, 1.5, -5.1; one sign False; distinguishable False
+   raw, per-case hindsight (run file): U 0.995 [0.967, 1.023] (mean of per-round ratios; per round 1.005, 0.998, 0.983); H* of means 209.24
+   raw, section 3.1 as written: min(1, mean R_benchmark / mean R_default) = 1.000; R_benchmark / R_default per round 1.007 [0.925, 1.089] (of means 1.007); H* never
+   after the rule: U 1.000, H* never (not distinguishable)
+   current U(H), count fixed: tau = C/R 1.02; U(1) 0.494 [0.481, 0.507], U(10) 0.903 [0.879, 0.928], U(100) 0.985 [0.958, 1.013]
+   note C payoff 0.000 (before the cap at 0: -1.015 [-1.025, -1.005]); cost-inclusive A(1) 1.000
+Ray [launch_to_exit]: C 119.9; R_benchmark 119.7 [107.9, 131.5]; R_default 119.6 [115.2, 124.1]; R* 119.1 [111.8, 126.4]; pick default
+   R_default - R_benchmark -0.0 [-15.7, 15.7]; per round 3.7, 3.6, -7.3; one sign False; distinguishable False
+   raw, per-case hindsight (run file): U 0.996 [0.903, 1.088] (mean of per-round ratios; per round 0.976, 0.973, 1.039); H* of means 220.57
+   raw, section 3.1 as written: min(1, mean R_benchmark / mean R_default) = 1.000; R_benchmark / R_default per round 1.001 [0.868, 1.133] (of means 1.000); H* never
+   after the rule: U 1.000, H* never (not distinguishable)
+   current U(H), count fixed: tau = C/R 1.00; U(1) 0.497 [0.459, 0.535], U(10) 0.905 [0.824, 0.986], U(100) 0.986 [0.895, 1.077]
+   note C payoff 0.000 (before the cap at 0: -1.002 [-1.040, -0.965]); cost-inclusive A(1) 1.000
+
+Figures quoted in the update section (complete session):
+Dask: difference as a share of the benchmark setting's time 14.7%; calibration means benchmark 20.09 s, default 17.50 s; half-width of the difference 3.4 s
+Loky: half-width of R_default - R_benchmark 5.3 s = 8.0% of R_default; half-width of the hindsight U 0.076
+Threading: half-width of R_default - R_benchmark 7.4 s = 10.2% of R_default; half-width of the hindsight U 0.065
+Ray: half-width of R_default - R_benchmark 9.3 s = 8.2% of R_default; half-width of the hindsight U 0.028
+hindsight U, Ray minus Loky: 0.013
+two printed decimals, raw hindsight U: Loky 0.98, Threading 1.00, Dask 1.00, Ray 1.00; raw section 3.1 U: Loky 0.99, Threading 1.00, Dask 1.00, Ray 1.00; U(100): Loky 0.97, Threading 0.99, Dask 0.99, Ray 0.99
+GPU pairing: per-candidate value lists are in round order ['r01', 'r02', 'r03']
+
+CPU per case (complete session), mean benchmark / mean default and the paired difference default - benchmark:
+Loky: N=168,K=4: 26.08 / 25.60 = 1.019, diff -0.48 [-1.22, 0.26]; N=56,K=4: 16.94 / 17.11 = 0.990, diff 0.18 [-0.91, 1.26]; N=168,K=1: 11.92 / 12.46 = 0.957, diff 0.54 [-1.41, 2.49]; N=56,K=1: 9.72 / 10.25 = 0.948, diff 0.54 [-2.47, 3.54]
+Threading: N=168,K=4: 30.26 / 30.40 = 0.995, diff 0.14 [-4.57, 4.85]; N=56,K=4: 18.05 / 17.78 = 1.015, diff -0.27 [-1.15, 0.61]; N=168,K=1: 13.83 / 13.66 = 1.013, diff -0.17 [-1.05, 0.70]; N=56,K=1: 10.16 / 10.14 = 1.002, diff -0.02 [-2.81, 2.76]
+Dask: N=168,K=4: 31.05 / 27.15 = 1.144, diff -3.90 [-7.26, -0.54] (distinguishable); N=56,K=4: 20.48 / 17.48 = 1.172, diff -3.00 [-3.81, -2.19] (distinguishable); N=168,K=1: 15.82 / 13.15 = 1.204, diff -2.68 [-6.22, 0.86]; N=56,K=1: 12.90 / 10.70 = 1.205, diff -2.20 [-3.90, -0.50] (distinguishable)
+Ray: N=168,K=4: 39.78 / 39.05 = 1.019, diff -0.73 [-8.95, 7.49]; N=56,K=4: 29.03 / 28.40 = 1.022, diff -0.63 [-5.30, 4.03]; N=168,K=1: 24.22 / 24.67 = 0.982, diff 0.45 [-1.83, 2.73]; N=56,K=1: 21.54 / 21.64 = 0.995, diff 0.10 [-0.81, 1.02]
+
+U* across the four libraries x two settings at 112 slots (post hoc pick rule: lowest calibration mean):
+pick joblib default (calibration mean 16.76 s); C 333.1; R 65.4 [58.3, 72.5]; R* 64.2 [62.3, 66.1]; U*(10) 0.650 [0.623, 0.677], U*(100) 0.934 [0.867, 1.002], U*(1000) 0.977 [0.902, 1.052]; hindsight per case: N=168,K=4 joblib default, N=56,K=4 joblib benchmark, N=168,K=1 joblib benchmark, N=56,K=1 joblib benchmark
+
+=== GPU W-large, Lonestar6 A100, 11-22 (usefulness_method_2026-11-22.json), whole job, node-s, 3 rounds ===
+alternative = direct copies (NCCL_P2P_LEVEL=SYS); default = default settings at the same GPU count
+DDP 2 GPUs: C 83.4; R_default 545.3 [519.4, 571.2]; R_alt 540.9 [527.8, 553.9]; R_default - R_alt 4.4 [-22.0, 30.9] (per round -3.3, 0.0, 16.6); distinguishable False; raw U 0.992, raw H* 18.772; after the rule U 1.000, H* never (not distinguishable)
+DDP 3 GPUs: C 154.1; R_default 3945.2 [3245.3, 4645.2]; R_alt 436.8 [406.5, 467.0]; R_default - R_alt 3508.5 [2834.4, 4182.6] (per round 3195.2, 3659.7, 3670.5); distinguishable True; raw U 0.111, raw H* 0.044; after the rule U 0.111, H* 0.044 (alternative faster)
+FSDP2 2 GPUs: C 77.9; R_default 745.5 [626.9, 864.0]; R_alt 832.2 [608.8, 1055.6]; R_default - R_alt -86.8 [-233.1, 59.6] (per round -129.6, -19.6, -111.1); distinguishable False; raw U 1.000, raw H* never; after the rule U 1.000, H* never (not distinguishable)
+FSDP2 3 GPUs: C 130.7; R_default 2729.9 [2627.5, 2832.4]; R_alt 614.3 [485.0, 743.6]; R_default - R_alt 2115.7 [1941.8, 2289.6] (per round 2102.2, 2191.4, 2053.4); distinguishable True; raw U 0.225, raw H* 0.062; after the rule U 0.225, H* 0.062 (alternative faster)
+Megatron Core 2 GPUs: C 135.6; R_default 1412.7 [1382.5, 1442.9]; R_alt 1415.5 [1398.0, 1433.0]; R_default - R_alt -2.8 [-33.8, 28.2] (per round -9.4, -10.5, 11.6); distinguishable False; raw U 1.000, raw H* never; after the rule U 1.000, H* never (not distinguishable)
+Megatron Core 3 GPUs: C 200.5; R_default 8318.9 [8017.0, 8620.9]; R_alt 1093.2 [1069.5, 1116.9]; R_default - R_alt 7225.7 [6900.1, 7551.3] (per round 7085.6, 7345.3, 7246.3); distinguishable True; raw U 0.131, raw H* 0.028; after the rule U 0.131, H* 0.028 (alternative faster)
+TP 2 GPUs: C 98.2; R_default 1202.3 [936.7, 1467.8]; R_alt 1432.7 [745.0, 2120.5]; R_default - R_alt -230.5 [-1075.7, 614.8] (per round 37.1, -613.4, -115.1); distinguishable False; raw U 1.000, raw H* never; after the rule U 1.000, H* never (not distinguishable)
+TP 3 GPUs: C 129.8; R_default 4519.9 [4119.7, 4920.1]; R_alt 1023.4 [700.9, 1345.8]; R_default - R_alt 3496.5 [3325.6, 3667.5] (per round 3530.1, 3417.4, 3542.2); distinguishable True; raw U 0.226, raw H* 0.037; after the rule U 0.226, H* 0.037 (alternative faster)
+
+=== Cells with a measured value on the 18-cell grid (8 CPU, 6 W-small Stampede3, 4 W-large Lonestar6) ===
+note E bounded rule: 4 before, 4 added (Lonestar6 CPU at 112 slots, 11-22 workload), 8 after
+R*/R_default: 4 before, 4 added (Lonestar6 CPU at 112 slots, 11-22 workload), 8 after
+current U(H), count fixed: 4 before, 4 added (Lonestar6 CPU at 112 slots, 11-22 workload), 8 after
+note C: 4 before, 4 added (Lonestar6 CPU at 112 slots, 11-22 workload), 8 after
+note A/B: 18 before, 0 added (Lonestar6 CPU at 112 slots, 11-22 workload), 18 after
+note D: 4 before, 0 added (Lonestar6 CPU at 112 slots, 11-22 workload), 4 after

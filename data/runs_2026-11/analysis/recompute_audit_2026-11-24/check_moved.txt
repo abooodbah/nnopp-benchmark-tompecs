@@ -1,0 +1,35 @@
+﻿tokens/s: October (gpu_ext2610.csv row, mean of 3 runs) | 11-19 (gpu_runs_2026-11-19.csv) | 11-22 (usefulness_method_2026-11-22.json)
+ddp:
+  one GPU:           Oct 20461 (row 115) | 11-19 20460 [20421, 20498] (CV 0.002, n=6) | 11-22 20395 [20226, 20563] (CV 0.003, n=3)
+  3 GPUs default:    Oct 3000 (row 117) | 11-19 3029 [2883, 3176] (CV 0.039, n=5) | 11-22 3199 [2662, 3736] (CV 0.068, n=3)
+  3 GPUs direct:     Oct 31382 (row 198) | 11-19 31410 [31383, 31437] (CV 0.001, n=6) | 11-22 31333 [31185, 31482] (CV 0.002, n=3)
+  share of peak, one GPU, 11-19: 0.302 [0.301, 0.303] (CV 0.002, n=6)
+fsdp2:
+  one GPU:           Oct 18320 (row 126) | 11-19 14141 [12541, 15741] (CV 0.108, n=6) | 11-22 15481 [12120, 18842] (CV 0.087, n=3)
+  3 GPUs default:    Oct 4394 (row 128) | 11-19 4237 [3793, 4681] (CV 0.084, n=5) | 11-22 4585 [4433, 4737] (CV 0.013, n=3)
+  3 GPUs direct:     Oct 23195 (row 209) | 11-19 20461 [17792, 23130] (CV 0.124, n=6) | 11-22 21862 [17187, 26536] (CV 0.086, n=3)
+  share of peak, one GPU, 11-19: 0.209 [0.185, 0.232] (CV 0.108, n=6)
+megatron:
+  one GPU:           Oct 8340 (row 137) | 11-19 8337 [8323, 8351] (CV 0.002, n=6) | 11-22 8322 [8300, 8344] (CV 0.001, n=3)
+  3 GPUs default:    Oct 1460 (row 139) | 11-19 1475 [1447, 1503] (CV 0.015, n=5) | 11-22 1489 [1434, 1544] (CV 0.015, n=3)
+  3 GPUs direct:     Oct 12028 (row 220) | 11-19 12030 [12021, 12039] (CV 0.001, n=6) | 11-22 12025 [12010, 12040] (CV 0.001, n=3)
+  share of peak, one GPU, 11-19: 0.123 [0.123, 0.123] (CV 0.002, n=6)
+tp:
+  one GPU:           Oct 11037 (row 148) | 11-19 11044 [11024, 11064] (CV 0.002, n=6) | 11-22 11007 [10983, 11032] (CV 0.001, n=3)
+  3 GPUs default:    Oct 2771 (row 150) | 11-19 2651 [2470, 2833] (CV 0.055, n=5) | 11-22 2747 [2512, 2981] (CV 0.034, n=3)
+  3 GPUs direct:     Oct 15411 (row 231) | 11-19 12397 [10409, 14384] (CV 0.153, n=6) | 11-22 12876 [8927, 16824] (CV 0.123, n=3)
+  share of peak, one GPU, 11-19: 0.163 [0.163, 0.163] (CV 0.002, n=6)
+
+October own-base E3 (gpu_ext2610.csv weak_efficiency rows; value, run_min, run_max):
+  DDP default (row 118): 0.0489, runs 0.0469 to 0.0522
+  FSDP2 default (row 129): 0.0799, runs 0.0764 to 0.0853
+  Megatron Core default (row 140): 0.0583, runs 0.0558 to 0.0608
+  TP default (row 151): 0.0837, runs 0.0822 to 0.0848
+  DDP direct (row 199): 0.5112, runs 0.5110 to 0.5115
+  FSDP2 direct (row 210): 0.4220, runs 0.4195 to 0.4236
+  Megatron Core direct (row 221): 0.4807, runs 0.4805 to 0.4809
+  TP direct (row 232): 0.4654, runs 0.4631 to 0.4675
+
+11-22 gpu summary keys for fsdp2: ['C', 'H_star', 'H_star_distinguishable', 'H_star_of_means', 'H_star_rounds', 'R', 'R_default', 'R_default_minus_R', 'R_star', 'R_star_over_R', 'U10', 'U100', 'U1000', 'calibration_node_s', 'calibration_tok_s', 'calibration_tok_s_file', 'default', 'fixed_gpu_count', 'hindsight_best', 'job_node_s_per_candidate', 'measured', 'missing_candidates', 'n_rounds', 'name', 'recommendation', 'recommendation_file', 'recommendation_is_default', 'recommendation_recomputed', 'rounds', 'tau', 'tok_s_per_candidate']
+11-22 gpu run row keys: ['attempt', 'failure', 'final', 'gpus', 'host', 'job_id', 'job_node_s', 'launch_to_exit_s', 'loss_first', 'loss_flat', 'loss_last', 'loss_max', 'method', 'n_measured', 'nccl', 'overhead_s', 'phase', 'round', 'run_id', 'status', 'step_s', 'tok_s', 'valid']
+energy field present in 11-22 GPU records: False

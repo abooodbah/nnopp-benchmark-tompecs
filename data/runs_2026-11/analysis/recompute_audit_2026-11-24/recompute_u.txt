@@ -1,0 +1,148 @@
+﻿=== 1. CPU, case N=168, K=4, window 'resident' (steady state), reference: serial run (T1_s) ===
+row | platform | library | P | T1_s | TP_s | cohorts | sessions | U = T1/(P TP) | efficiency column | U - column | review (cpu_split serial) | U - review
+2 | Lonestar6 | Loky | 14 | 236.85 | 17.4933 | 4 | 6 | 0.9671 | 0.9671 | +0.0e+00 | 0.9671 | +0.0e+00
+3 | Lonestar6 | Loky | 56 | 236.85 | 5.5002 | 4 | 6 | 0.7690 | 0.7690 | +1.1e-16 | 0.7690 | +0.0e+00
+4 | Lonestar6 | Loky | 112 | 236.85 | 4.1160 | 4 | 6 | 0.5138 | 0.5138 | +0.0e+00 | 0.5138 | +0.0e+00
+6 | Lonestar6 | Threading | 14 | 236.85 | 17.6442 | 4 | 6 | 0.9588 | 0.9588 | +0.0e+00 | 0.9588 | +0.0e+00
+7 | Lonestar6 | Threading | 56 | 236.85 | 5.8808 | 4 | 6 | 0.7192 | 0.7192 | +1.1e-16 | 0.7192 | +0.0e+00
+8 | Lonestar6 | Threading | 112 | 236.85 | 4.7137 | 4 | 6 | 0.4486 | 0.4486 | -5.6e-17 | 0.4486 | +0.0e+00
+10 | Lonestar6 | Dask | 14 | 236.85 | 18.4980 | 4 | 6 | 0.9146 | 0.9146 | +0.0e+00 | 0.9146 | +0.0e+00
+11 | Lonestar6 | Dask | 56 | 236.85 | 5.6698 | 4 | 6 | 0.7460 | 0.7460 | +0.0e+00 | 0.7460 | +0.0e+00
+12 | Lonestar6 | Dask | 112 | 236.85 | 4.5987 | 4 | 6 | 0.4599 | 0.4599 | -5.6e-17 | 0.4599 | +0.0e+00
+14 | Lonestar6 | Ray | 14 | 236.85 | 17.8967 | 4 | 6 | 0.9453 | 0.9453 | +0.0e+00 | 0.9453 | +0.0e+00
+15 | Lonestar6 | Ray | 56 | 236.85 | 5.5794 | 4 | 6 | 0.7581 | 0.7581 | -1.1e-16 | 0.7581 | +0.0e+00
+16 | Lonestar6 | Ray | 112 | 236.85 | 4.2706 | 4 | 6 | 0.4952 | 0.4952 | +0.0e+00 | 0.4952 | +0.0e+00
+50 | Stampede3 | Loky | 14 | 297.68 | 21.8015 | 4 | 6 | 0.9753 | 0.9753 | +0.0e+00 | 0.9753 | +0.0e+00
+51 | Stampede3 | Loky | 56 | 297.68 | 7.4100 | 4 | 6 | 0.7174 | 0.7174 | +0.0e+00 | 0.7174 | +0.0e+00
+52 | Stampede3 | Loky | 112 | 297.68 | 5.2783 | 4 | 6 | 0.5035 | 0.5035 | +0.0e+00 | 0.5035 | +0.0e+00
+54 | Stampede3 | Threading | 14 | 297.68 | 26.5059 | 4 | 6 | 0.8022 | 0.8022 | +0.0e+00 | 0.8022 | +0.0e+00
+55 | Stampede3 | Threading | 56 | 297.68 | 8.3283 | 4 | 6 | 0.6383 | 0.6383 | +1.1e-16 | 0.6383 | +0.0e+00
+56 | Stampede3 | Threading | 112 | 297.68 | 5.6809 | 4 | 6 | 0.4678 | 0.4678 | -5.6e-17 | 0.4678 | +0.0e+00
+58 | Stampede3 | Dask | 14 | 297.68 | 21.8422 | 4 | 6 | 0.9735 | 0.9735 | -1.1e-16 | 0.9735 | +0.0e+00
+59 | Stampede3 | Dask | 56 | 297.68 | 7.4432 | 4 | 6 | 0.7142 | 0.7142 | +0.0e+00 | 0.7142 | +0.0e+00
+60 | Stampede3 | Dask | 112 | 297.68 | 6.3864 | 4 | 6 | 0.4162 | 0.4162 | -5.6e-17 | 0.4162 | +0.0e+00
+62 | Stampede3 | Ray | 14 | 297.68 | 21.9923 | 4 | 6 | 0.9668 | 0.9668 | +0.0e+00 | 0.9668 | +0.0e+00
+63 | Stampede3 | Ray | 56 | 297.68 | 8.5367 | 4 | 6 | 0.6227 | 0.6227 | +0.0e+00 | 0.6227 | +0.0e+00
+64 | Stampede3 | Ray | 112 | 297.68 | 6.1468 | 4 | 6 | 0.4324 | 0.4324 | +0.0e+00 | 0.4324 | +0.0e+00
+serial reference check: every strong_scaling row of a group shares one T1_s:
+  Lonestar6 (AMD EPYC 7763): T1_s values [236.85301]
+  Stampede3 SPR (Xeon Max 9480): T1_s values [297.676408]
+plan step 1.5 self-check at 112: U against printed E_ss, and against printed E_sess / printed rho (both rounded in the table):
+  Lonestar6 Loky: U 0.5138; printed E_ss 0.51 (match at 2 dp: True); printed E_sess/rho 0.5211 (difference -0.0073)
+  Lonestar6 Threading: U 0.4486; printed E_ss 0.45 (match at 2 dp: True); printed E_sess/rho 0.4507 (difference -0.0021)
+  Lonestar6 Dask: U 0.4599; printed E_ss 0.46 (match at 2 dp: True); printed E_sess/rho 0.4545 (difference +0.0053)
+  Lonestar6 Ray: U 0.4952; printed E_ss 0.50 (match at 2 dp: True); printed E_sess/rho 0.5000 (difference -0.0048)
+  Stampede3 Loky: U 0.5035; printed E_ss 0.50 (match at 2 dp: True); printed E_sess/rho 0.5067 (difference -0.0031)
+  Stampede3 Threading: U 0.4678; printed E_ss 0.47 (match at 2 dp: True); printed E_sess/rho 0.4638 (difference +0.0041)
+  Stampede3 Dask: U 0.4162; printed E_ss 0.42 (match at 2 dp: True); printed E_sess/rho 0.4143 (difference +0.0019)
+  Stampede3 Ray: U 0.4324; printed E_ss 0.43 (match at 2 dp: True); printed E_sess/rho 0.4364 (difference -0.0040)
+14-worker values, steady state (for the Stampede3 threading check):
+  Lonestar6: Loky 0.967 (TP 17.49 s), Threading 0.959 (TP 17.64 s), Dask 0.915 (TP 18.50 s), Ray 0.945 (TP 17.90 s)
+  Stampede3: Loky 0.975 (TP 21.80 s), Threading 0.802 (TP 26.51 s), Dask 0.973 (TP 21.84 s), Ray 0.967 (TP 21.99 s)
+
+=== 2. GPU W-small, Stampede3 H100, October runs (gpu_ext2610.csv); reference: one-GPU DDP lane 'Stampede3 H100 DDP (whole-run timing)' ===
+reference row 80: 675784.3 tokens/s, tokens_per_step 8192; steps window 2.42 s (tokens_per_step x measured_steps / value) against T_sess 11.67 s (session row 85)
+  so the reference value is a steady-state (steps-window) rate, not a whole-run rate.
+method | P | row | tokens/s | tokens_per_step | U | interval from ci_low_thr/ci_high_thr over the fixed reference | F.5 | U - F.5 | matched-reference check
+DDP | 1 | 80 | 675784.3 | 8192 | 1.0000 | [0.9973, 1.0027] |  |  | tokens per GPU 8192 = reference 8192: True
+DDP | 4 | 82 | 2345327.8 | 32768 | 0.8676 | [0.8569, 0.8776] | 0.868 | -0.0004 | tokens per GPU 8192 = reference 8192: True
+FSDP2 | 1 | 2 | 204322.9 | 8192 | 0.3023 | [0.3022, 0.3026] | 0.302 | +0.0003 | tokens per GPU 8192 = reference 8192: True
+FSDP2 | 2 | 4 | 367635.7 | 16384 | 0.2720 | [0.2688, 0.2763] | 0.272 | +0.0000 | tokens per GPU 8192 = reference 8192: True
+FSDP2 | 4 | 7 | 716794.1 | 32768 | 0.2652 | [0.2638, 0.2666] | 0.265 | +0.0002 | tokens per GPU 8192 = reference 8192: True
+FSDP2 | 8 | 10 | 1425634.3 | 65536 | 0.2637 | [0.2614, 0.2674] | 0.264 | -0.0003 | tokens per GPU 8192 = reference 8192: True
+Megatron Core | 1 | 32 | 226728.8 | 8192 | 0.3355 | [0.3344, 0.3362] | 0.336 | -0.0005 | tokens per GPU 8192 = reference 8192: True
+Megatron Core | 2 | 34 | 437898.9 | 16384 | 0.3240 | [0.3231, 0.3250] | 0.324 | -0.0000 | tokens per GPU 8192 = reference 8192: True
+Megatron Core | 4 | 37 | 887059.8 | 32768 | 0.3282 | [0.3278, 0.3289] | 0.328 | +0.0002 | tokens per GPU 8192 = reference 8192: True
+JAX | 1 | 43 | 668456.4 | 8192 | 0.9892 | [0.9886, 0.9897] | 0.989 | +0.0002 | tokens per GPU 8192 = reference 8192: True
+JAX | 2 | 45 | 1265958.5 | 16384 | 0.9367 | [0.9362, 0.9370] | 0.937 | -0.0003 | tokens per GPU 8192 = reference 8192: True
+JAX | 4 | 48 | 2538728.7 | 32768 | 0.9392 | [0.9363, 0.9420] | 0.939 | +0.0002 | tokens per GPU 8192 = reference 8192: True
+JAX | 8 | 51 | 4408608.2 | 65536 | 0.8155 | [0.8147, 0.8161] | 0.815 | +0.0005 | tokens per GPU 8192 = reference 8192: True
+TP | 1 | 58 | 667530.4 | 8192 | 0.9878 | [0.9789, 0.9946] | 0.988 | -0.0002 | global batch 8192 = P x 8192: True (reading a: global batch per GPU count matches the reference); reading b: each TP GPU processes the whole batch of 8192 tokens, against 8192 for the reference: True
+TP | 2 | 60 | 484226.4 | 16384 | 0.3583 | [0.3537, 0.3632] | 0.358 | +0.0003 | global batch 16384 = P x 8192: True (reading a: global batch per GPU count matches the reference); reading b: each TP GPU processes the whole batch of 16384 tokens, against 8192 for the reference: False
+TP | 4 | 63 | 835822.2 | 32768 | 0.3092 | [0.3062, 0.3129] | 0.309 | +0.0002 | global batch 32768 = P x 8192: True (reading a: global batch per GPU count matches the reference); reading b: each TP GPU processes the whole batch of 32768 tokens, against 8192 for the reference: False
+PP | 2 | 69 | 195133.9 | 8192 | 0.1444 | [0.1442, 0.1445] | 0.144 | +0.0004 | global batch 8192 = reference 8192: True (strong scaling, fixed global batch)
+PP | 4 | 71 | 281083.7 | 8192 | 0.1040 | [0.1011, 0.1054] | 0.104 | -0.0000 | global batch 8192 = reference 8192: True (strong scaling, fixed global batch)
+PP | 8 | 74 | 392210.3 | 8192 | 0.0725 | [0.0708, 0.0735] | 0.073 | -0.0005 | global batch 8192 = reference 8192: True (strong scaling, fixed global batch)
+own-scale efficiency rows (weak/strong_efficiency) at 4 GPUs for the F.5 last column:
+  DDP: row 83, weak_efficiency from 1 to 4: 0.8676
+  FSDP2: row 8, weak_efficiency from 1 to 4: 0.8770
+  Megatron Core: row 38, weak_efficiency from 1 to 4: 0.9781
+  JAX: row 49, weak_efficiency from 1 to 4: 0.9495
+  TP: row 64, weak_efficiency from 1 to 4: 0.3130
+  PP: row 72, strong_efficiency from 2 to 4: 0.7202
+U divided by kTok/s per GPU at 4 GPUs: DDP 0.001480, FSDP2 0.001480, Megatron Core 0.001480, JAX 0.001480, TP 0.001480, PP 0.001480; 1000 / reference = 0.001480
+
+=== 3. Scorecard rows: the ten values of the plan (step 1.4) against this recomputation ===
+row | plan value | recomputed | difference | source rows
+Loky | 0.514 | 0.5138 | -0.0002 | cpu_metrics.csv row 4 (T1_s and TP_s of that row)
+Threading | 0.449 | 0.4486 | -0.0004 | cpu_metrics.csv row 8 (T1_s and TP_s of that row)
+Dask | 0.460 | 0.4599 | -0.0001 | cpu_metrics.csv row 12 (T1_s and TP_s of that row)
+Ray | 0.495 | 0.4952 | +0.0002 | cpu_metrics.csv row 16 (T1_s and TP_s of that row)
+DDP | 0.868 | 0.8676 | -0.0004 | gpu_ext2610.csv row 82 over row 80
+FSDP2 | 0.265 | 0.2652 | +0.0002 | gpu_ext2610.csv row 7 over row 80
+Megatron Core | 0.328 | 0.3282 | +0.0002 | gpu_ext2610.csv row 37 over row 80
+JAX | 0.939 | 0.9392 | +0.0002 | gpu_ext2610.csv row 48 over row 80
+TP | 0.309 | 0.3092 | +0.0002 | gpu_ext2610.csv row 63 over row 80
+PP | 0.104 | 0.1040 | -0.0000 | gpu_ext2610.csv row 71 over row 80
+against computed_values_final_decision.json, key final: DDP +0.0e+00; FSDP2 +0.0e+00; Megatron Core +0.0e+00; JAX +0.0e+00; TP +0.0e+00; PP +0.0e+00
+
+=== 4. GPU W-small, Lonestar6 A100, October runs; reference: 'Lonestar6 A100 DDP (1000 steps)' at 1 GPU ===
+reference row 176: 351916.0 tokens/s, tokens_per_step 8192; steps window 23.28 s (tokens_per_step x measured_steps / value) against T_sess 31.00 s (session row 181)
+label | P | row | tokens/s | tokens_per_step | U | F.5 | U - F.5 | matched
+DDP direct | 3 | 249 | 758388.6 | 24576 | 0.7183 | 0.718 | +0.0003 | True (1000 steps)
+DDP default | 3 | 178 | 135793.3 | 24576 | 0.1286 | 0.129 | -0.0004 | True (1000 steps)
+DDP direct | 6 | 261 | 885768.4 | 49152 | 0.4195 | 0.419 | +0.0005 | True (200 steps)
+DDP default | 6 | 190 | 247919.7 | 49152 | 0.1174 | 0.117 | +0.0004 | True (200 steps)
+DDP socket (ordinary network between nodes) | 6 | 193 | 381716.8 | 49152 | 0.1808 | not in F.5 |  | True (200 steps)
+FSDP2 direct (1000 steps) | 3 | 256 | 374813.4 | 24576 | 0.3550 | 0.355 | +0.0000 | True (1000 steps)
+FSDP2 default (1000 steps) | 3 | 185 | 102636.8 | 24576 | 0.0972 | 0.097 | +0.0002 | True (1000 steps)
+FSDP2 default (200 steps) | 3 | 94 | 97524.2 | 24576 | 0.0924 | not in F.5 |  | True (200 steps)
+FSDP2 default (200 steps, 4 nodes) | 12 | 96 | 344935.6 | 98304 | 0.0817 | not in F.5 |  | True (200 steps)
+Megatron Core fixed direct | 3 | 238 | 342664.6 | 24576 | 0.3246 | 0.325 | -0.0004 | True (200 steps)
+Megatron Core fixed default | 3 | 160 | 109682.9 | 24576 | 0.1039 | 0.104 | -0.0001 | True (200 steps)
+Megatron Core fixed direct | 6 | 241 | 492044.2 | 49152 | 0.2330 | 0.233 | +0.0000 | True (200 steps)
+Megatron Core fixed default | 6 | 163 | 200565.1 | 49152 | 0.0950 | 0.095 | -0.0000 | True (200 steps)
+JAX (one settings lane) | 3 | 108 | 238089.9 | 24576 | 0.2255 | 0.226 | -0.0005 | True (200 steps)
+JAX (one settings lane, 4 nodes) | 12 | 110 | 805604.6 | 98304 | 0.1908 | not in F.5 |  | True (200 steps)
+PP (strong) | 2 | 87 | 129163.3 | 8192 | 0.1835 | 0.184 | -0.0005 | True (100 steps)
+PP (strong) | 4 | 89 | 184259.4 | 8192 | 0.1309 | 0.131 | -0.0001 | True (100 steps)
+
+=== 5. GPU W-large, Lonestar6 A100, October runs (gpu_ext2610.csv, 3 runs, 30 steps); reference: W-large DDP at 1 GPU ===
+reference row 115: 20461.4 tokens/s, tokens_per_step 4096 (4 sequences of 1,024)
+method | setting | P | row | tokens/s | tokens_per_step | tokens per GPU | U | matched (per-GPU batch = 4096)
+DDP | one GPU | 1 | 115 | 20461.4 | 4096 | 4096 | 1.0000 | True
+DDP | default | 3 | 117 | 3000.0 | 12288 | 4096 | 0.0489 | True
+DDP | default | 6 | 120 | 5048.6 | 24576 | 4096 | 0.0411 | True
+DDP | direct | 3 | 198 | 31382.2 | 12288 | 4096 | 0.5112 | True
+DDP | direct | 6 | 201 | 22176.9 | 24576 | 4096 | 0.1806 | True
+FSDP2 | one GPU | 1 | 126 | 18320.4 | 4096 | 4096 | 0.8954 | True
+FSDP2 | default | 3 | 128 | 4393.6 | 12288 | 4096 | 0.0716 | True
+FSDP2 | default | 6 | 131 | 8787.7 | 24576 | 4096 | 0.0716 | True
+FSDP2 | direct | 3 | 209 | 23195.0 | 12288 | 4096 | 0.3779 | True
+FSDP2 | direct | 6 | 212 | 21522.0 | 24576 | 4096 | 0.1753 | True
+Megatron Core | one GPU | 1 | 137 | 8339.8 | 2048 | 2048 | 0.4076 | False
+Megatron Core | default | 3 | 139 | 1459.6 | 6144 | 2048 | 0.0238 | False
+Megatron Core | default | 6 | 142 | 2520.5 | 12288 | 2048 | 0.0205 | False
+Megatron Core | direct | 3 | 220 | 12028.0 | 6144 | 2048 | 0.1959 | False
+Megatron Core | direct | 6 | 223 | 9731.7 | 12288 | 2048 | 0.0793 | False
+TP | one GPU | 1 | 148 | 11037.3 | 1024 | 1024 | 0.5394 | False
+TP | default | 3 | 150 | 2771.0 | 3072 | 1024 | 0.0451 | False
+TP | direct | 3 | 231 | 15411.5 | 3072 | 1024 | 0.2511 | False
+
+=== 6. GPU W-large, Lonestar6 A100, 11-22 runs (usefulness_method_2026-11-22.json), paired by round with one-GPU DDP ===
+reference: ddp 1g_default values 20360.0, 20351.0, 20472.9; mean 20394.6
+tokens per step from the run rows (tok_s x step_s): ddp 1 GPU [4096]; ddp 2 GPU [8192]; ddp 3 GPU [12288]; fsdp2 1 GPU [4096]; fsdp2 2 GPU [8192]; fsdp2 3 GPU [12288]; megatron 1 GPU [2048]; megatron 2 GPU [4096]; megatron 3 GPU [6144]; tp 1 GPU [1024]; tp 2 GPU [2048]; tp 3 GPU [3072]
+ddp: 1g_default 1.0000 [1.0000, 1.0000] (json diff +0.0e+00); 2g_SYS 0.6018 [0.5957, 0.6079] (F.5 0.602) (json diff +0.0e+00); 2g_default 0.6011 [0.5926, 0.6095] (F.5 0.601) (json diff +0.0e+00); 3g_SYS 0.5121 [0.5059, 0.5184] (F.5 0.512) (json diff +0.0e+00); 3g_default 0.0523 [0.0434, 0.0612] (F.5 0.052) (json diff +0.0e+00)
+fsdp2: 1g_default 0.7591 [0.5945, 0.9236] (F.5 0.759) (json diff +0.0e+00); 2g_SYS 0.3864 [0.2731, 0.4996] (F.5 0.386) (json diff +0.0e+00); 2g_default 0.4309 [0.3626, 0.4993] (F.5 0.431) (json diff +0.0e+00); 3g_SYS 0.3574 [0.2782, 0.4366] (F.5 0.357) (json diff +0.0e+00); 3g_default 0.0749 [0.0725, 0.0774] (F.5 0.075) (json diff +0.0e+00)
+megatron: 1g_default 0.4081 [0.4057, 0.4105] (json diff +0.0e+00); 2g_SYS 0.2222 [0.2208, 0.2236] (json diff +0.0e+00); 2g_default 0.2220 [0.2192, 0.2249] (json diff +0.0e+00); 3g_SYS 0.1965 [0.1948, 0.1983] (json diff +0.0e+00); 3g_default 0.0243 [0.0234, 0.0253] (json diff +0.0e+00)
+tp: 1g_default 0.5397 [0.5360, 0.5434] (json diff +0.0e+00); 2g_SYS 0.2227 [0.1110, 0.3345] (json diff +0.0e+00); 2g_default 0.2621 [0.2076, 0.3167] (json diff +0.0e+00); 3g_SYS 0.2105 [0.1446, 0.2764] (json diff +0.0e+00); 3g_default 0.0449 [0.0407, 0.0491] (json diff +0.0e+00)
+
+=== 7. Archived ladders (gpu_performance.csv, estimator uniform, metric total_throughput) ===
+Stampede3 PVC (native XCCL), reference Stampede3 PVC (native XCCL) at 1 (row 52, 237733.1): 2: 0.8420 (row 56, 3 runs); 4: 0.8037 (row 60, 3 runs); 8: 0.7715 (row 64, 3 runs)
+Stampede3 PVC (socket fallback), reference Stampede3 PVC (native XCCL) at 1 (row 52, 237733.1): 2: 0.2526 (row 68, 3 runs); 4: 0.1762 (row 72, 3 runs); 8: 0.1300 (row 76, 3 runs)
+Stampede3 H100, reference Stampede3 H100 at 1 (row 4, 683496.6): 2: 0.9050 (row 8, 10 runs); 4: 0.8924 (row 12, 10 runs); 8: 0.8314 (row 16, 10 runs)
+October DDP at 4 Stampede3 H100 GPUs against the archived one-GPU run: 0.8578
+archived Lonestar6 A100 DDP ladder at 3 GPUs (row 80): U against the October one-GPU DDP 0.1292 (not in F.5)
+archived Lonestar6 A100 DDP ladder at 6 GPUs (row 84): U against the October one-GPU DDP 0.1165 (not in F.5)
+archived Lonestar6 A100 DDP ladder at 12 GPUs (row 88): U against the October one-GPU DDP 0.1119 (not in F.5)
+archived Lonestar6 A100 DDP ladder at 24 GPUs (row 92): U against the October one-GPU DDP 0.1004 (not in F.5)

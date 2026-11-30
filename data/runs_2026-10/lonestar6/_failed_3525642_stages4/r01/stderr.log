@@ -1,0 +1,160 @@
+srun: Job step's --cpus-per-task value exceeds that of job (126 > 42). Job step may never run.
+Traceback (most recent call last):
+  File "/scratch/08447/<user>/nnopp-ext-ls6/ext/ds_pp_power_bench.py", line 21, in <module>
+    import deepspeed
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/__init__.py", line 36, in <module>
+Traceback (most recent call last):
+  File "/scratch/08447/<user>/nnopp-ext-ls6/ext/ds_pp_power_bench.py", line 21, in <module>
+    import deepspeed
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/__init__.py", line 36, in <module>
+    from . import ops
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/__init__.py", line 15, in <module>
+    from . import ops
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/__init__.py", line 15, in <module>
+    from ..git_version_info import compatible_ops as __compatible_ops__
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/git_version_info.py", line 29, in <module>
+    from ..git_version_info import compatible_ops as __compatible_ops__
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/git_version_info.py", line 29, in <module>
+    op_compatible = builder.is_compatible()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/op_builder/fp_quantizer.py", line 37, in is_compatible
+    op_compatible = builder.is_compatible()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/op_builder/fp_quantizer.py", line 37, in is_compatible
+    sys_cuda_major, _ = installed_cuda_version()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/op_builder/builder.py", line 51, in installed_cuda_version
+    sys_cuda_major, _ = installed_cuda_version()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/op_builder/builder.py", line 51, in installed_cuda_version
+    raise MissingCUDAException("CUDA_HOME does not exist, unable to compile CUDA op(s)")
+deepspeed.ops.op_builder.builder.MissingCUDAException: CUDA_HOME does not exist, unable to compile CUDA op(s)
+    raise MissingCUDAException("CUDA_HOME does not exist, unable to compile CUDA op(s)")
+deepspeed.ops.op_builder.builder.MissingCUDAException: CUDA_HOME does not exist, unable to compile CUDA op(s)
+Traceback (most recent call last):
+  File "/scratch/08447/<user>/nnopp-ext-ls6/ext/ds_pp_power_bench.py", line 21, in <module>
+    import deepspeed
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/__init__.py", line 36, in <module>
+Traceback (most recent call last):
+  File "/scratch/08447/<user>/nnopp-ext-ls6/ext/ds_pp_power_bench.py", line 21, in <module>
+    from . import ops
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/__init__.py", line 15, in <module>
+    import deepspeed
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/__init__.py", line 36, in <module>
+    from ..git_version_info import compatible_ops as __compatible_ops__
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/git_version_info.py", line 29, in <module>
+    from . import ops
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/__init__.py", line 15, in <module>
+    op_compatible = builder.is_compatible()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/op_builder/fp_quantizer.py", line 37, in is_compatible
+    from ..git_version_info import compatible_ops as __compatible_ops__
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/git_version_info.py", line 29, in <module>
+    sys_cuda_major, _ = installed_cuda_version()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/op_builder/builder.py", line 51, in installed_cuda_version
+    op_compatible = builder.is_compatible()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/op_builder/fp_quantizer.py", line 37, in is_compatible
+    raise MissingCUDAException("CUDA_HOME does not exist, unable to compile CUDA op(s)")
+deepspeed.ops.op_builder.builder.MissingCUDAException: CUDA_HOME does not exist, unable to compile CUDA op(s)
+    sys_cuda_major, _ = installed_cuda_version()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/deepspeed/ops/op_builder/builder.py", line 51, in installed_cuda_version
+    raise MissingCUDAException("CUDA_HOME does not exist, unable to compile CUDA op(s)")
+deepspeed.ops.op_builder.builder.MissingCUDAException: CUDA_HOME does not exist, unable to compile CUDA op(s)
+W1021 06:26:13.622000 3205126 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3205146 closing signal SIGTERM
+E1021 06:26:13.657000 3205126 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 1 (pid: 3205147) of binary: /scratch/08447/<user>/nnopp-ext-ls6/venv/bin/python3
+Traceback (most recent call last):
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/run.py", line 990, in main
+    run(args)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/run.py", line 981, in run
+    elastic_launch(
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+ds_pp_power_bench.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-10-21_06:26:13
+  host      : c301-003.ls6.tacc.utexas.edu
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 3205146)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-10-21_06:26:13
+  host      : c301-003.ls6.tacc.utexas.edu
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 3205147)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+W1021 06:26:13.771000 3268122 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3268158 closing signal SIGTERM
+E1021 06:26:13.774000 3268122 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 1 (pid: 3268159) of binary: /scratch/08447/<user>/nnopp-ext-ls6/venv/bin/python3
+[W1021 06:26:13.056643731 TCPStore.cpp:115] [c10d] recvVector failed on SocketImpl(fd=38, addr=[c301-004.ls6.tacc.utexas.edu]:37866, remote=[c301-003.ls6.tacc.utexas.edu]:27644): Failed to recv, got 0 bytes. Connection was likely closed. Did the remote server shutdown or crash?
+Exception raised from recvBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:682 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x1552cac2c05d in /scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x6a905fd (0x1553071065fd in /scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x6a92726 (0x155307108726 in /scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: c10d::TCPStore::compareSet(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<unsigned char, std::allocator<unsigned char> > const&, std::vector<unsigned char, std::allocator<unsigned char> > const&) + 0x1ef (0x1553071031df in /scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: <unknown function> + 0xec2faa (0x155316c10faa in /scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #5: <unknown function> + 0x411060 (0x15531615f060 in /scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/lib/libtorch_python.so)
+<omitting python frames>
+frame #23: __libc_start_main + 0xe5 (0x1553ee983865 in /usr/lib64/libc.so.6)
+frame #24: _start + 0x2e (0x40069e in /scratch/08447/<user>/nnopp-ext-ls6/venv/bin/python3)
+
+W1021 06:26:13.871000 3268122 torch/distributed/elastic/rendezvous/dynamic_rendezvous.py:1293] The node 'c301-004.ls6.tacc.utexas.edu_3268122_0' has failed to shutdown the rendezvous '3525642_ext_pp_ls6_stages4_r01' due to an error of type RendezvousConnectionError.
+Traceback (most recent call last):
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/run.py", line 990, in main
+    run(args)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/run.py", line 981, in run
+    elastic_launch(
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+ds_pp_power_bench.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-10-21_06:26:13
+  host      : c301-004.ls6.tacc.utexas.edu
+  rank      : 2 (local_rank: 0)
+  exitcode  : 1 (pid: 3268158)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-10-21_06:26:13
+  host      : c301-004.ls6.tacc.utexas.edu
+  rank      : 3 (local_rank: 1)
+  exitcode  : 1 (pid: 3268159)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+srun: error: c301-003: task 0: Exited with exit code 1
+srun: error: c301-004: task 1: Exited with exit code 1

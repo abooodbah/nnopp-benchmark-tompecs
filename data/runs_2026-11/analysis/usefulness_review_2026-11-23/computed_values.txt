@@ -1,0 +1,169 @@
+=== CPU main campaign, case N=168,K=4 (analysis/cpu_metrics.csv, strong_scaling rows) ===
+Lonestar6 (AMD EPYC 7763) Loky P=112: T_serial 952.44 s, T_P 23.22 s, note A U_sess 0.3663 (file E_sess 0.3663, diff 0.0e+00); U_ss 0.5138; saturating U_net 0.9844; 1 - T_P/T_ref 0.9756
+Lonestar6 (AMD EPYC 7763) Threading P=112: T_serial 952.44 s, T_P 26.66 s, note A U_sess 0.3190 (file E_sess 0.3190, diff 0.0e+00); U_ss 0.4486; saturating U_net 0.9808; 1 - T_P/T_ref 0.9720
+Lonestar6 (AMD EPYC 7763) Dask P=112: T_serial 952.44 s, T_P 28.16 s, note A U_sess 0.3020 (file E_sess 0.3020, diff 0.0e+00); U_ss 0.4599; saturating U_net 0.9792; 1 - T_P/T_ref 0.9704
+Lonestar6 (AMD EPYC 7763) Ray P=112: T_serial 952.44 s, T_P 35.80 s, note A U_sess 0.2375 (file E_sess 0.2375, diff 0.0e+00); U_ss 0.4952; saturating U_net 0.9711; 1 - T_P/T_ref 0.9624
+Stampede3 SPR (Xeon Max 9480) Loky P=112: T_serial 1195.86 s, T_P 28.38 s, note A U_sess 0.3763 (file E_sess 0.3763, diff 5.6e-17); U_ss 0.5035; saturating U_net 0.9851; 1 - T_P/T_ref 0.9763
+Stampede3 SPR (Xeon Max 9480) Threading P=112: T_serial 1195.86 s, T_P 32.93 s, note A U_sess 0.3242 (file E_sess 0.3242, diff 0.0e+00); U_ss 0.4678; saturating U_net 0.9812; 1 - T_P/T_ref 0.9725
+Stampede3 SPR (Xeon Max 9480) Dask P=112: T_serial 1195.86 s, T_P 36.86 s, note A U_sess 0.2897 (file E_sess 0.2897, diff 0.0e+00); U_ss 0.4162; saturating U_net 0.9779; 1 - T_P/T_ref 0.9692
+Stampede3 SPR (Xeon Max 9480) Ray P=112: T_serial 1195.86 s, T_P 44.68 s, note A U_sess 0.2390 (file E_sess 0.2390, diff 2.8e-17); U_ss 0.4324; saturating U_net 0.9713; 1 - T_P/T_ref 0.9626
+
+=== U* per selection strategy (policy_case_summary.csv + cpu_metrics.csv calibration_cost and strong_scaling rows) ===
+Lonestar6 (AMD EPYC 7763) Default: fixed Loky, 14 workers: C 0, R 137.5, R* 52.8, tau 0.0, H* -, U*(10) 0.384, U*(100) 0.384, U*(1000) 0.384
+Lonestar6 (AMD EPYC 7763) One-case: C 1634, R 56.3, R* 52.8, tau 29.0, H* 20.1, U*(10) 0.240, U*(100) 0.727, U*(1000) 0.912
+Lonestar6 (AMD EPYC 7763) Steady-state: C 3027, R 56.3, R* 52.8, tau 53.7, H* 37.3, U*(10) 0.147, U*(100) 0.610, U*(1000) 0.890
+Lonestar6 (AMD EPYC 7763) Full-model: C 4661, R 52.8, R* 52.8, tau 88.2, H* 55.0, U*(10) 0.102, U*(100) 0.531, U*(1000) 0.919
+Stampede3 SPR (Xeon Max 9480) Default: fixed Loky, 14 workers: C 0, R 172.8, R* 66.4, tau 0.0, H* -, U*(10) 0.384, U*(100) 0.384, U*(1000) 0.384
+Stampede3 SPR (Xeon Max 9480) One-case: C 2046, R 68.8, R* 66.4, tau 29.7, H* 19.7, U*(10) 0.243, U*(100) 0.744, U*(1000) 0.938
+Stampede3 SPR (Xeon Max 9480) Steady-state: C 3785, R 68.8, R* 66.4, tau 55.0, H* 36.4, U*(10) 0.149, U*(100) 0.623, U*(1000) 0.915
+Stampede3 SPR (Xeon Max 9480) Full-model: C 5831, R 66.4, R* 66.4, tau 87.8, H* 54.8, U*(10) 0.102, U*(100) 0.533, U*(1000) 0.919
+tasks per four-case trace: 1120; Lonestar6 one-case H* x tasks = 22545
+GPU 11-19 strategy across 4 methods x 2 settings (results_tompecs_2026-11-19.json): C 843.1, R = R* 447.7, pick ddp_SYS, U*(10) 0.842, U*(100) 0.982, U*(1000) 0.998; H* against each method's default: default_ddp 0.229, default_fsdp2 0.337, default_megatron 0.106, default_tp 0.198
+
+=== GPU W-large on Lonestar6, 11-22 runs (usefulness_method_2026-11-22.json), task = 12,288,000 tokens, node-s ===
+R_ref (DDP, 1 GPU): 643.3 [633.3, 653.3]
+DDP 2 GPUs: C 83.4; R_default 545.3 [519.4, 571.2]; R_SYS 540.9 [527.8, 553.9]; pick 2g_default
+   D3 R*/R_default 0.992 [0.944, 1.040] (of means 0.992); D7 min(1,R_alt/R_default) 0.992, per-round ratio 0.992 [0.944, 1.040]; steady tok/s default/SYS 0.999 [0.995, 1.003]; H* never
+   D1 U(1) 0.860 [0.824, 0.897], U(10) 0.977 [0.931, 1.024], U(100) 0.991 [0.943, 1.038]
+   D5 payoff 0.000 [0.000, 0.000] (unclamped -0.153 [-0.160, -0.146]); H=10 0.000 [0.000, 0.000]; cost-inclusive A(1) 1.000 [1.000, 1.000], A(10) 1.000 [1.000, 1.000]
+   D6 U_net H=1 0.023 [-0.010, 0.056], H=10 0.139 [0.106, 0.173], H=inf 0.152 [0.119, 0.186]; saturating H=inf 0.305 [0.237, 0.372]
+   D4 common ref H=1 0.512 [0.494, 0.529], H=10 0.581 [0.558, 0.604], H=inf 0.590 [0.567, 0.613]; default settings 0.590 [0.567, 0.613]; own 1-GPU ref H=inf 0.590 [0.567, 0.613]; break-even H vs 1-GPU DDP 0.85
+DDP 3 GPUs: C 154.1; R_default 3945.2 [3245.3, 4645.2]; R_SYS 436.8 [406.5, 467.0]; pick 3g_SYS
+   D3 R*/R_default 0.111 [0.097, 0.125] (of means 0.111); D7 min(1,R_alt/R_default) 0.111, per-round ratio 0.111 [0.097, 0.125]; steady tok/s default/SYS 0.102 [0.085, 0.119]; H* 0.044
+   D1 U(1) 0.739 [0.726, 0.752], U(10) 0.966 [0.964, 0.968], U(100) 0.996 [0.996, 0.997]
+   D5 payoff 0.850 [0.829, 0.871] (unclamped 0.850 [0.829, 0.871]); H=10 0.885 [0.870, 0.900]; cost-inclusive A(1) 0.150 [0.129, 0.171], A(10) 0.115 [0.100, 0.130]
+   D6 U_net H=1 0.082 [0.049, 0.114], H=10 0.297 [0.261, 0.333], H=inf 0.321 [0.285, 0.358]; saturating H=inf 0.482 [0.427, 0.536]
+   D4 common ref H=1 0.363 [0.350, 0.376], H=10 0.474 [0.450, 0.499], H=inf 0.491 [0.465, 0.518]; default settings 0.055 [0.045, 0.064]; own 1-GPU ref H=inf 0.491 [0.465, 0.518]; break-even H vs 1-GPU DDP 0.75
+DDP 1 GPU own task time: 643.3 [633.3, 653.3]; Reading 1 (ruled out): C 272.2, U(10) 0.941, U(100) 0.994
+FSDP2 2 GPUs: C 77.9; R_default 745.5 [626.9, 864.0]; R_SYS 832.2 [608.8, 1055.6]; pick 2g_SYS
+   D3 R*/R_default 1.000 [1.000, 1.000] (of means 1.000); D7 min(1,R_alt/R_default) 1.000, per-round ratio 1.115 [0.919, 1.311]; steady tok/s default/SYS 1.121 [0.926, 1.315]; H* never
+   D1 U(1) 0.822 [0.690, 0.953], U(10) 0.891 [0.732, 1.051], U(100) 0.899 [0.736, 1.061]
+   D5 payoff 0.000 [0.000, 0.000] (unclamped -0.220 [-0.411, -0.029]); H=10 0.000 [0.000, 0.000]; cost-inclusive A(1) 1.000 [1.000, 1.000], A(10) 1.000 [1.000, 1.000]
+   D6 U_net H=1 -0.415 [-0.775, -0.055], H=10 -0.306 [-0.665, 0.053], H=inf -0.294 [-0.653, 0.065]; saturating H=inf 0.000 [0.000, 0.000]
+   D4 common ref H=1 0.356 [0.262, 0.450], H=10 0.386 [0.275, 0.497], H=inf 0.390 [0.277, 0.503]; default settings 0.433 [0.365, 0.500]; own 1-GPU ref H=inf 0.510 [0.269, 0.751]; break-even H vs 1-GPU DDP never (not faster in the mean)
+FSDP2 3 GPUs: C 130.7; R_default 2729.9 [2627.5, 2832.4]; R_SYS 614.3 [485.0, 743.6]; pick 3g_SYS
+   D3 R*/R_default 0.225 [0.176, 0.274] (of means 0.225); D7 min(1,R_alt/R_default) 0.225, per-round ratio 0.225 [0.176, 0.274]; steady tok/s default/SYS 0.211 [0.162, 0.260]; H* 0.062
+   D1 U(1) 0.824 [0.795, 0.853], U(10) 0.979 [0.975, 0.983], U(100) 0.998 [0.997, 0.998]
+   D5 payoff 0.727 [0.678, 0.776] (unclamped 0.727 [0.678, 0.776]); H=10 0.770 [0.721, 0.819]; cost-inclusive A(1) 0.273 [0.224, 0.322], A(10) 0.230 [0.181, 0.279]
+   D6 U_net H=1 -0.158 [-0.361, 0.044], H=10 0.025 [-0.177, 0.227], H=inf 0.045 [-0.157, 0.247]; saturating H=inf 0.092 [-0.110, 0.293]
+   D4 common ref H=1 0.289 [0.240, 0.337], H=10 0.343 [0.275, 0.412], H=inf 0.351 [0.280, 0.422]; default settings 0.079 [0.077, 0.080]; own 1-GPU ref H=inf 0.457 [0.310, 0.604]; break-even H vs 1-GPU DDP 4.50
+FSDP2 1 GPU own task time: 838.0 [657.0, 1019.0]; Reading 1 (ruled out): C 245.4, U(10) 0.961, U(100) 0.996
+Megatron Core 2 GPUs: C 135.6; R_default 1412.7 [1382.5, 1442.9]; R_SYS 1415.5 [1398.0, 1433.0]; pick 2g_SYS
+   D3 R*/R_default 1.000 [1.000, 1.000] (of means 1.000); D7 min(1,R_alt/R_default) 1.000, per-round ratio 1.002 [0.980, 1.024]; steady tok/s default/SYS 0.999 [0.991, 1.007]; H* never
+   D1 U(1) 0.911 [0.891, 0.930], U(10) 0.989 [0.967, 1.010], U(100) 0.997 [0.975, 1.019]
+   D5 payoff 0.000 [0.000, 0.000] (unclamped -0.098 [-0.122, -0.074]); H=10 0.000 [0.000, 0.000]; cost-inclusive A(1) 1.000 [1.000, 1.000], A(10) 1.000 [1.000, 1.000]
+   D6 U_net H=1 -1.411 [-1.425, -1.397], H=10 -1.221 [-1.233, -1.210], H=inf -1.200 [-1.212, -1.189]; saturating H=inf 0.000 [0.000, 0.000]
+   D4 common ref H=1 0.207 [0.206, 0.209], H=10 0.225 [0.224, 0.226], H=inf 0.227 [0.226, 0.228]; default settings 0.228 [0.223, 0.232]; own 1-GPU ref H=inf 0.544 [0.527, 0.561]; break-even H vs 1-GPU DDP never (not faster in the mean)
+Megatron Core 3 GPUs: C 200.5; R_default 8318.9 [8017.0, 8620.9]; R_SYS 1093.2 [1069.5, 1116.9]; pick 3g_SYS
+   D3 R*/R_default 0.131 [0.124, 0.139] (of means 0.131); D7 min(1,R_alt/R_default) 0.131, per-round ratio 0.131 [0.124, 0.139]; steady tok/s default/SYS 0.124 [0.119, 0.129]; H* 0.028
+   D1 U(1) 0.845 [0.842, 0.848], U(10) 0.982 [0.982, 0.982], U(100) 0.998 [0.998, 0.998]
+   D5 payoff 0.844 [0.836, 0.853] (unclamped 0.844 [0.836, 0.853]); H=10 0.866 [0.858, 0.874]; cost-inclusive A(1) 0.156 [0.147, 0.164], A(10) 0.134 [0.126, 0.142]
+   D6 U_net H=1 -1.011 [-1.079, -0.943], H=10 -0.731 [-0.794, -0.667], H=inf -0.699 [-0.763, -0.636]; saturating H=inf 0.000 [0.000, 0.000]
+   D4 common ref H=1 0.166 [0.160, 0.171], H=10 0.193 [0.186, 0.200], H=inf 0.196 [0.189, 0.203]; default settings 0.026 [0.025, 0.026]; own 1-GPU ref H=inf 0.470 [0.464, 0.475]; break-even H vs 1-GPU DDP never (not faster in the mean)
+Megatron Core 1 GPU own task time: 1540.1 [1504.5, 1575.8]; Reading 1 (ruled out): C 389.4, U(10) 0.966, U(100) 0.996
+TP 2 GPUs: C 98.2; R_default 1202.3 [936.7, 1467.8]; R_SYS 1432.7 [745.0, 2120.5]; pick 2g_default
+   D3 R*/R_default 1.000 [1.000, 1.000] (of means 1.000); D7 min(1,R_alt/R_default) 1.000, per-round ratio 1.205 [0.431, 1.979]; steady tok/s default/SYS 1.216 [0.426, 2.006]; H* never
+   D1 U(1) 0.924 [0.909, 0.940], U(10) 0.992 [0.990, 0.994], U(100) 0.999 [0.999, 0.999]
+   D5 payoff 0.000 [0.000, 0.000] (unclamped -0.082 [-0.100, -0.064]); H=10 0.000 [0.000, 0.000]; cost-inclusive A(1) 1.000 [1.000, 1.000], A(10) 1.000 [1.000, 1.000]
+   D6 U_net H=1 -1.022 [-1.448, -0.596], H=10 -0.885 [-1.310, -0.459], H=inf -0.869 [-1.294, -0.444]; saturating H=inf 0.000 [0.000, 0.000]
+   D4 common ref H=1 0.248 [0.196, 0.301], H=10 0.267 [0.206, 0.327], H=inf 0.269 [0.208, 0.330]; default settings 0.269 [0.208, 0.330]; own 1-GPU ref H=inf 0.487 [0.395, 0.578]; break-even H vs 1-GPU DDP never (not faster in the mean)
+TP 3 GPUs: C 129.8; R_default 4519.9 [4119.7, 4920.1]; R_SYS 1023.4 [700.9, 1345.8]; pick 3g_SYS
+   D3 R*/R_default 0.226 [0.173, 0.279] (of means 0.226); D7 min(1,R_alt/R_default) 0.226, per-round ratio 0.226 [0.173, 0.279]; steady tok/s default/SYS 0.215 [0.164, 0.266]; H* 0.037
+   D1 U(1) 0.886 [0.856, 0.917], U(10) 0.987 [0.984, 0.991], U(100) 0.999 [0.998, 0.999]
+   D5 payoff 0.745 [0.694, 0.796] (unclamped 0.745 [0.694, 0.796]); H=10 0.771 [0.718, 0.824]; cost-inclusive A(1) 0.255 [0.204, 0.306], A(10) 0.229 [0.176, 0.282]
+   D6 U_net H=1 -0.792 [-1.285, -0.300], H=10 -0.611 [-1.104, -0.117], H=inf -0.590 [-1.084, -0.097]; saturating H=inf 0.000 [0.000, 0.000]
+   D4 common ref H=1 0.187 [0.138, 0.237], H=10 0.209 [0.147, 0.271], H=inf 0.212 [0.148, 0.275]; default settings 0.047 [0.043, 0.052]; own 1-GPU ref H=inf 0.383 [0.276, 0.490]; break-even H vs 1-GPU DDP never (not faster in the mean)
+TP 1 GPU own task time: 1164.9 [1123.6, 1206.3]; Reading 1 (ruled out): C 260.1, U(10) 0.975, U(100) 0.997
+
+CPU 11-22 Reading 1 (worker count as candidate) from usefulness_method_2026-11-22.json:
+Loky: C 198.3, R 66.6, R* 61.9, R_default 66.3, U(10) 0.719, U(100) 0.909, R*/R_default 0.933 [0.863, 1.004], note C payoff 0.000 [0.000, 0.000] (unclamped -2.998 [-3.040, -2.956])
+Threading: C 197.4, R 68.0, R* 61.4, R_default 75.6, U(10) 0.700, U(100) 0.878, R*/R_default 0.814 [0.718, 0.909], note C payoff 0.000 [0.000, 0.000] (unclamped -2.518 [-2.957, -2.080])
+Dask: C 216.0, R 84.7, R* 73.3, R_default 84.7, U(10) 0.690, U(100) 0.845, R*/R_default 0.867 [0.780, 0.953], note C payoff 0.000 [0.000, 0.000] (unclamped -2.554 [-2.853, -2.255])
+Ray: C 280.9, R 109.8, R* 109.8, R_default 115.7, U(10) 0.796, U(100) 0.975, R*/R_default 0.949 [0.890, 1.008], note C payoff 0.000 [0.000, 0.000] (unclamped -2.378 [-2.570, -2.185])
+
+=== 11-19 runs (results_tompecs_2026-11-19.json): steady-state tokens/s, W-large 3 GPUs and W-xl ===
+DDP: tok/s 1 GPU 20459, 3 SYS 31410, 3 default 3029; E3 SYS 0.512, default 0.049; default/SYS 0.096; common-ref steady 0.512 (default 0.049); peak GiB 1 GPU 14.74, 3 GPUs 17.36; U_mem vs DDP 1 GPU 0.283
+FSDP2: tok/s 1 GPU 14141, 3 SYS 20461, 3 default 4237; E3 SYS 0.489, default 0.103; default/SYS 0.207; common-ref steady 0.333 (default 0.069); peak GiB 1 GPU 12.89, 3 GPUs 7.62; U_mem vs DDP 1 GPU 0.644
+Megatron Core: tok/s 1 GPU 8337, 3 SYS 12030, 3 default 1475; E3 SYS 0.481, default 0.059; default/SYS 0.123; common-ref steady 0.196 (default 0.024); peak GiB 1 GPU 21.83, 3 GPUs 21.83; U_mem vs DDP 1 GPU 0.225
+TP: tok/s 1 GPU 11044, 3 SYS 12397, 3 default 2651; E3 SYS 0.374, default 0.080; default/SYS 0.214; common-ref steady 0.202 (default 0.043); peak GiB 1 GPU 10.69, 3 GPUs 8.33; U_mem vs DDP 1 GPU 0.590
+W-xl FSDP2 3 GPUs: tok/s SYS 1224 (n=5), default 119 (n=3); default/SYS 0.098. DDP: out of memory. No one-GPU run of any method.
+
+=== October 2026 runs (analysis/gpu_ext2610.csv throughput rows), steady-state tokens/s ===
+W-small Stampede3 H100: one-GPU DDP reference October 675784 tok/s; archived single device 683497 tok/s
+DDP: 4-GPU tok/s 2345328 [2316299, 2372260]; note A U 0.868 [0.857, 0.878] (archived ref 0.858); X1/X_ref 1.000; kTok/s per GPU 586.3 (scorecard_data 586.3); session: T_sess 13.0 s, file E_sess 0.897, common-ref U_sess 0.897; 1 - X_ref/X_P 0.712; saturating 0.949
+FSDP2: 4-GPU tok/s 716794 [713138, 720610]; note A U 0.265 [0.264, 0.267] (archived ref 0.262); X1/X_ref 0.302; kTok/s per GPU 179.2 (scorecard_data 179.2); session: T_sess 19.0 s, file E_sess 0.860, common-ref U_sess 0.614; 1 - X_ref/X_P 0.057; saturating 0.076
+Megatron Core: 4-GPU tok/s 887060 [885976, 889104]; note A U 0.328 [0.328, 0.329] (archived ref 0.324); X1/X_ref 0.336; kTok/s per GPU 221.8 (scorecard_data 221.8); session: T_sess 28.0 s, file E_sess 0.976, common-ref U_sess 0.417; 1 - X_ref/X_P 0.238; saturating 0.318
+JAX: 4-GPU tok/s 2538729 [2531071, 2546226]; note A U 0.939 [0.936, 0.942] (archived ref 0.929); X1/X_ref 0.989; kTok/s per GPU 634.7 (scorecard_data 634.7); session: T_sess 24.3 s, file E_sess 0.808, common-ref U_sess 0.479; 1 - X_ref/X_P 0.734; saturating 0.978
+TP: 4-GPU tok/s 835822 [827761, 845759]; note A U 0.309 [0.306, 0.313] (archived ref 0.306); X1/X_ref 0.988; kTok/s per GPU 209.0 (scorecard_data 209.0); session: T_sess 17.7 s, file E_sess 0.453, common-ref U_sess 0.660; 1 - X_ref/X_P 0.191; saturating 0.255
+PP: 4-GPU tok/s 281084 [273390, 284988]; note A U 0.104 [0.101, 0.105] (archived ref 0.103); X1/X_ref n/a (no 1-stage run); kTok/s per GPU 70.3 (scorecard_data 70.3); session: T_sess 15.3 s, file E_sess 0.384, common-ref U_sess not comparable; 1 - X_ref/X_P -1.404; saturating 0.000
+note A U divided by the scorecard's kTok/s per GPU, per method: 0.001480, 0.001480, 0.001480, 0.001480, 0.001480, 0.001480
+W-small Lonestar6 A100: one-GPU DDP reference 351916 tok/s
+DDP 3 GPUs: default 135793, direct copies 758389; default/direct 0.179 [0.178, 0.180]; common-ref direct 0.718, default 0.129
+FSDP2 3 GPUs: default 102637, direct copies 374813; default/direct 0.274 [0.263, 0.290]; common-ref direct 0.355, default 0.097
+Megatron Core 3 GPUs: default 109683, direct copies 342665; default/direct 0.320 [0.319, 0.321]; common-ref direct 0.325, default 0.104
+Megatron Core 6 GPUs: default 200565, direct copies 492044; default/direct 0.408 [0.406, 0.409]; common-ref direct 0.233, default 0.095
+DDP 6 GPUs: default 247920, direct copies 885768; default/direct 0.280 [0.279, 0.281]; common-ref direct 0.419, default 0.117
+JAX 3 GPUs (one settings lane only): 238090, common-ref 0.226; PP 2 stages 129163, common-ref 0.184; PP 4 stages on 2 nodes 184259, common-ref 0.131
+DDP 6 GPUs socket lane: 381717 tok/s
+W-large Lonestar6 A100 (October, 3 runs per scale): one-GPU DDP reference 20461 tok/s
+DDP 3 GPUs: 1-GPU 20461; default 3000 (E 0.049); direct 31382 (E 0.511); default/direct 0.096 [0.092, 0.102]; common-ref direct 0.511, default 0.049
+DDP 6 GPUs: 1-GPU 20461; default 5049 (E 0.041); direct 22177 (E 0.181); default/direct 0.228 [0.227, 0.228]; common-ref direct 0.181, default 0.041
+FSDP2 3 GPUs: 1-GPU 18320; default 4394 (E 0.080); direct 23195 (E 0.422); default/direct 0.189 [0.180, 0.203]; common-ref direct 0.378, default 0.072
+FSDP2 6 GPUs: 1-GPU 18320; default 8788 (E 0.080); direct 21522 (E 0.196); default/direct 0.408 [0.381, 0.430]; common-ref direct 0.175, default 0.072
+Megatron Core 3 GPUs: 1-GPU 8340; default 1460 (E 0.058); direct 12028 (E 0.481); default/direct 0.121 [0.116, 0.126]; common-ref direct 0.196, default 0.024
+Megatron Core 6 GPUs: 1-GPU 8340; default 2521 (E 0.050); direct 9732 (E 0.194); default/direct 0.259 [0.258, 0.260]; common-ref direct 0.079, default 0.021
+TP 3 GPUs: 1-GPU 11037; default 2771 (E 0.084); direct 15411 (E 0.465); default/direct 0.180 [0.176, 0.183]; common-ref direct 0.251, default 0.045
+TP 6 GPUs: not run
+
+=== Archived ladders (analysis/gpu_performance.csv, uniform estimator), note A common reference per platform ===
+Rented H100 SXM (1 node) at 2: 569658 tok/s, U = 0.946 (ref 300963)
+Rented H100 SXM (1 node) at 4: 998007 tok/s, U = 0.829 (ref 300963)
+Rented H100 SXM (1 node) at 8: 1317716 tok/s, U = 0.547 (ref 300963)
+Rented H100 SXM TP (1 node) at 2: 375868 tok/s, U = 0.624 (ref 300963)
+Rented H100 SXM TP (1 node) at 4: 694596 tok/s, U = 0.577 (ref 300963)
+Rented H100 SXM TP (1 node) at 8: 1017567 tok/s, U = 0.423 (ref 300963)
+Rented H100 SXM PP (1 node) at 2: 697317 tok/s, U = 1.158 (ref 300963)   <-- above 1
+Rented H100 SXM PP (1 node) at 4: 718892 tok/s, U = 0.597 (ref 300963)
+Rented H100 SXM PP (1 node) at 8: 703956 tok/s, U = 0.292 (ref 300963)
+Rented H100 SXM (2 nodes) at 4: 1114817 tok/s, U = 0.926 (ref 300963)
+Rented H100 SXM (2 nodes) at 8: 1774468 tok/s, U = 0.737 (ref 300963)
+Rented H100 SXM (2 nodes) at 16: 2563661 tok/s, U = 0.532 (ref 300963)
+Rented H100 SXM TP (2 nodes) at 4: 755260 tok/s, U = 0.627 (ref 300963)
+Rented H100 SXM TP (2 nodes) at 8: 1479162 tok/s, U = 0.614 (ref 300963)
+Rented H100 SXM TP (2 nodes) at 16: 1994413 tok/s, U = 0.414 (ref 300963)
+Rented H100 SXM PP (2 nodes) at 4: 727024 tok/s, U = 0.604 (ref 300963)
+Rented H100 SXM PP (2 nodes) at 8: 670230 tok/s, U = 0.278 (ref 300963)
+Rented H100 SXM PP (2 nodes) at 16: 1293384 tok/s, U = 0.269 (ref 300963)
+Stampede3 PVC (native XCCL) at 2: 400356 tok/s, U = 0.842 (ref 237733)
+Stampede3 PVC (native XCCL) at 4: 764268 tok/s, U = 0.804 (ref 237733)
+Stampede3 PVC (native XCCL) at 8: 1467219 tok/s, U = 0.771 (ref 237733)
+Stampede3 PVC (socket fallback) at 2: 120109 tok/s, U = 0.253 (ref 237733)
+Stampede3 PVC (socket fallback) at 4: 167553 tok/s, U = 0.176 (ref 237733)
+Stampede3 PVC (socket fallback) at 8: 247248 tok/s, U = 0.130 (ref 237733)
+Stampede3 H100 at 2: 1237105 tok/s, U = 0.905 (ref 683497)
+Stampede3 H100 at 4: 2439673 tok/s, U = 0.892 (ref 683497)
+Stampede3 H100 at 8: 4545984 tok/s, U = 0.831 (ref 683497)
+Stampede3 H100 TP at 2: 490239 tok/s, U = 0.359 (ref 683497)
+Stampede3 H100 TP at 4: 846435 tok/s, U = 0.310 (ref 683497)
+Stampede3 H100 PP (microbatched) at 2: 201623 tok/s, U = 0.147 (ref 683497)
+Stampede3 H100 PP (microbatched) at 4: 277081 tok/s, U = 0.101 (ref 683497)
+Lonestar6 A100 archived DDP ladder at 3: 136378 tok/s, U vs October 1-GPU DDP = 0.129
+Lonestar6 A100 archived DDP ladder at 6: 245899 tok/s, U vs October 1-GPU DDP = 0.116
+Lonestar6 A100 archived DDP ladder at 12: 472706 tok/s, U vs October 1-GPU DDP = 0.112
+Lonestar6 A100 archived DDP ladder at 24: 847990 tok/s, U vs October 1-GPU DDP = 0.100
+
+=== Printed values and Spearman rank correlations ===
+D7 whole-job 3 GPUs: tab:large tokens/s 1 GPU -0.40; tab:large E_ss default +0.95; tab:large E_ss direct -0.80; tab:large rho +0.40; printed E_default/E_direct +0.80; printed tokens/s x E_direct -0.40
+D5 payoff 3 GPUs: tab:large tokens/s 1 GPU +0.20; tab:large E_ss default -0.95; tab:large E_ss direct +1.00; tab:large rho -0.20; printed E_default/E_direct -1.00; printed tokens/s x E_direct +0.20
+D4 common ref H=inf 3 GPUs: tab:large tokens/s 1 GPU +1.00; tab:large E_ss default -0.32; tab:large E_ss direct +0.20; tab:large rho -1.00; printed E_default/E_direct -0.20; printed tokens/s x E_direct +1.00
+D6 U_net H=10 3 GPUs: tab:large tokens/s 1 GPU +1.00; tab:large E_ss default -0.32; tab:large E_ss direct +0.20; tab:large rho -1.00; printed E_default/E_direct -0.20; printed tokens/s x E_direct +1.00
+D1 U(10) 3 GPUs: tab:large tokens/s 1 GPU -0.80; tab:large E_ss default +0.63; tab:large E_ss direct -0.40; tab:large rho +0.80; printed E_default/E_direct +0.40; printed tokens/s x E_direct -0.80
+W-large 3 GPUs, method order DDP, FSDP2, Megatron Core, TP:
+  D7 whole-job (11-22): 0.111, 0.225, 0.131, 0.226
+  printed E_default/E_direct (tab:large, 2 decimals): 0.098, 0.190, 0.125, 0.170
+  October unrounded default/direct tok/s: 0.096, 0.189, 0.121, 0.180
+  D4 common ref H=inf (11-22): 0.491, 0.351, 0.196, 0.212
+  printed tokens/s x E_direct / (DDP tokens/s): 0.510, 0.376, 0.196, 0.254
+note A on W-small Stampede3 (6 methods) vs scorecard kTok/s per GPU +1.00; scorecard share of peak +0.99; scorecard E_sess +0.49; scorecard E_ss +0.49; scorecard PPSE_ss +0.66
+note A U_sess on CPU Lonestar6 (4 libraries) vs tab:cpu-perf E_sess +1.00; tab:cpu-perf E_ss +0.20; rho +1.00; eta_work +0.80
+max |note A U_sess - scorecard E_sess| over the 4 libraries: 0.00e+00

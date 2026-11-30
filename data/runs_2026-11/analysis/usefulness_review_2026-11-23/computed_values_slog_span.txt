@@ -1,0 +1,85 @@
+=== 1. Full-ladder S_log recomputed, beside NUMBERS_v2.json ===
+  Stampede3 H100: 0.9043 (file 0.9043, diff +0.0e+00); x2: 1 to 2 units, 1 node(s); x4: 1 to 4 units, 1 node(s); x8: 1 to 8 units, 2 node(s); no credit at []
+  Rented H100 SXM (1 node): 0.8497 (file 0.8497, diff +0.0e+00); x2: 1 to 2 units, 1 node(s); x4: 1 to 4 units, 1 node(s); x8: 1 to 8 units, 1 node(s); no credit at []
+  Rented H100 SXM (2 nodes): 0.8481 (file 0.8481, diff +0.0e+00); x4: 1 to 4 units, 2 node(s); x8: 1 to 8 units, 2 node(s); x16: 1 to 16 units, 2 node(s); no credit at []
+  Stampede3 PVC (native XCCL): 0.8438 (file 0.8438, diff +0.0e+00); x2: 1 to 2 units, 1 node(s); x4: 1 to 4 units, 1 node(s); x8: 1 to 8 units, 1 node(s); no credit at []
+  Lonestar6 A100: 0.8856 (file 0.8856, diff +0.0e+00); x2: 3 to 6 units, 2 node(s); x4: 3 to 12 units, 4 node(s); x8: 3 to 24 units, 8 node(s); no credit at []
+  Rented H100 SXM TP (1 node): 0.8395 (file 0.8395, diff +0.0e+00); x2: 1 to 2 units, 1 node(s); x4: 1 to 4 units, 1 node(s); x8: 1 to 8 units, 1 node(s); no credit at []
+  Rented H100 SXM TP (2 nodes): 0.8795 (file 0.8795, diff +0.0e+00); x4: 1 to 4 units, 2 node(s); x8: 1 to 8 units, 2 node(s); x16: 1 to 16 units, 2 node(s); no credit at []
+  Stampede3 H100 TP: 0.3271 (file 0.3271, diff +0.0e+00); x2: 1 to 2 units, 1 node(s); x4: 1 to 4 units, 1 node(s); no credit at [2]
+  FSDP2: Stampede3 H100 FSDP2, factors [1, 2, 4, 8]: 0.9043 (file 0.9043, diff +0.0e+00); no credit at []
+  JAX: Stampede3 H100 JAX, factors [1, 2, 4, 8]: 0.9362 (file 0.9362, diff +0.0e+00); no credit at []
+  Megatron Core (fixed): Stampede3 H100 Megatron Core (fixed), factors [1, 2, 4]: 0.9774 (file 0.9774, diff +0.0e+00); no credit at []
+  Megatron Core (as first run): Stampede3 H100 Megatron Core, factors [1, 2, 4, 8]: 0.9618 (file 0.9618, diff +0.0e+00); no credit at []
+  TP, October lane: Stampede3 H100 TP (steps-window power), factors [1, 2, 4]: 0.3283 (file 0.3283, diff +0.0e+00); no credit at [2]
+  PP Stampede3: Stampede3 H100 PP (microbatched, metered), factors [1, 2, 4]: 0.7357 (file 0.7357, diff +0.0e+00); no credit at []
+  PP Lonestar6: Lonestar6 A100 PP (microbatched, metered), factors [1, 2]: 0.8566 (file 0.8566, diff +0.0e+00); no credit at []
+  scorecard cells in NUMBERS_v2.json (gpu_cells S_log): DDP [0.8438217061110785, 0.9043414110484669]; FSDP2 0.9042548753511497; JAX 0.9362005365462381; Megatron Core 0.9773709993781866; PP [0.7357387091787573, 0.8566403828349862]; TP [0.32714652826344665, 0.8795174783500062]
+
+=== 2. Stampede3 H100 on one node: 1 to 4 GPUs (2 doublings); pipeline 2 to 4 stages (1 doubling) ===
+  DDP, archived ladder (10 runs per scale): Stampede3 H100, factors [1, 2, 4]: S_log 0.926
+  DDP, October runs (the runs behind the row's other cells): Stampede3 H100 DDP (whole-run timing), factors [1, 4] (two points only): S_log 0.934
+  FSDP2: Stampede3 H100 FSDP2, factors [1, 2, 4]: S_log 0.919
+  Megatron Core (fixed): Stampede3 H100 Megatron Core (fixed), factors [1, 2, 4]: S_log 0.977
+  JAX: Stampede3 H100 JAX, factors [1, 2, 4]: S_log 0.961
+  TP, archived lane (the scorecard's): Stampede3 H100 TP, factors [1, 2, 4], no credit at [2]: S_log 0.327
+  TP, October lane: Stampede3 H100 TP (steps-window power), factors [1, 2, 4], no credit at [2]: S_log 0.328
+  PP, metered October ladder (the scorecard's): Stampede3 H100 PP (microbatched, metered), factors [1, 2]: S_log 0.860 (factor 2 = 2 to 4 stages)
+  PP, archived unmetered ladder: Stampede3 H100 PP (microbatched), factors [1, 2]: S_log 0.844
+the same six over 1 to 8 GPUs (two nodes), where measured:
+  DDP, archived: Stampede3 H100, factors [1, 2, 4, 8]: S_log 0.904
+  FSDP2: Stampede3 H100 FSDP2, factors [1, 2, 4, 8]: S_log 0.904
+  Megatron Core (as first run; the fixed runs stop at 4): Stampede3 H100 Megatron Core, factors [1, 2, 4, 8]: S_log 0.962
+  JAX: Stampede3 H100 JAX, factors [1, 2, 4, 8]: S_log 0.936
+  PP, 2 to 8 stages: Stampede3 H100 PP (microbatched, metered), factors [1, 2, 4]: S_log 0.736
+order on Stampede3, values now behind the scorecard (mixed spans): Megatron Core 0.977, JAX 0.936, DDP 0.904, FSDP2 0.904, PP 0.736, TP 0.327
+order on Stampede3, one node (1 to 4; PP 2 to 4): Megatron Core 0.977, JAX 0.961, DDP 0.926, FSDP2 0.919, PP 0.860, TP 0.327
+gaps, mixed spans against one node: Megatron Core minus JAX 0.041 / 0.017; Megatron Core minus FSDP2 0.073 / 0.058; DDP minus FSDP2 0.0001 / 0.0065; over 1 to 8 with the first Megatron Core runs: Megatron Core minus JAX 0.026
+
+=== 3. Same number of doublings on every platform (each platform's smallest unit = factor 1) ===
+data parallelism, 2 doublings (factor 1 to 4):
+  DDP: Stampede3 H100, factors [1, 2, 4]: S_log 0.926
+  DDP: Rented H100 SXM (1 node), factors [1, 2, 4]: S_log 0.930
+  DDP: Rented H100 SXM (2 nodes), factors [1, 4] (two points only): S_log 0.963
+  DDP: Stampede3 PVC (native XCCL), factors [1, 2, 4]: S_log 0.872
+  DDP: Lonestar6 A100, factors [1, 2, 4]: S_log 0.917
+data parallelism, 3 doublings (factor 1 to 8):
+  DDP: Stampede3 H100, factors [1, 2, 4, 8]: S_log 0.904
+  DDP: Rented H100 SXM (1 node), factors [1, 2, 4, 8]: S_log 0.850
+  DDP: Rented H100 SXM (2 nodes), factors [1, 4, 8]: S_log 0.919
+  DDP: Stampede3 PVC (native XCCL), factors [1, 2, 4, 8]: S_log 0.844
+  DDP: Lonestar6 A100, factors [1, 2, 4, 8]: S_log 0.886
+tensor parallelism, 2 doublings:
+  TP: Stampede3 H100 TP, factors [1, 2, 4], no credit at [2]: S_log 0.327
+  TP: Rented H100 SXM TP (1 node), factors [1, 2, 4]: S_log 0.902
+  TP: Rented H100 SXM TP (2 nodes), factors [1, 4] (two points only): S_log 0.948
+tensor parallelism, 3 doublings (DeepSpeed H100 only; Stampede3 stops at 4 on one node):
+  TP: Rented H100 SXM TP (1 node), factors [1, 2, 4, 8]: S_log 0.839
+  TP: Rented H100 SXM TP (2 nodes), factors [1, 4, 8]: S_log 0.928
+pipeline parallelism with eight microbatches, 1 doubling (2 to 4 stages):
+  PP: Stampede3 H100 PP (microbatched, metered), factors [1, 2]: S_log 0.860
+  PP: Lonestar6 A100 PP (microbatched, metered), factors [1, 2]: S_log 0.857
+ranges: DDP 2 doublings, all five native lanes 0.872 to 0.963; without the two-point DeepSpeed two-node lane 0.872 to 0.930; DDP 3 doublings 0.844 to 0.919; DDP full ladders (the scorecard) 0.844 to 0.904
+        TP 2 doublings, all three lanes 0.327 to 0.948; without the two-point two-node lane 0.327 to 0.902; PP 1 doubling 0.857 to 0.860
+
+=== 4. CPU cells: Lonestar6, case N=168, K=4, complete session ===
+  loky: points [1, 14, 56, 112]; with the serial run as P = 1: 0.8233 (file 0.8233); from 14 workers only: 0.6588
+  threading: points [1, 14, 56, 112]; with the serial run as P = 1: 0.8203 (file 0.8203); from 14 workers only: 0.6540
+  dask: points [1, 14, 56, 112]; with the serial run as P = 1: 0.7788 (file 0.7788); from 14 workers only: 0.6033
+  ray: points [1, 14, 56, 112]; with the serial run as P = 1: 0.7215 (file 0.7215); from 14 workers only: 0.5106
+
+=== 5. Scaling exponent alpha at the end of a shorter and a longer ladder (same runs) ===
+  Stampede3 H100: to x2: 0.856, to x4: 0.918, to x8: 0.911; file (full ladder) 0.911
+  Rented H100 SXM (1 node): to x2: 0.921, to x4: 0.865, to x8: 0.710; file (full ladder) 0.710
+  Rented H100 SXM (2 nodes): to x4: 0.945, to x8: 0.853, to x16: 0.773; file (full ladder) 0.773
+  Stampede3 PVC (native XCCL): to x2: 0.752, to x4: 0.842, to x8: 0.875; file (full ladder) 0.875
+  Lonestar6 A100: to x2: 0.850, to x4: 0.897, to x8: 0.879; file (full ladder) 0.879
+  Stampede3 H100 FSDP2: to x2: 0.847, to x4: 0.905, to x8: 0.934; file (full ladder) 0.934
+  Stampede3 H100 JAX: to x2: 0.921, to x4: 0.963, to x8: 0.907; file (full ladder) 0.907
+
+=== 6. Size of noise in S_log over 1 to 4 on Stampede3 H100 ===
+  DDP archived: 0.926; from the low and high ends of the per-scale intervals 0.921 to 0.931; without the x2 point 0.946
+  FSDP2: 0.919; from the low and high ends of the per-scale intervals 0.913 to 0.927; without the x2 point 0.939
+  Megatron Core (fixed): 0.977; from the low and high ends of the per-scale intervals 0.975 to 0.980; without the x2 point 0.989
+  JAX: 0.961; from the low and high ends of the per-scale intervals 0.960 to 0.962; without the x2 point 0.975
+  DDP from Table VI's rounded efficiencies 0.90 and 0.89: 0.9225

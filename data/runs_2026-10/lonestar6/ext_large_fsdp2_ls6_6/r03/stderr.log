@@ -1,0 +1,119 @@
+srun: Job step's --cpus-per-task value exceeds that of job (126 > 42). Job step may never run.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 3533213.7 ON c301-002 CANCELLED AT 2026-10-25T06:35:32 DUE TO TIME LIMIT ***
+W1025 06:35:32.076000 444419 torch/distributed/elastic/agent/server/api.py:739] Received 15 death signal, shutting down workers
+srun: got SIGCONT
+W1025 06:35:32.096000 3538950 torch/distributed/elastic/agent/server/api.py:739] Received 15 death signal, shutting down workers
+W1025 06:35:32.101000 3538950 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3538974 closing signal SIGTERM
+W1025 06:35:32.102000 3538950 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3538975 closing signal SIGTERM
+W1025 06:35:32.102000 3538950 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3538976 closing signal SIGTERM
+W1025 06:35:32.082000 444419 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 444441 closing signal SIGTERM
+W1025 06:35:32.084000 444419 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 444442 closing signal SIGTERM
+W1025 06:35:32.084000 444419 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 444443 closing signal SIGTERM
+W1025 06:35:32.118000 444419 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 444441 closing signal SIGTERM
+W1025 06:35:32.118000 444419 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 444442 closing signal SIGTERM
+W1025 06:35:32.118000 444419 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 444443 closing signal SIGTERM
+srun: forcing job termination
+srun: forcing job termination
+srun: got SIGCONT
+W1025 06:35:32.171000 3538950 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3538974 closing signal SIGTERM
+W1025 06:35:32.171000 3538950 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3538975 closing signal SIGTERM
+W1025 06:35:32.171000 3538950 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 3538976 closing signal SIGTERM
+Traceback (most recent call last):
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 731, in run
+Traceback (most recent call last):
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 731, in run
+    result = self._invoke_run(role)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 908, in _invoke_run
+    result = self._invoke_run(role)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 908, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    time.sleep(monitor_interval)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 3538950 got signal: 15
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/bin/torchrun", line 6, in <module>
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 444419 got signal: 15
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/bin/torchrun", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    sys.exit(main())
+             ^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 362, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/run.py", line 990, in main
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/run.py", line 990, in main
+    run(args)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/run.py", line 981, in run
+    run(args)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/run.py", line 981, in run
+    elastic_launch(
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    elastic_launch(
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/launcher/api.py", line 308, in launch_agent
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/launcher/api.py", line 308, in launch_agent
+    result = agent.run()
+             ^^^^^^^^^^^
+    result = agent.run()
+             ^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/metrics/api.py", line 134, in wrapper
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/metrics/api.py", line 134, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 740, in run
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 740, in run
+    self._shutdown(e.sigval)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/agent/server/local_elastic_agent.py", line 416, in _shutdown
+    self._shutdown(e.sigval)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/agent/server/local_elastic_agent.py", line 416, in _shutdown
+    self._pcontext.close(death_sig)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 661, in close
+    self._pcontext.close(death_sig)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 661, in close
+    self._close(death_sig=death_sig, timeout=timeout)
+    self._close(death_sig=death_sig, timeout=timeout)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 1024, in _close
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 1024, in _close
+    handler.proc.wait(time_to_wait)
+  File "/usr/lib64/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/subprocess.py", line 2047, in _wait
+    time.sleep(delay)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    handler.proc.wait(time_to_wait)
+  File "/usr/lib64/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/subprocess.py", line 2047, in _wait
+    time.sleep(delay)
+  File "/scratch/08447/<user>/nnopp-ext-ls6/venv/lib64/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 86, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 3538950 got signal: 15
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 444419 got signal: 15
+srun: error: c301-002: task 0: Exited with exit code 1
+srun: error: c301-003: task 1: Exited with exit code 1

@@ -1,0 +1,73 @@
+{
+ "schema": "nnopp_ext_run_v1",
+ "config_id": "ext_large30_fsdp2_ls6_6",
+ "repeat_id": "r01",
+ "paradigm": "fsdp2",
+ "world_size": 6,
+ "node_count": 2,
+ "workload": {
+  "model": "TinyTransformerLM",
+  "size": "large",
+  "parameters": 705133568,
+  "vocab_size": 8192,
+  "hidden_size": 1536,
+  "num_layers": 24,
+  "num_heads": 24,
+  "mlp_ratio": 4,
+  "seq_len": 1024,
+  "micro_batch_size": 4,
+  "global_batch_size": 24,
+  "per_rank_batch": 4,
+  "warmup_steps": 3,
+  "measured_steps": 30,
+  "precision": "bf16",
+  "seed": 17
+ },
+ "stack": {
+  "torch_version": "2.11.0+cu128",
+  "dist_backend": "nccl",
+  "runtime_backend_detail": "torch.distributed.fsdp.fully_shard (FSDP2), bf16 params, fp32 reduce",
+  "python": "3.12.13",
+  "hostname": "c301-002.ls6.tacc.utexas.edu"
+ },
+ "cuda_inventory": {
+  "device_count": 3,
+  "devices": [
+   {
+    "index": 0,
+    "name": "NVIDIA A100-PCIE-40GB",
+    "total_memory_bytes": 42406903808
+   },
+   {
+    "index": 1,
+    "name": "NVIDIA A100-PCIE-40GB",
+    "total_memory_bytes": 42406903808
+   },
+   {
+    "index": 2,
+    "name": "NVIDIA A100-PCIE-40GB",
+    "total_memory_bytes": 42406903808
+   }
+  ]
+ },
+ "env": {
+  "SLURM_JOB_GID": "816108",
+  "SLURM_JOB_END_TIME": "1792939702",
+  "SLURM_JOB_START_TIME": "1792935202",
+  "SLURM_JOB_NODELIST": "c301-[002-003]",
+  "SLURM_JOB_CPUS_PER_NODE": "128(x2)",
+  "SLURM_JOB_NAME": "nnopp-r7c-2n",
+  "SLURM_JOBID": "3533327",
+  "SLURM_JOB_QOS": "qdefault",
+  "SLURM_JOB_NUM_NODES": "2",
+  "SLURM_JOB_UID": "877463",
+  "SLURM_JOB_PARTITION": "gpu-a100-dev",
+  "SLURM_JOB_USER": "<user>",
+  "SLURM_JOB_ACCOUNT": "<account>",
+  "SLURM_JOB_ID": "3533327",
+  "TORCH_NCCL_ASYNC_ERROR_HANDLING": "1"
+ },
+ "started_at": "2026-10-25T13:37:56Z",
+ "finished_at": "2026-10-25T13:39:40Z",
+ "status": "completed"
+}

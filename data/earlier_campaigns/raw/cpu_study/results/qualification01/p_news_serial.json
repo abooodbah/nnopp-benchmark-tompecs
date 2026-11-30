@@ -1,0 +1,4621 @@
+{
+  "batches": [
+    {
+      "batch_index": 0,
+      "elapsed_seconds": 7.088050328195095,
+      "phase": "first",
+      "tasks": [
+        {
+          "batch_index": 0,
+          "data_access_seconds": 0.00010680407285690308,
+          "dataset_cache_hit": true,
+          "elapsed_seconds": 1.7714436668902636,
+          "estimator_parameters": {
+            "alpha": 0.0001,
+            "average": false,
+            "class_weight": null,
+            "early_stopping": false,
+            "epsilon": 0.1,
+            "eta0": 0.01,
+            "fit_intercept": true,
+            "l1_ratio": 0.15,
+            "learning_rate": "optimal",
+            "loss": "log_loss",
+            "max_iter": 20,
+            "n_iter_no_change": 5,
+            "n_jobs": 1,
+            "penalty": "l2",
+            "power_t": 0.5,
+            "random_state": 7300,
+            "shuffle": true,
+            "tol": null,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "fit_seconds": 1.7590237185359001,
+          "native_threadpools": [
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+              "internal_api": "openmp",
+              "num_threads": 1,
+              "prefix": "libgomp",
+              "user_api": "openmp",
+              "version": null
+            }
+          ],
+          "predict_seconds": 0.006782440468668938,
+          "prediction_sha256": "46f4bc38b80a3f33f21a32641d7cde205e45d2622a26b413d8388fc7714a48d9",
+          "process_after": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195899392
+          },
+          "process_before": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 193216512,
+            "rss_bytes": 193433600
+          },
+          "process_cpu_seconds": 1.7625735760000003,
+          "quality": {
+            "accuracy": 0.6848114710568242,
+            "balanced_accuracy": 0.6692609012552682,
+            "macro_f1": 0.6655624220228911,
+            "n_test": 7532
+          },
+          "seed": 7300,
+          "status": "ok",
+          "task_id": "pilot_000",
+          "task_sha256": "9633f53b45d0eb5289052f0a989d656aecd0241b64f74fb1c974f1bce364909d",
+          "warnings": []
+        },
+        {
+          "batch_index": 0,
+          "data_access_seconds": 0.00015815161168575287,
+          "dataset_cache_hit": true,
+          "elapsed_seconds": 1.775783084332943,
+          "estimator_parameters": {
+            "alpha": 0.0001,
+            "average": false,
+            "class_weight": null,
+            "early_stopping": false,
+            "epsilon": 0.1,
+            "eta0": 0.01,
+            "fit_intercept": true,
+            "l1_ratio": 0.15,
+            "learning_rate": "optimal",
+            "loss": "log_loss",
+            "max_iter": 20,
+            "n_iter_no_change": 5,
+            "n_jobs": 1,
+            "penalty": "l2",
+            "power_t": 0.5,
+            "random_state": 7301,
+            "shuffle": true,
+            "tol": null,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "fit_seconds": 1.7608204614371061,
+          "native_threadpools": [
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+              "internal_api": "openmp",
+              "num_threads": 1,
+              "prefix": "libgomp",
+              "user_api": "openmp",
+              "version": null
+            }
+          ],
+          "predict_seconds": 0.007958773523569107,
+          "prediction_sha256": "bd8160c5916e1023449e579cf0cc001d69eaf52a54aff17f98a96970b69ce55b",
+          "process_after": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195915776
+          },
+          "process_before": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195899392
+          },
+          "process_cpu_seconds": 1.7675058780000006,
+          "quality": {
+            "accuracy": 0.6845459373340415,
+            "balanced_accuracy": 0.6689873775625494,
+            "macro_f1": 0.6650770281496361,
+            "n_test": 7532
+          },
+          "seed": 7301,
+          "status": "ok",
+          "task_id": "pilot_001",
+          "task_sha256": "caedd40720d36da52b70fe1f05b2a5c075fc32f4e78787a683319c530420f2e0",
+          "warnings": []
+        },
+        {
+          "batch_index": 0,
+          "data_access_seconds": 0.0002522747963666916,
+          "dataset_cache_hit": true,
+          "elapsed_seconds": 1.773833304643631,
+          "estimator_parameters": {
+            "alpha": 0.0001,
+            "average": false,
+            "class_weight": null,
+            "early_stopping": false,
+            "epsilon": 0.1,
+            "eta0": 0.01,
+            "fit_intercept": true,
+            "l1_ratio": 0.15,
+            "learning_rate": "optimal",
+            "loss": "log_loss",
+            "max_iter": 20,
+            "n_iter_no_change": 5,
+            "n_jobs": 1,
+            "penalty": "l2",
+            "power_t": 0.5,
+            "random_state": 7302,
+            "shuffle": true,
+            "tol": null,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "fit_seconds": 1.7634417116641998,
+          "native_threadpools": [
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+              "internal_api": "openmp",
+              "num_threads": 1,
+              "prefix": "libgomp",
+              "user_api": "openmp",
+              "version": null
+            }
+          ],
+          "predict_seconds": 0.005129560828208923,
+          "prediction_sha256": "f115463ae65d4550302fb66f0d6ddd156570597493aa70d59911ad141b513436",
+          "process_after": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195915776
+          },
+          "process_before": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195915776
+          },
+          "process_cpu_seconds": 1.7653305479999997,
+          "quality": {
+            "accuracy": 0.683749336165693,
+            "balanced_accuracy": 0.6680992375340538,
+            "macro_f1": 0.6644014558888772,
+            "n_test": 7532
+          },
+          "seed": 7302,
+          "status": "ok",
+          "task_id": "pilot_002",
+          "task_sha256": "fa84f948e89d3eb9df194fb49c167f3a2aa0b9d6af159c48fcb77bfacf1f3279",
+          "warnings": []
+        },
+        {
+          "batch_index": 0,
+          "data_access_seconds": 0.00015153735876083374,
+          "dataset_cache_hit": true,
+          "elapsed_seconds": 1.7669304888695478,
+          "estimator_parameters": {
+            "alpha": 0.0001,
+            "average": false,
+            "class_weight": null,
+            "early_stopping": false,
+            "epsilon": 0.1,
+            "eta0": 0.01,
+            "fit_intercept": true,
+            "l1_ratio": 0.15,
+            "learning_rate": "optimal",
+            "loss": "log_loss",
+            "max_iter": 20,
+            "n_iter_no_change": 5,
+            "n_jobs": 1,
+            "penalty": "l2",
+            "power_t": 0.5,
+            "random_state": 7303,
+            "shuffle": true,
+            "tol": null,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "fit_seconds": 1.7570462990552187,
+          "native_threadpools": [
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+              "internal_api": "openmp",
+              "num_threads": 1,
+              "prefix": "libgomp",
+              "user_api": "openmp",
+              "version": null
+            }
+          ],
+          "predict_seconds": 0.0050954073667526245,
+          "prediction_sha256": "04446c9fb41887541f1c7e311f64a6dbfa2825ac63ba8dbb45493c55b8944811",
+          "process_after": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195915776
+          },
+          "process_before": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195915776
+          },
+          "process_cpu_seconds": 1.7585323650000007,
+          "quality": {
+            "accuracy": 0.683749336165693,
+            "balanced_accuracy": 0.6682619069737554,
+            "macro_f1": 0.6646953666601314,
+            "n_test": 7532
+          },
+          "seed": 7303,
+          "status": "ok",
+          "task_id": "pilot_003",
+          "task_sha256": "6d16a18b5993fc526584c1f66bdf9a9ed2edf489890d44aeb1d47b064ec22a0f",
+          "warnings": []
+        }
+      ],
+      "validation": {
+        "all_dataset_cache_hits": true,
+        "all_tasks_ok": true,
+        "expected_count": 4,
+        "ids_complete": true,
+        "quality_matches_first_batch": null,
+        "returned_count": 4,
+        "task_hashes_match": true
+      }
+    },
+    {
+      "batch_index": 1,
+      "elapsed_seconds": 7.079658264294267,
+      "phase": "resident",
+      "tasks": [
+        {
+          "batch_index": 1,
+          "data_access_seconds": 0.00010704435408115387,
+          "dataset_cache_hit": true,
+          "elapsed_seconds": 1.7741445619612932,
+          "estimator_parameters": {
+            "alpha": 0.0001,
+            "average": false,
+            "class_weight": null,
+            "early_stopping": false,
+            "epsilon": 0.1,
+            "eta0": 0.01,
+            "fit_intercept": true,
+            "l1_ratio": 0.15,
+            "learning_rate": "optimal",
+            "loss": "log_loss",
+            "max_iter": 20,
+            "n_iter_no_change": 5,
+            "n_jobs": 1,
+            "penalty": "l2",
+            "power_t": 0.5,
+            "random_state": 7300,
+            "shuffle": true,
+            "tol": null,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "fit_seconds": 1.75986816175282,
+          "native_threadpools": [
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+              "internal_api": "openmp",
+              "num_threads": 1,
+              "prefix": "libgomp",
+              "user_api": "openmp",
+              "version": null
+            }
+          ],
+          "predict_seconds": 0.007598474621772766,
+          "prediction_sha256": "46f4bc38b80a3f33f21a32641d7cde205e45d2622a26b413d8388fc7714a48d9",
+          "process_after": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195923968
+          },
+          "process_before": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195919872
+          },
+          "process_cpu_seconds": 1.765810629999999,
+          "quality": {
+            "accuracy": 0.6848114710568242,
+            "balanced_accuracy": 0.6692609012552682,
+            "macro_f1": 0.6655624220228911,
+            "n_test": 7532
+          },
+          "seed": 7300,
+          "status": "ok",
+          "task_id": "pilot_000",
+          "task_sha256": "9633f53b45d0eb5289052f0a989d656aecd0241b64f74fb1c974f1bce364909d",
+          "warnings": []
+        },
+        {
+          "batch_index": 1,
+          "data_access_seconds": 0.0002323538064956665,
+          "dataset_cache_hit": true,
+          "elapsed_seconds": 1.7676949389278889,
+          "estimator_parameters": {
+            "alpha": 0.0001,
+            "average": false,
+            "class_weight": null,
+            "early_stopping": false,
+            "epsilon": 0.1,
+            "eta0": 0.01,
+            "fit_intercept": true,
+            "l1_ratio": 0.15,
+            "learning_rate": "optimal",
+            "loss": "log_loss",
+            "max_iter": 20,
+            "n_iter_no_change": 5,
+            "n_jobs": 1,
+            "penalty": "l2",
+            "power_t": 0.5,
+            "random_state": 7301,
+            "shuffle": true,
+            "tol": null,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "fit_seconds": 1.7576051782816648,
+          "native_threadpools": [
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+              "internal_api": "openmp",
+              "num_threads": 1,
+              "prefix": "libgomp",
+              "user_api": "openmp",
+              "version": null
+            }
+          ],
+          "predict_seconds": 0.0051057785749435425,
+          "prediction_sha256": "bd8160c5916e1023449e579cf0cc001d69eaf52a54aff17f98a96970b69ce55b",
+          "process_after": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195952640
+          },
+          "process_before": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195923968
+          },
+          "process_cpu_seconds": 1.7592256849999988,
+          "quality": {
+            "accuracy": 0.6845459373340415,
+            "balanced_accuracy": 0.6689873775625494,
+            "macro_f1": 0.6650770281496361,
+            "n_test": 7532
+          },
+          "seed": 7301,
+          "status": "ok",
+          "task_id": "pilot_001",
+          "task_sha256": "caedd40720d36da52b70fe1f05b2a5c075fc32f4e78787a683319c530420f2e0",
+          "warnings": []
+        },
+        {
+          "batch_index": 1,
+          "data_access_seconds": 0.00015030428767204285,
+          "dataset_cache_hit": true,
+          "elapsed_seconds": 1.7698356490582228,
+          "estimator_parameters": {
+            "alpha": 0.0001,
+            "average": false,
+            "class_weight": null,
+            "early_stopping": false,
+            "epsilon": 0.1,
+            "eta0": 0.01,
+            "fit_intercept": true,
+            "l1_ratio": 0.15,
+            "learning_rate": "optimal",
+            "loss": "log_loss",
+            "max_iter": 20,
+            "n_iter_no_change": 5,
+            "n_jobs": 1,
+            "penalty": "l2",
+            "power_t": 0.5,
+            "random_state": 7302,
+            "shuffle": true,
+            "tol": null,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "fit_seconds": 1.7573993317782879,
+          "native_threadpools": [
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+              "internal_api": "openmp",
+              "num_threads": 1,
+              "prefix": "libgomp",
+              "user_api": "openmp",
+              "version": null
+            }
+          ],
+          "predict_seconds": 0.005154803395271301,
+          "prediction_sha256": "f115463ae65d4550302fb66f0d6ddd156570597493aa70d59911ad141b513436",
+          "process_after": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195952640
+          },
+          "process_before": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195952640
+          },
+          "process_cpu_seconds": 1.7613782680000014,
+          "quality": {
+            "accuracy": 0.683749336165693,
+            "balanced_accuracy": 0.6680992375340538,
+            "macro_f1": 0.6644014558888772,
+            "n_test": 7532
+          },
+          "seed": 7302,
+          "status": "ok",
+          "task_id": "pilot_002",
+          "task_sha256": "fa84f948e89d3eb9df194fb49c167f3a2aa0b9d6af159c48fcb77bfacf1f3279",
+          "warnings": []
+        },
+        {
+          "batch_index": 1,
+          "data_access_seconds": 0.00015246495604515076,
+          "dataset_cache_hit": true,
+          "elapsed_seconds": 1.767929494380951,
+          "estimator_parameters": {
+            "alpha": 0.0001,
+            "average": false,
+            "class_weight": null,
+            "early_stopping": false,
+            "epsilon": 0.1,
+            "eta0": 0.01,
+            "fit_intercept": true,
+            "l1_ratio": 0.15,
+            "learning_rate": "optimal",
+            "loss": "log_loss",
+            "max_iter": 20,
+            "n_iter_no_change": 5,
+            "n_jobs": 1,
+            "penalty": "l2",
+            "power_t": 0.5,
+            "random_state": 7303,
+            "shuffle": true,
+            "tol": null,
+            "validation_fraction": 0.1,
+            "verbose": 0,
+            "warm_start": false
+          },
+          "fit_seconds": 1.7580058686435223,
+          "native_threadpools": [
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "architecture": "SkylakeX",
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+              "internal_api": "openblas",
+              "num_threads": 1,
+              "prefix": "libscipy_openblas",
+              "threading_layer": "pthreads",
+              "user_api": "blas",
+              "version": "0.3.30"
+            },
+            {
+              "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+              "internal_api": "openmp",
+              "num_threads": 1,
+              "prefix": "libgomp",
+              "user_api": "openmp",
+              "version": null
+            }
+          ],
+          "predict_seconds": 0.005100321024656296,
+          "prediction_sha256": "04446c9fb41887541f1c7e311f64a6dbfa2825ac63ba8dbb45493c55b8944811",
+          "process_after": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195956736
+          },
+          "process_before": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              37,
+              38,
+              39,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69,
+              70,
+              71,
+              72,
+              73,
+              74,
+              75,
+              76,
+              77,
+              78,
+              79,
+              80,
+              81,
+              82,
+              83,
+              84,
+              85,
+              86,
+              87,
+              88,
+              89,
+              90,
+              91,
+              92,
+              93,
+              94,
+              95,
+              96,
+              97,
+              98,
+              99,
+              100,
+              101,
+              102,
+              103,
+              104,
+              105,
+              106,
+              107,
+              108,
+              109,
+              110,
+              111
+            ],
+            "hostname": "c514-123.stampede3.tacc.utexas.edu",
+            "os_thread_count": 2,
+            "pid": 2250039,
+            "process_lifetime_peak_rss_bytes": 195051520,
+            "rss_bytes": 195952640
+          },
+          "process_cpu_seconds": 1.759528171000003,
+          "quality": {
+            "accuracy": 0.683749336165693,
+            "balanced_accuracy": 0.6682619069737554,
+            "macro_f1": 0.6646953666601314,
+            "n_test": 7532
+          },
+          "seed": 7303,
+          "status": "ok",
+          "task_id": "pilot_003",
+          "task_sha256": "6d16a18b5993fc526584c1f66bdf9a9ed2edf489890d44aeb1d47b064ec22a0f",
+          "warnings": []
+        }
+      ],
+      "validation": {
+        "all_dataset_cache_hits": true,
+        "all_tasks_ok": true,
+        "expected_count": 4,
+        "ids_complete": true,
+        "quality_matches_first_batch": true,
+        "returned_count": 4,
+        "task_hashes_match": true
+      }
+    }
+  ],
+  "config": {
+    "backend": "serial",
+    "barrier_timeout_seconds": 180.0,
+    "batches": 2,
+    "dataset_dir": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/data/prepared/20newsgroups",
+    "evidence_label": "pilot",
+    "task_manifest": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/qualification01_00eb8679491a/configs/pilot_tasks_20newsgroups.json",
+    "workers": 1,
+    "workload": "20newsgroups"
+  },
+  "config_sha256": "0039cc9f6cae43e6eec030feeef5da38f478a85a08c185a709a59189dd4b4018",
+  "data_ready": [
+    {
+      "affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "barrier_wait_seconds": 0.0007911454886198044,
+      "cache_hit": false,
+      "data_load_seconds": 0.11154526844620705,
+      "hostname": "c514-123.stampede3.tacc.utexas.edu",
+      "kernel_import_seconds": 3.7737453654408455,
+      "native_threadpools": [
+        {
+          "architecture": "SkylakeX",
+          "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.30"
+        },
+        {
+          "architecture": "SkylakeX",
+          "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.30"
+        },
+        {
+          "filepath": "/opt/apps/python/3.12.11/lib/python3.12/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "user_api": "openmp",
+          "version": null
+        }
+      ],
+      "os_thread_count": 2,
+      "phase": "data_ready",
+      "pid": 2250039,
+      "process_lifetime_peak_rss_bytes": 193216512,
+      "rss_bytes": 193433600,
+      "status": "ok",
+      "test_shape": [
+        7532,
+        39423
+      ],
+      "train_shape": [
+        11314,
+        39423
+      ],
+      "work_before_barrier_seconds": 3.8868345227092505
+    }
+  ],
+  "dataset": {
+    "files": {
+      "X_test": {
+        "mtime_ns": 1790320599000000000,
+        "path": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/data/prepared/20newsgroups/X_test.npz",
+        "sha256": "738e9f641a4bcf587192626d7ae9f1611727ee64138409e319f22aab3d672c12",
+        "size_bytes": 3302611
+      },
+      "X_train": {
+        "mtime_ns": 1790320599000000000,
+        "path": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/data/prepared/20newsgroups/X_train.npz",
+        "sha256": "64828c3932e7e1b9666811f64f3fdb5c684c4ec0a2ec61f261f01f79e7a5d98c",
+        "size_bytes": 5330146
+      },
+      "metadata": {
+        "mtime_ns": 1790320599000000000,
+        "path": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/data/prepared/20newsgroups/metadata.json",
+        "sha256": "a01a47a17bbee993c1c9b1d61ffd7117b3cd9f863a8d2ba9ef00dcfff2e0e79e",
+        "size_bytes": 1225
+      },
+      "y_test": {
+        "mtime_ns": 1790320599000000000,
+        "path": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/data/prepared/20newsgroups/y_test.npy",
+        "sha256": "0abcfee7ddfc6877e0eb7b0abb6a3ca370874673cd9d0215152ca322f4284696",
+        "size_bytes": 60384
+      },
+      "y_train": {
+        "mtime_ns": 1790320599000000000,
+        "path": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/data/prepared/20newsgroups/y_train.npy",
+        "sha256": "f5daea419b640e43341041b3d9107ecf9bc4f38f6a65a3ca6a8662e96b4082c6",
+        "size_bytes": 90640
+      }
+    },
+    "metadata": {
+      "file_sha256": {
+        "X_test": "738e9f641a4bcf587192626d7ae9f1611727ee64138409e319f22aab3d672c12",
+        "X_train": "64828c3932e7e1b9666811f64f3fdb5c684c4ec0a2ec61f261f01f79e7a5d98c",
+        "y_test": "0abcfee7ddfc6877e0eb7b0abb6a3ca370874673cd9d0215152ca322f4284696",
+        "y_train": "f5daea419b640e43341041b3d9107ecf9bc4f38f6a65a3ca6a8662e96b4082c6"
+      },
+      "files": {
+        "X_test": "X_test.npz",
+        "X_train": "X_train.npz",
+        "y_test": "y_test.npy",
+        "y_train": "y_train.npy"
+      },
+      "format": "sparse_csr_npz",
+      "name": "20newsgroups",
+      "provenance": {
+        "max_features": 50000,
+        "min_df": 2,
+        "remove": [
+          "headers",
+          "footers",
+          "quotes"
+        ],
+        "source": {
+          "bytes": 14464277,
+          "file": "20news-bydate.tar.gz",
+          "sha256": "8f1b2514ca22a5ade8fbb9cfa5727df95fa587f4c87b786e15c759fa66d95610",
+          "url": "https://ndownloader.figshare.com/files/5975967"
+        },
+        "split": "official chronological by-date",
+        "sublinear_tf": true,
+        "tfidf_fit": "training only",
+        "vocabulary_sha256": "96e89921bdc96fd9517d4de97ad5e4c4a3fef4e8010a482b78491dca510d1d1d"
+      },
+      "schema_version": 1,
+      "test_shape": [
+        7532,
+        39423
+      ],
+      "train_shape": [
+        11314,
+        39423
+      ]
+    },
+    "sha256": "85947caa16d2da6e08b20194207e2c27cd7cb5c63b6ff031fa6ec337fd210a48"
+  },
+  "driver_memory": {
+    "interval_seconds": 0.05,
+    "sampled_peak_rss_bytes": 195956736,
+    "samples_elapsed_seconds_rss_bytes": [
+      [
+        0.06176210753619671,
+        38891520
+      ],
+      [
+        0.1137775145471096,
+        46465024
+      ],
+      [
+        0.16390002705156803,
+        47448064
+      ],
+      [
+        0.22737537138164043,
+        49201152
+      ],
+      [
+        0.27816127613186836,
+        49750016
+      ],
+      [
+        0.334248922765255,
+        51118080
+      ],
+      [
+        0.4027091097086668,
+        56688640
+      ],
+      [
+        0.4578675087541342,
+        57516032
+      ],
+      [
+        0.5098920445889235,
+        57589760
+      ],
+      [
+        0.5605453718453646,
+        63299584
+      ],
+      [
+        0.6116171162575483,
+        64155648
+      ],
+      [
+        0.666925210505724,
+        64995328
+      ],
+      [
+        0.7177031487226486,
+        65392640
+      ],
+      [
+        0.76796755194664,
+        65740800
+      ],
+      [
+        0.8182170242071152,
+        65912832
+      ],
+      [
+        0.8785763997584581,
+        67465216
+      ],
+      [
+        0.9291806165128946,
+        68513792
+      ],
+      [
+        0.9816683381795883,
+        72884224
+      ],
+      [
+        1.0325398296117783,
+        73388032
+      ],
+      [
+        1.0899641439318657,
+        78393344
+      ],
+      [
+        1.1404980551451445,
+        79503360
+      ],
+      [
+        1.192452011629939,
+        82165760
+      ],
+      [
+        1.2437366750091314,
+        93605888
+      ],
+      [
+        1.2938664723187685,
+        94773248
+      ],
+      [
+        1.3445876725018024,
+        94969856
+      ],
+      [
+        1.395364847034216,
+        95952896
+      ],
+      [
+        1.4466424118727446,
+        98828288
+      ],
+      [
+        1.5002174284309149,
+        99954688
+      ],
+      [
+        1.5528658833354712,
+        101953536
+      ],
+      [
+        1.6056658737361431,
+        102895616
+      ],
+      [
+        1.658519122749567,
+        118407168
+      ],
+      [
+        1.7360089160501957,
+        125243392
+      ],
+      [
+        1.8064327351748943,
+        126029824
+      ],
+      [
+        1.8616022244095802,
+        127086592
+      ],
+      [
+        1.9189260322600603,
+        127086592
+      ],
+      [
+        1.9733726903796196,
+        127459328
+      ],
+      [
+        2.028564043343067,
+        127688704
+      ],
+      [
+        2.082306083291769,
+        127905792
+      ],
+      [
+        2.132427491247654,
+        128700416
+      ],
+      [
+        2.1830265261232853,
+        129343488
+      ],
+      [
+        2.234279775992036,
+        130048000
+      ],
+      [
+        2.2846052683889866,
+        131878912
+      ],
+      [
+        2.335812497884035,
+        131874816
+      ],
+      [
+        2.3901232071220875,
+        135741440
+      ],
+      [
+        2.4405043087899685,
+        139792384
+      ],
+      [
+        2.490622451528907,
+        140972032
+      ],
+      [
+        2.5424536764621735,
+        142721024
+      ],
+      [
+        2.593858787789941,
+        142987264
+      ],
+      [
+        2.6493912432342768,
+        144187392
+      ],
+      [
+        2.708702651783824,
+        145219584
+      ],
+      [
+        2.7892308365553617,
+        154292224
+      ],
+      [
+        2.8437374401837587,
+        155136000
+      ],
+      [
+        2.8952097799628973,
+        155140096
+      ],
+      [
+        2.9457899928092957,
+        155131904
+      ],
+      [
+        2.9968503918498755,
+        155193344
+      ],
+      [
+        3.050963379442692,
+        156282880
+      ],
+      [
+        3.112520396709442,
+        157941760
+      ],
+      [
+        3.163378471508622,
+        157954048
+      ],
+      [
+        3.215197516605258,
+        158478336
+      ],
+      [
+        3.268008355051279,
+        159961088
+      ],
+      [
+        3.31811410933733,
+        163106816
+      ],
+      [
+        3.3699804954230785,
+        163389440
+      ],
+      [
+        3.4202428236603737,
+        164089856
+      ],
+      [
+        3.4705969858914614,
+        166526976
+      ],
+      [
+        3.52544960193336,
+        167899136
+      ],
+      [
+        3.5758213438093662,
+        168988672
+      ],
+      [
+        3.626892324537039,
+        170147840
+      ],
+      [
+        3.6953895073384047,
+        171892736
+      ],
+      [
+        3.7478491365909576,
+        172109824
+      ],
+      [
+        3.8042492624372244,
+        173563904
+      ],
+      [
+        3.8545270673930645,
+        179761152
+      ],
+      [
+        3.9046197775751352,
+        187621376
+      ],
+      [
+        3.9547231663018465,
+        193429504
+      ],
+      [
+        4.004845032468438,
+        193626112
+      ],
+      [
+        4.054925264790654,
+        193626112
+      ],
+      [
+        4.105006515979767,
+        193683456
+      ],
+      [
+        4.155078198760748,
+        193683456
+      ],
+      [
+        4.205154208466411,
+        193683456
+      ],
+      [
+        4.255226539447904,
+        193683456
+      ],
+      [
+        4.3053022511303425,
+        193683456
+      ],
+      [
+        4.355374403297901,
+        193683456
+      ],
+      [
+        4.405446410179138,
+        193683456
+      ],
+      [
+        4.4555254857987165,
+        193683456
+      ],
+      [
+        4.505597924813628,
+        193683456
+      ],
+      [
+        4.5556724071502686,
+        193683456
+      ],
+      [
+        4.605744386091828,
+        193683456
+      ],
+      [
+        4.655820187181234,
+        193683456
+      ],
+      [
+        4.705891652032733,
+        193683456
+      ],
+      [
+        4.755966875702143,
+        193683456
+      ],
+      [
+        4.806038446724415,
+        193683456
+      ],
+      [
+        4.856113197281957,
+        193683456
+      ],
+      [
+        4.906184205785394,
+        193683456
+      ],
+      [
+        4.956257175654173,
+        193683456
+      ],
+      [
+        5.00632999651134,
+        193683456
+      ],
+      [
+        5.056406648829579,
+        193683456
+      ],
+      [
+        5.10647882707417,
+        193683456
+      ],
+      [
+        5.156549960374832,
+        193683456
+      ],
+      [
+        5.206621464341879,
+        193683456
+      ],
+      [
+        5.25669658370316,
+        193683456
+      ],
+      [
+        5.306768419221044,
+        193683456
+      ],
+      [
+        5.356843810528517,
+        193683456
+      ],
+      [
+        5.406915057450533,
+        193683456
+      ],
+      [
+        5.456990486010909,
+        193683456
+      ],
+      [
+        5.5070615373551846,
+        193683456
+      ],
+      [
+        5.557140355929732,
+        193683456
+      ],
+      [
+        5.607211643829942,
+        193683456
+      ],
+      [
+        5.657287867739797,
+        193683456
+      ],
+      [
+        5.707360526546836,
+        193683456
+      ],
+      [
+        5.757433917373419,
+        195903488
+      ],
+      [
+        5.807510243728757,
+        195903488
+      ],
+      [
+        5.857585057616234,
+        195903488
+      ],
+      [
+        5.907656656578183,
+        195903488
+      ],
+      [
+        5.957730012014508,
+        195903488
+      ],
+      [
+        6.007804371416569,
+        195903488
+      ],
+      [
+        6.057875540107489,
+        195903488
+      ],
+      [
+        6.107948508113623,
+        195903488
+      ],
+      [
+        6.1580206993967295,
+        195903488
+      ],
+      [
+        6.208097377792001,
+        195903488
+      ],
+      [
+        6.258169891312718,
+        195903488
+      ],
+      [
+        6.308241380378604,
+        195903488
+      ],
+      [
+        6.358313664793968,
+        195903488
+      ],
+      [
+        6.408469952642918,
+        195903488
+      ],
+      [
+        6.458858732134104,
+        195903488
+      ],
+      [
+        6.508938765153289,
+        195903488
+      ],
+      [
+        6.559011919423938,
+        195903488
+      ],
+      [
+        6.609083596616983,
+        195903488
+      ],
+      [
+        6.659155083820224,
+        195903488
+      ],
+      [
+        6.709231885150075,
+        195903488
+      ],
+      [
+        6.7593029998242855,
+        195903488
+      ],
+      [
+        6.809382908046246,
+        195907584
+      ],
+      [
+        6.85945594869554,
+        195907584
+      ],
+      [
+        6.909532263875008,
+        195907584
+      ],
+      [
+        6.959605606272817,
+        195907584
+      ],
+      [
+        7.0096796955913305,
+        195907584
+      ],
+      [
+        7.0597526878118515,
+        195907584
+      ],
+      [
+        7.109823731705546,
+        195907584
+      ],
+      [
+        7.160004315897822,
+        195907584
+      ],
+      [
+        7.210079956799746,
+        195907584
+      ],
+      [
+        7.260153876617551,
+        195907584
+      ],
+      [
+        7.310225756838918,
+        195907584
+      ],
+      [
+        7.360298195853829,
+        195907584
+      ],
+      [
+        7.4103695675730705,
+        195907584
+      ],
+      [
+        7.460447603836656,
+        195907584
+      ],
+      [
+        7.510519787669182,
+        195907584
+      ],
+      [
+        7.560602273792028,
+        195915776
+      ],
+      [
+        7.610678311437368,
+        195915776
+      ],
+      [
+        7.660753607749939,
+        195915776
+      ],
+      [
+        7.710825685411692,
+        195915776
+      ],
+      [
+        7.760902903974056,
+        195915776
+      ],
+      [
+        7.810975322499871,
+        195915776
+      ],
+      [
+        7.86105434410274,
+        195915776
+      ],
+      [
+        7.911126933991909,
+        195915776
+      ],
+      [
+        7.961206164211035,
+        195915776
+      ],
+      [
+        8.011278295889497,
+        195915776
+      ],
+      [
+        8.061356216669083,
+        195915776
+      ],
+      [
+        8.111429339274764,
+        195915776
+      ],
+      [
+        8.161504907533526,
+        195915776
+      ],
+      [
+        8.211577974259853,
+        195915776
+      ],
+      [
+        8.26165365986526,
+        195915776
+      ],
+      [
+        8.311726188287139,
+        195915776
+      ],
+      [
+        8.361801840364933,
+        195915776
+      ],
+      [
+        8.411968706175685,
+        195915776
+      ],
+      [
+        8.462044395506382,
+        195915776
+      ],
+      [
+        8.512116776779294,
+        195915776
+      ],
+      [
+        8.562192615121603,
+        195915776
+      ],
+      [
+        8.61226430349052,
+        195915776
+      ],
+      [
+        8.662336561828852,
+        195915776
+      ],
+      [
+        8.712408507242799,
+        195915776
+      ],
+      [
+        8.762481754645705,
+        195915776
+      ],
+      [
+        8.812553947791457,
+        195915776
+      ],
+      [
+        8.862625552341342,
+        195915776
+      ],
+      [
+        8.912697851657867,
+        195915776
+      ],
+      [
+        8.962769091129303,
+        195915776
+      ],
+      [
+        9.012840680778027,
+        195915776
+      ],
+      [
+        9.062913851812482,
+        195915776
+      ],
+      [
+        9.113109605386853,
+        195915776
+      ],
+      [
+        9.163183396682143,
+        195915776
+      ],
+      [
+        9.21325838752091,
+        195915776
+      ],
+      [
+        9.2633306235075,
+        195915776
+      ],
+      [
+        9.313405770808458,
+        195915776
+      ],
+      [
+        9.363483032211661,
+        195915776
+      ],
+      [
+        9.413560131564736,
+        195915776
+      ],
+      [
+        9.463632207363844,
+        195915776
+      ],
+      [
+        9.513706749305129,
+        195915776
+      ],
+      [
+        9.563778655603528,
+        195915776
+      ],
+      [
+        9.61385365203023,
+        195915776
+      ],
+      [
+        9.663926446810365,
+        195915776
+      ],
+      [
+        9.714001882821321,
+        195915776
+      ],
+      [
+        9.764073096215725,
+        195915776
+      ],
+      [
+        9.814144719392061,
+        195915776
+      ],
+      [
+        9.864215647801757,
+        195915776
+      ],
+      [
+        9.914287343621254,
+        195915776
+      ],
+      [
+        9.964364847168326,
+        195915776
+      ],
+      [
+        10.014437763020396,
+        195915776
+      ],
+      [
+        10.064512968063354,
+        195915776
+      ],
+      [
+        10.114588938653469,
+        195915776
+      ],
+      [
+        10.16466535627842,
+        195915776
+      ],
+      [
+        10.214735748246312,
+        195915776
+      ],
+      [
+        10.26480726711452,
+        195915776
+      ],
+      [
+        10.314879011362791,
+        195915776
+      ],
+      [
+        10.364954438060522,
+        195915776
+      ],
+      [
+        10.415026957169175,
+        195915776
+      ],
+      [
+        10.465102028101683,
+        195915776
+      ],
+      [
+        10.515174331143498,
+        195915776
+      ],
+      [
+        10.565248288214207,
+        195915776
+      ],
+      [
+        10.615320410579443,
+        195915776
+      ],
+      [
+        10.665396552532911,
+        195915776
+      ],
+      [
+        10.715471629053354,
+        195915776
+      ],
+      [
+        10.765546079725027,
+        195915776
+      ],
+      [
+        10.815616581588984,
+        195915776
+      ],
+      [
+        10.865692008286715,
+        195915776
+      ],
+      [
+        10.915763825178146,
+        195915776
+      ],
+      [
+        10.965837869793177,
+        195915776
+      ],
+      [
+        11.01590889133513,
+        195915776
+      ],
+      [
+        11.066928630694747,
+        195919872
+      ],
+      [
+        11.117008356377482,
+        195919872
+      ],
+      [
+        11.167087439447641,
+        195919872
+      ],
+      [
+        11.217158887535334,
+        195919872
+      ],
+      [
+        11.267231546342373,
+        195919872
+      ],
+      [
+        11.317303780466318,
+        195919872
+      ],
+      [
+        11.367375329136848,
+        195919872
+      ],
+      [
+        11.417447425425053,
+        195919872
+      ],
+      [
+        11.467518992722034,
+        195919872
+      ],
+      [
+        11.517596531659365,
+        195919872
+      ],
+      [
+        11.567667730152607,
+        195919872
+      ],
+      [
+        11.617743050679564,
+        195919872
+      ],
+      [
+        11.667881963774562,
+        195919872
+      ],
+      [
+        11.718091351911426,
+        195919872
+      ],
+      [
+        11.768165903165936,
+        195919872
+      ],
+      [
+        11.818238047882915,
+        195919872
+      ],
+      [
+        11.868310019373894,
+        195919872
+      ],
+      [
+        11.918385781347752,
+        195919872
+      ],
+      [
+        11.968457411974669,
+        195919872
+      ],
+      [
+        12.018532332032919,
+        195919872
+      ],
+      [
+        12.068604739382863,
+        195919872
+      ],
+      [
+        12.118676852434874,
+        195919872
+      ],
+      [
+        12.168748067691922,
+        195919872
+      ],
+      [
+        12.218825288116932,
+        195919872
+      ],
+      [
+        12.268896227702498,
+        195919872
+      ],
+      [
+        12.31897079013288,
+        195919872
+      ],
+      [
+        12.369044855237007,
+        195919872
+      ],
+      [
+        12.419123131781816,
+        195919872
+      ],
+      [
+        12.469195775687695,
+        195919872
+      ],
+      [
+        12.519271882250905,
+        195919872
+      ],
+      [
+        12.569347701966763,
+        195919872
+      ],
+      [
+        12.61942338757217,
+        195919872
+      ],
+      [
+        12.669497583061457,
+        195919872
+      ],
+      [
+        12.719569280743599,
+        195919872
+      ],
+      [
+        12.76964582502842,
+        195919872
+      ],
+      [
+        12.819717375561595,
+        195919872
+      ],
+      [
+        12.86979178339243,
+        195936256
+      ],
+      [
+        12.919867996126413,
+        195936256
+      ],
+      [
+        12.969939270988107,
+        195936256
+      ],
+      [
+        13.020011680200696,
+        195936256
+      ],
+      [
+        13.070083735510707,
+        195936256
+      ],
+      [
+        13.120155347511172,
+        195936256
+      ],
+      [
+        13.17023097164929,
+        195936256
+      ],
+      [
+        13.220303712412715,
+        195936256
+      ],
+      [
+        13.270379116758704,
+        195936256
+      ],
+      [
+        13.320450577884912,
+        195936256
+      ],
+      [
+        13.370526500046253,
+        195936256
+      ],
+      [
+        13.420598067343235,
+        195936256
+      ],
+      [
+        13.470673272386193,
+        195936256
+      ],
+      [
+        13.52074395865202,
+        195936256
+      ],
+      [
+        13.57081913948059,
+        195936256
+      ],
+      [
+        13.620890710502863,
+        195936256
+      ],
+      [
+        13.67096726410091,
+        195936256
+      ],
+      [
+        13.721039079129696,
+        195936256
+      ],
+      [
+        13.771112883463502,
+        195936256
+      ],
+      [
+        13.821185011416674,
+        195936256
+      ],
+      [
+        13.871258666738868,
+        195936256
+      ],
+      [
+        13.92132923938334,
+        195936256
+      ],
+      [
+        13.971404451876879,
+        195936256
+      ],
+      [
+        14.021479660645127,
+        195936256
+      ],
+      [
+        14.071553748100996,
+        195936256
+      ],
+      [
+        14.121624879539013,
+        195936256
+      ],
+      [
+        14.171698790043592,
+        195936256
+      ],
+      [
+        14.221770040690899,
+        195940352
+      ],
+      [
+        14.27184315212071,
+        195940352
+      ],
+      [
+        14.321915144100785,
+        195940352
+      ],
+      [
+        14.371986830607057,
+        195940352
+      ],
+      [
+        14.42206341959536,
+        195940352
+      ],
+      [
+        14.472135340794921,
+        195940352
+      ],
+      [
+        14.522209830582142,
+        195940352
+      ],
+      [
+        14.572281191125512,
+        195944448
+      ],
+      [
+        14.623738527297974,
+        195952640
+      ],
+      [
+        14.673834186047316,
+        195952640
+      ],
+      [
+        14.72391060180962,
+        195952640
+      ],
+      [
+        14.77398226596415,
+        195952640
+      ],
+      [
+        14.824053641408682,
+        195952640
+      ],
+      [
+        14.874125342816114,
+        195952640
+      ],
+      [
+        14.92420106753707,
+        195952640
+      ],
+      [
+        14.974272720515728,
+        195952640
+      ],
+      [
+        15.024343797937036,
+        195952640
+      ],
+      [
+        15.074416471645236,
+        195952640
+      ],
+      [
+        15.124501951038837,
+        195952640
+      ],
+      [
+        15.174572559073567,
+        195952640
+      ],
+      [
+        15.2246473710984,
+        195952640
+      ],
+      [
+        15.27471785992384,
+        195952640
+      ],
+      [
+        15.324789628386497,
+        195952640
+      ],
+      [
+        15.374863035976887,
+        195952640
+      ],
+      [
+        15.424934450536966,
+        195952640
+      ],
+      [
+        15.475009132176638,
+        195952640
+      ],
+      [
+        15.525079539045691,
+        195952640
+      ],
+      [
+        15.575154200196266,
+        195952640
+      ],
+      [
+        15.62522547133267,
+        195952640
+      ],
+      [
+        15.675300531089306,
+        195952640
+      ],
+      [
+        15.725372716784477,
+        195952640
+      ],
+      [
+        15.775452047586441,
+        195952640
+      ],
+      [
+        15.825525671243668,
+        195952640
+      ],
+      [
+        15.875599220395088,
+        195952640
+      ],
+      [
+        15.925671337172389,
+        195952640
+      ],
+      [
+        15.975742843002081,
+        195952640
+      ],
+      [
+        16.025815322995186,
+        195952640
+      ],
+      [
+        16.075889380648732,
+        195952640
+      ],
+      [
+        16.125961499288678,
+        195952640
+      ],
+      [
+        16.17603606916964,
+        195952640
+      ],
+      [
+        16.22610665112734,
+        195952640
+      ],
+      [
+        16.27618144452572,
+        195952640
+      ],
+      [
+        16.326253227889538,
+        195952640
+      ],
+      [
+        16.376328837126493,
+        195952640
+      ],
+      [
+        16.426400488242507,
+        195952640
+      ],
+      [
+        16.476479031145573,
+        195952640
+      ],
+      [
+        16.526549722999334,
+        195952640
+      ],
+      [
+        16.576626552268863,
+        195952640
+      ],
+      [
+        16.62669836357236,
+        195952640
+      ],
+      [
+        16.67676942422986,
+        195952640
+      ],
+      [
+        16.7268462497741,
+        195952640
+      ],
+      [
+        16.776917858049273,
+        195952640
+      ],
+      [
+        16.826996268704534,
+        195952640
+      ],
+      [
+        16.877068232744932,
+        195952640
+      ],
+      [
+        16.927143508568406,
+        195952640
+      ],
+      [
+        16.977216029539704,
+        195952640
+      ],
+      [
+        17.027290670201182,
+        195952640
+      ],
+      [
+        17.077362172305584,
+        195952640
+      ],
+      [
+        17.127435460686684,
+        195952640
+      ],
+      [
+        17.177507175132632,
+        195952640
+      ],
+      [
+        17.227585138753057,
+        195956736
+      ],
+      [
+        17.27765665203333,
+        195956736
+      ],
+      [
+        17.32773081958294,
+        195956736
+      ],
+      [
+        17.377802150323987,
+        195956736
+      ],
+      [
+        17.427877532318234,
+        195956736
+      ],
+      [
+        17.477949392050505,
+        195956736
+      ],
+      [
+        17.528024915605783,
+        195956736
+      ],
+      [
+        17.578096084296703,
+        195956736
+      ],
+      [
+        17.628171598538756,
+        195956736
+      ],
+      [
+        17.67824373394251,
+        195956736
+      ],
+      [
+        17.728320371359587,
+        195956736
+      ],
+      [
+        17.778392672538757,
+        195956736
+      ],
+      [
+        17.82846919633448,
+        195956736
+      ],
+      [
+        17.878540875390172,
+        195956736
+      ],
+      [
+        17.928614888340235,
+        195956736
+      ],
+      [
+        17.978689400479198,
+        195956736
+      ],
+      [
+        18.028761645779014,
+        195956736
+      ],
+      [
+        18.07883638329804,
+        195956736
+      ],
+      [
+        18.12890785560012,
+        195956736
+      ]
+    ],
+    "scope": "driver process only; serial and joblib workers=1 include task memory"
+  },
+  "evidence_label": "pilot",
+  "finished_utc": "2026-09-25T07:18:23Z",
+  "measurement_scope": {
+    "automatic_retries": 0,
+    "data_ready": "one preload per process, including scientific imports and materialized file reads",
+    "dataset": "same immutable prepared splits; process-private readonly arrays, no cross-process dataset transfer",
+    "os_page_cache": "uncontrolled; input hashing reads every dataset file before workers start",
+    "placement": "inherited allocation CPU affinity; no per-worker pinning",
+    "startup": "framework import separately; framework construction plus one readiness task per distinct process",
+    "task_cpu": "process CPU delta, including framework/background work within that process",
+    "task_memory": "RSS endpoints and process-lifetime high-water mark; not per-task peak or aggregate node memory"
+  },
+  "process_ready": [
+    {
+      "affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "barrier_wait_seconds": 0.0007333606481552124,
+      "hostname": "c514-123.stampede3.tacc.utexas.edu",
+      "os_thread_count": 2,
+      "phase": "process_ready",
+      "pid": 2250039,
+      "process_lifetime_peak_rss_bytes": 37490688,
+      "rss_bytes": 38961152,
+      "status": "ok",
+      "work_before_barrier_seconds": 0.00019696727395057678
+    }
+  ],
+  "runtime": {
+    "cpu_only": true,
+    "cuda_visible_devices": "",
+    "driver": {
+      "affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "hostname": "c514-123.stampede3.tacc.utexas.edu",
+      "os_thread_count": 1,
+      "pid": 2250039,
+      "process_lifetime_peak_rss_bytes": 37490688,
+      "rss_bytes": 38871040
+    },
+    "hostname": "c514-123.stampede3.tacc.utexas.edu",
+    "package_versions": {
+      "dask": "2026.8.0",
+      "distributed": "2026.8.0",
+      "joblib": "1.5.3",
+      "numpy": "2.4.1",
+      "psutil": "7.2.1",
+      "ray": "2.58.0",
+      "scikit-learn": "1.8.0",
+      "scipy": "1.17.0",
+      "threadpoolctl": "3.6.0"
+    },
+    "pid": 2250039,
+    "platform": "Linux-5.14.0-611.24.1.el9_7.x86_64-x86_64-with-glibc2.34",
+    "python": "3.12.11 (main, Jan 15 2026, 17:05:33) [GCC 11.5.0 20240719 (Red Hat 11.5.0-5)]",
+    "slurm": {
+      "SLURM_CPUS_PER_TASK": "112",
+      "SLURM_CPU_BIND": null,
+      "SLURM_CPU_BIND_LIST": null,
+      "SLURM_JOB_ID": "3536067",
+      "SLURM_JOB_NODELIST": "c514-123"
+    },
+    "thread_environment": {
+      "BLIS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "thread_environment_before": {
+      "BLIS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "schema_version": 1,
+  "source_sha256": "a365723857106e61d897473f537bfdf0683d1254a9f0e5af681eee8b21b995f5",
+  "started_utc": "2026-09-25T07:18:05Z",
+  "status": "ok",
+  "supervisor": {
+    "child_pid": 2250039,
+    "child_returncode": 0,
+    "process_lifecycle_seconds": 18.735956393182278,
+    "scope": "immediately before child Popen through child exit, including child output persistence; excludes supervisor final JSON update",
+    "timed_out": false
+  },
+  "task_manifest": {
+    "schema_version": 1,
+    "tasks": [
+      {
+        "params": {
+          "max_iter": 20
+        },
+        "seed": 7300,
+        "task_id": "pilot_000"
+      },
+      {
+        "params": {
+          "max_iter": 20
+        },
+        "seed": 7301,
+        "task_id": "pilot_001"
+      },
+      {
+        "params": {
+          "max_iter": 20
+        },
+        "seed": 7302,
+        "task_id": "pilot_002"
+      },
+      {
+        "params": {
+          "max_iter": 20
+        },
+        "seed": 7303,
+        "task_id": "pilot_003"
+      }
+    ],
+    "workload": "20newsgroups"
+  },
+  "task_manifest_sha256": "d6ed4f4277d994582576ea0016b6bb6b8acd4f946c743dbe5f3b00acb6d83f34",
+  "timings": {
+    "backend_construction_seconds": 1.389533281326294e-06,
+    "child_entry_to_final_persist_seconds": 18.522210428491235,
+    "data_ready_seconds": 3.8876494839787483,
+    "end_to_end_seconds": 18.735956393182278,
+    "entry_to_data_ready_seconds": 4.309292446821928,
+    "first_batch_seconds": 7.088050328195095,
+    "framework_import_seconds": 1.8328428268432617e-06,
+    "input_validation_hashing_seconds": 0.06146528944373131,
+    "resident_batch_seconds": [
+      7.079658264294267
+    ],
+    "startup_process_ready_seconds": 0.0009477492421865463,
+    "teardown_seconds": 6.107613444328308e-06
+  },
+  "validation": {
+    "complete_batches": 2,
+    "cross_backend_quality": "requires comparison with other condition outputs",
+    "dataset_files_stat_unchanged": true
+  }
+}

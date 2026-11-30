@@ -1,0 +1,1296 @@
+{
+ "complexity": {
+  "DDP": {
+   "dependencies": "base PyTorch only (rented adds DeepSpeed)",
+   "interventions": 5,
+   "launcher": "anchor harness 376 non-blank lines shared with TP/PP (run_ddp_or_tp 72 lines incl. TP branch); rented DeepSpeed harness 1238; LS6 instrumented harness 1619"
+  },
+  "FSDP2": {
+   "dependencies": "no overlay (base torch)",
+   "interventions": 3,
+   "launcher": "sbatch 97 non-blank lines; harness functions 202 lines over 1 functions (BenchGuard-instrumented harness, not a minimal launcher)"
+  },
+  "JAX": {
+   "dependencies": "7 pinned overlay packages: jax, jaxlib, jax-cuda12-plugin, jax-cuda12-pjrt, ml_dtypes, opt_einsum, scipy",
+   "interventions": 4,
+   "launcher": "sbatch 119 non-blank lines; harness functions 492 lines over 11 functions (BenchGuard-instrumented harness, not a minimal launcher)"
+  },
+  "Megatron Core": {
+   "dependencies": "1 pinned overlay packages: megatron-core",
+   "interventions": 3,
+   "launcher": "sbatch 120 non-blank lines; harness functions 370 lines over 4 functions (BenchGuard-instrumented harness, not a minimal launcher)"
+  },
+  "PP": {
+   "dependencies": "DeepSpeed for the working PP paths",
+   "interventions": 5,
+   "launcher": "run_pp 60 lines; ds_pp_bench.py 135 non-blank lines"
+  },
+  "TP": {
+   "dependencies": "base PyTorch",
+   "interventions": 2,
+   "launcher": "torch.distributed.tensor.parallel plan (ColwiseParallel fc1 / RowwiseParallel fc2) inside run_ddp_or_tp"
+  },
+  "dask": {
+   "dependencies": "dask==2026.8.0, distributed==2026.8.0",
+   "interventions": 0,
+   "launcher": "Backend class branch lines attributed to dask: 16"
+  },
+  "loky": {
+   "dependencies": "joblib==1.5.3",
+   "interventions": 0,
+   "launcher": "Backend class branch lines attributed to loky: 14"
+  },
+  "ray": {
+   "dependencies": "ray==2.58.0",
+   "interventions": 1,
+   "launcher": "Backend class branch lines attributed to ray: 8; plus 1 module-level RAY_ constant line(s)"
+  },
+  "threading": {
+   "dependencies": "joblib==1.5.3",
+   "interventions": 0,
+   "launcher": "Backend class branch lines attributed to threading: 14"
+  }
+ },
+ "cpu_consistency": {
+  "dask_complete": {
+   "normalized": 0.9796678573362313,
+   "raw": 0.8820311672716783
+  },
+  "dask_resident": {
+   "normalized": 0.9524943207620902,
+   "raw": 0.8600374069464723
+  },
+  "loky_complete": {
+   "normalized": 0.9867280868153518,
+   "raw": 0.9090833264654546
+  },
+  "loky_resident": {
+   "normalized": 0.9900295913289808,
+   "raw": 0.8899031994301816
+  },
+  "ray_complete": {
+   "normalized": 0.9969988323193097,
+   "raw": 0.9006294017018251
+  },
+  "ray_resident": {
+   "normalized": 0.9365974474401445,
+   "raw": 0.8473886978096363
+  },
+  "serial_complete": {
+   "normalized": 1.0,
+   "raw": 0.8982246896771814
+  },
+  "serial_resident": {
+   "normalized": 1.0,
+   "raw": 0.8978363820567934
+  },
+  "threading_complete": {
+   "normalized": 0.9918858943888544,
+   "raw": 0.9047937684531058
+  },
+  "threading_resident": {
+   "normalized": 0.9794666678158739,
+   "raw": 0.9148738679469286
+  }
+ },
+ "cpu_eff": {
+  "Lonestar6_dask_112": {
+   "complete": 0.3019886305379845,
+   "complete_s": 28.15979098349635,
+   "resident": 0.4598612853570992
+  },
+  "Lonestar6_dask_14": {
+   "complete": 0.8341583285013172,
+   "complete_s": 81.55705145924003,
+   "resident": 0.9145887895631091
+  },
+  "Lonestar6_dask_56": {
+   "complete": 0.5497767557716505,
+   "complete_s": 30.93596310162684,
+   "resident": 0.7459733293318038
+  },
+  "Lonestar6_loky_112": {
+   "complete": 0.36628883585282146,
+   "complete_s": 23.21647804400709,
+   "resident": 0.5137862270674362
+  },
+  "Lonestar6_loky_14": {
+   "complete": 0.9060617741973468,
+   "complete_s": 75.08482937932422,
+   "resident": 0.9671188007548388
+  },
+  "Lonestar6_loky_56": {
+   "complete": 0.5913804819382191,
+   "complete_s": 28.759612381763873,
+   "resident": 0.7689689282207705
+  },
+  "Lonestar6_ray_112": {
+   "complete": 0.23754429865954838,
+   "complete_s": 35.799372004839825,
+   "resident": 0.49518608226023747
+  },
+  "Lonestar6_ray_14": {
+   "complete": 0.7753089907022156,
+   "complete_s": 87.74758778576506,
+   "resident": 0.9453174142563813
+  },
+  "Lonestar6_ray_56": {
+   "complete": 0.42523158533682315,
+   "complete_s": 39.99673123343382,
+   "resident": 0.758057717676715
+  },
+  "Lonestar6_threading_112": {
+   "complete": 0.318967355273681,
+   "complete_s": 26.66083715070272,
+   "resident": 0.44863634891938087
+  },
+  "Lonestar6_threading_14": {
+   "complete": 0.9027049867564879,
+   "complete_s": 75.36403888404311,
+   "resident": 0.9588470415772791
+  },
+  "Lonestar6_threading_56": {
+   "complete": 0.5999117756838411,
+   "complete_s": 28.35062440855836,
+   "resident": 0.7192134218867293
+  },
+  "Stampede3_dask_112": {
+   "complete": 0.28970847870011557,
+   "complete_s": 36.85535814342438,
+   "resident": 0.4161692399248847
+  },
+  "Stampede3_dask_14": {
+   "complete": 0.8834006162199032,
+   "complete_s": 96.69279865678982,
+   "resident": 0.9734663883778346
+  },
+  "Stampede3_dask_56": {
+   "complete": 0.5413239774727446,
+   "complete_s": 39.44887048797682,
+   "resident": 0.714162031066062
+  },
+  "Stampede3_loky_112": {
+   "complete": 0.3762766581331262,
+   "complete_s": 28.376221349084517,
+   "resident": 0.5035409097606294
+  },
+  "Stampede3_loky_14": {
+   "complete": 0.9124562705143291,
+   "complete_s": 93.61377709562657,
+   "resident": 0.9752813767820248
+  },
+  "Stampede3_loky_56": {
+   "complete": 0.5894307183901086,
+   "complete_s": 36.22922730882419,
+   "resident": 0.717361780635347
+  },
+  "Stampede3_ray_112": {
+   "complete": 0.23897872913605953,
+   "complete_s": 44.67891254706774,
+   "resident": 0.4323939590454103
+  },
+  "Stampede3_ray_14": {
+   "complete": 0.8007673845921379,
+   "complete_s": 106.67077550984686,
+   "resident": 0.9668221418668793
+  },
+  "Stampede3_ray_56": {
+   "complete": 0.40764100514351764,
+   "complete_s": 52.38584737529163,
+   "resident": 0.6226804570059026
+  },
+  "Stampede3_threading_112": {
+   "complete": 0.32422901216753053,
+   "complete_s": 32.93138287749025,
+   "resident": 0.4678493616282701
+  },
+  "Stampede3_threading_14": {
+   "complete": 0.769167083295153,
+   "complete_s": 111.05321557898424,
+   "resident": 0.8021840319579087
+  },
+  "Stampede3_threading_56": {
+   "complete": 0.5541428512088601,
+   "complete_s": 38.53630780000822,
+   "resident": 0.6382655125712551
+  }
+ },
+ "cpu_memory": {
+  "Lonestar6_dask_112": {
+   "cpu_s": 1419.23480557775,
+   "max_rss": 238.52587890625,
+   "sum_rss": 25957.91845703125
+  },
+  "Lonestar6_dask_14": {
+   "cpu_s": 1014.7537803068751,
+   "max_rss": 244.69189453125,
+   "sum_rss": 3379.640625
+  },
+  "Lonestar6_dask_56": {
+   "cpu_s": 1142.7164456327498,
+   "max_rss": 243.42529296875,
+   "sum_rss": 13417.64208984375
+  },
+  "Lonestar6_loky_112": {
+   "cpu_s": 1373.5465410687502,
+   "max_rss": 186.3134765625,
+   "sum_rss": 20614.1279296875
+  },
+  "Lonestar6_loky_14": {
+   "cpu_s": 956.3234962322499,
+   "max_rss": 186.35498046875,
+   "sum_rss": 2585.8779296875
+  },
+  "Lonestar6_loky_56": {
+   "cpu_s": 1125.4297820609995,
+   "max_rss": 186.04931640625,
+   "sum_rss": 10299.53759765625
+  },
+  "Lonestar6_ray_112": {
+   "cpu_s": 1470.5414954563755,
+   "max_rss": 249.52392578125,
+   "sum_rss": 27470.3662109375
+  },
+  "Lonestar6_ray_14": {
+   "cpu_s": 975.27838417525,
+   "max_rss": 248.01171875,
+   "sum_rss": 3443.13427734375
+  },
+  "Lonestar6_ray_56": {
+   "cpu_s": 1108.510784159375,
+   "max_rss": 247.75927734375,
+   "sum_rss": 13740.35888671875
+  },
+  "Lonestar6_serial_1": {
+   "cpu_s": 946.9619610778747,
+   "max_rss": 195.15283203125,
+   "sum_rss": 195.15283203125
+  },
+  "Lonestar6_threading_112": {
+   "cpu_s": null,
+   "max_rss": 973.9228515625,
+   "sum_rss": null
+  },
+  "Lonestar6_threading_14": {
+   "cpu_s": null,
+   "max_rss": 319.25927734375,
+   "sum_rss": null
+  },
+  "Lonestar6_threading_56": {
+   "cpu_s": null,
+   "max_rss": 590.662109375,
+   "sum_rss": null
+  },
+  "Stampede3_dask_112": {
+   "cpu_s": 1629.3682766699994,
+   "max_rss": 238.5234375,
+   "sum_rss": 25903.33935546875
+  },
+  "Stampede3_dask_14": {
+   "cpu_s": 1206.8123767121256,
+   "max_rss": 243.1201171875,
+   "sum_rss": 3374.4501953125
+  },
+  "Stampede3_dask_56": {
+   "cpu_s": 1454.1757782118755,
+   "max_rss": 240.494140625,
+   "sum_rss": 13267.09912109375
+  },
+  "Stampede3_loky_112": {
+   "cpu_s": 1591.5568310983754,
+   "max_rss": 185.16650390625,
+   "sum_rss": 20550.01416015625
+  },
+  "Stampede3_loky_14": {
+   "cpu_s": 1191.52928196075,
+   "max_rss": 184.482421875,
+   "sum_rss": 2570.37841796875
+  },
+  "Stampede3_loky_56": {
+   "cpu_s": 1425.3790976392502,
+   "max_rss": 185.14697265625,
+   "sum_rss": 10303.20556640625
+  },
+  "Stampede3_ray_112": {
+   "cpu_s": 1661.6445179246255,
+   "max_rss": 239.7001953125,
+   "sum_rss": 26514.4423828125
+  },
+  "Stampede3_ray_14": {
+   "cpu_s": 1207.070150511125,
+   "max_rss": 240.16650390625,
+   "sum_rss": 3336.8125
+  },
+  "Stampede3_ray_56": {
+   "cpu_s": 1477.5369859176255,
+   "max_rss": 240.23291015625,
+   "sum_rss": 13324.90673828125
+  },
+  "Stampede3_serial_1": {
+   "cpu_s": 1185.515050158001,
+   "max_rss": 193.86328125,
+   "sum_rss": 193.86328125
+  },
+  "Stampede3_threading_112": {
+   "cpu_s": null,
+   "max_rss": 922.43310546875,
+   "sum_rss": null
+  },
+  "Stampede3_threading_14": {
+   "cpu_s": null,
+   "max_rss": 309.48779296875,
+   "sum_rss": null
+  },
+  "Stampede3_threading_56": {
+   "cpu_s": null,
+   "max_rss": 580.9384765625,
+   "sum_rss": null
+  }
+ },
+ "cpu_outside_batches_p112": {
+  "Lonestar6_dask": {
+   "batches": 18.392938094286365,
+   "complete": 28.15979098349635,
+   "outside": 9.766852889209986
+  },
+  "Lonestar6_loky": {
+   "batches": 16.43138307648769,
+   "complete": 23.21647804400709,
+   "outside": 6.785094967519399
+  },
+  "Lonestar6_ray": {
+   "batches": 16.985626103312825,
+   "complete": 35.799372004839825,
+   "outside": 18.813745901527
+  },
+  "Lonestar6_threading": {
+   "batches": 19.010702862855396,
+   "complete": 26.66083715070272,
+   "outside": 7.650134287847322
+  },
+  "Stampede3_dask": {
+   "batches": 25.333151660801377,
+   "complete": 36.85535814342438,
+   "outside": 11.522206482623005
+  },
+  "Stampede3_loky": {
+   "batches": 21.267001408879878,
+   "complete": 28.376221349084517,
+   "outside": 7.109219940204639
+  },
+  "Stampede3_ray": {
+   "batches": 25.016188142297324,
+   "complete": 44.67891254706774,
+   "outside": 19.662724404770415
+  },
+  "Stampede3_threading": {
+   "batches": 22.932249255507486,
+   "complete": 32.93138287749025,
+   "outside": 9.999133621982764
+  }
+ },
+ "cpu_p112": {
+  "Lonestar6_dask": {
+   "complete": 28.15979098349635,
+   "rank_complete": 3,
+   "rank_resident": 3,
+   "resident": 4.598688963626046
+  },
+  "Lonestar6_loky": {
+   "complete": 23.21647804400709,
+   "rank_complete": 1,
+   "rank_resident": 1,
+   "resident": 4.116029014325856
+  },
+  "Lonestar6_ray": {
+   "complete": 35.799372004839825,
+   "rank_complete": 4,
+   "rank_resident": 2,
+   "resident": 4.270635006779533
+  },
+  "Lonestar6_threading": {
+   "complete": 26.66083715070272,
+   "rank_complete": 2,
+   "rank_resident": 4,
+   "resident": 4.713748725140856
+  },
+  "Stampede3_dask": {
+   "complete": 36.85535814342438,
+   "rank_complete": 3,
+   "rank_resident": 4,
+   "resident": 6.386404405348003
+  },
+  "Stampede3_loky": {
+   "complete": 28.376221349084517,
+   "rank_complete": 1,
+   "rank_resident": 1,
+   "resident": 5.278270376264118
+  },
+  "Stampede3_ray": {
+   "complete": 44.67891254706774,
+   "rank_complete": 4,
+   "rank_resident": 3,
+   "resident": 6.146767344054146
+  },
+  "Stampede3_threading": {
+   "complete": 32.93138287749025,
+   "rank_complete": 2,
+   "rank_resident": 2,
+   "resident": 5.680941955283439
+  }
+ },
+ "cpu_serial": {
+  "Lonestar6": {
+   "T1_complete": 952.440912118298,
+   "T1_resident": 236.8530099903049
+  },
+  "Stampede3": {
+   "T1_complete": 1195.858690844092,
+   "T1_resident": 297.6764075293807
+  }
+ },
+ "cpu_su_by_campaign": {
+  "bundle_qualification_ls6_02": {
+   "allocated": 338.0,
+   "su": 0.5
+  },
+  "calibration_ls6_01": {
+   "allocated": 4720.0,
+   "su": 1.3111111111111111
+  },
+  "calibration_stampede3_01": {
+   "allocated": 5876.0,
+   "su": 3.2644444444444445
+  },
+  "decision_confirmation_ls6_01": {
+   "allocated": 360.0,
+   "su": 0.25
+  },
+  "decision_confirmation_ls6_02": {
+   "allocated": 361.0,
+   "su": 0.25
+  },
+  "decision_confirmation_ls6_03": {
+   "allocated": 364.0,
+   "su": 0.25
+  },
+  "decision_confirmation_ls6_04": {
+   "allocated": 359.0,
+   "su": 0.25
+  },
+  "decision_confirmation_stampede3_01": {
+   "allocated": 390.0,
+   "su": 0.5
+  },
+  "decision_confirmation_stampede3_02": {
+   "allocated": 392.0,
+   "su": 0.5
+  },
+  "decision_confirmation_stampede3_03": {
+   "allocated": 399.0,
+   "su": 0.5
+  },
+  "decision_confirmation_stampede3_04": {
+   "allocated": 401.0,
+   "su": 0.5
+  },
+  "dense_ls6_01": {
+   "allocated": 799.0,
+   "su": 0.25
+  },
+  "dense_stampede3_01": {
+   "allocated": 243.0,
+   "su": 0.5
+  },
+  "qualification01": {
+   "allocated": 270.0,
+   "su": 0.5
+  },
+  "qualification_ls6_02": {
+   "allocated": 253.0,
+   "su": 0.25
+  },
+  "qualification_ls6_scale01": {
+   "allocated": 479.0,
+   "su": 0.25
+  },
+  "qualification_ls6_threads01": {
+   "allocated": 445.0,
+   "su": 0.25
+  },
+  "qualification_spr_current01": {
+   "allocated": 1484.0,
+   "su": 1.0
+  },
+  "validation_ls6_01": {
+   "allocated": 5656.0,
+   "su": 1.5711111111111111
+  },
+  "validation_ls6_02": {
+   "allocated": 5644.0,
+   "su": 1.5677777777777777
+  },
+  "validation_ls6_03": {
+   "allocated": 2850.0,
+   "su": 0.7916666666666666
+  },
+  "validation_ls6_04": {
+   "allocated": 2830.0,
+   "su": 0.7861111111111111
+  },
+  "validation_stampede3_01": {
+   "allocated": 7152.0,
+   "su": 3.973333333333333
+  },
+  "validation_stampede3_02": {
+   "allocated": 7158.0,
+   "su": 3.9766666666666666
+  },
+  "validation_stampede3_03": {
+   "allocated": 3555.0,
+   "su": 1.975
+  },
+  "validation_stampede3_04": {
+   "allocated": 3590.0,
+   "su": 1.9944444444444445
+  }
+ },
+ "cpu_utilization": {
+  "accepted": 55492.12209174491,
+  "allocated": 56368.0,
+  "campaigns": 26,
+  "fraction": 0.9844614336457727,
+  "su": 27.711666666666666,
+  "su_cap": 35.0
+ },
+ "energy": {
+  "Lonestar6 A100 W-small DDP ladder (nodes 1/2/4/8)": [
+   {
+    "PIR": 1.0,
+    "PPSE": 1.0,
+    "S": 1.0,
+    "mj_token": 2.147975599375371,
+    "nodes": 1,
+    "ranks": 3,
+    "w_gpu": 97.64766666666667,
+    "window": "measured steps only (sampler starts after warmup, stops after the 30 measured steps)"
+   },
+   {
+    "PIR": 1.9348653947468732,
+    "PPSE": 0.9318795624172765,
+    "S": 1.8030615173930473,
+    "mj_token": 2.3050486343012033,
+    "nodes": 2,
+    "ranks": 6,
+    "w_gpu": 94.46754555555556,
+    "window": "measured steps only (sampler starts after warmup, stops after the 30 measured steps)"
+   },
+   {
+    "PIR": 3.6490298795328777,
+    "PPSE": 0.9498781228928531,
+    "S": 3.466133652350624,
+    "mj_token": 2.2616765707659945,
+    "nodes": 4,
+    "ranks": 12,
+    "w_gpu": 89.07981333333333,
+    "window": "measured steps only (sampler starts after warmup, stops after the 30 measured steps)"
+   },
+   {
+    "PIR": 7.283072489249998,
+    "PPSE": 0.8537487307802452,
+    "S": 6.217913893877706,
+    "mj_token": 2.5253438941996187,
+    "nodes": 8,
+    "ranks": 24,
+    "w_gpu": 88.89687934243176,
+    "window": "measured steps only (sampler starts after warmup, stops after the 30 measured steps)"
+   }
+  ],
+  "Rented H100 SXM DeepSpeed DDP W-small (1/2/4/8 one node, 16 two nodes)": [
+   {
+    "PIR": 1.0,
+    "PPSE": 1.0,
+    "S": 1.0,
+    "mj_token": 13.784337186950419,
+    "nodes": 1,
+    "ranks": 1,
+    "w_gpu": 121.78370274170275,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   },
+   {
+    "PIR": 2.070850638535384,
+    "PPSE": 0.8898393463759818,
+    "S": 1.842724378636611,
+    "mj_token": 15.470029829809675,
+    "nodes": 1,
+    "ranks": 2,
+    "w_gpu": 126.09792929292928,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   },
+   {
+    "PIR": 4.189546920200687,
+    "PPSE": 0.76641516551338,
+    "S": 3.210932296271681,
+    "mj_token": 17.970658300358703,
+    "nodes": 1,
+    "ranks": 4,
+    "w_gpu": 127.55463418803419,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   },
+   {
+    "PIR": 8.325298781351426,
+    "PPSE": 0.477652636932531,
+    "S": 3.976600916163696,
+    "mj_token": 28.84283115255138,
+    "nodes": 1,
+    "ranks": 8,
+    "w_gpu": 126.73571400299528,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   },
+   {
+    "PIR": 16.79105662373868,
+    "PPSE": 0.48220178741407754,
+    "S": 8.096677516537778,
+    "mj_token": 28.55653780872295,
+    "nodes": 2,
+    "ranks": 16,
+    "w_gpu": 127.80481553653065,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   }
+  ],
+  "Rented H100 SXM DeepSpeed PP W-small (2/4/8 stages one node; fixed global batch)": [
+   {
+    "PIR": 1.0,
+    "PPSE": 1.0,
+    "S": 1.0,
+    "mj_token": 13.95157142991286,
+    "nodes": 1,
+    "ranks": 2,
+    "w_gpu": 113.28294871794871,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   },
+   {
+    "PIR": 2.1800789909497276,
+    "PPSE": 0.2894271208232562,
+    "S": 0.6309739855178493,
+    "mj_token": 49.075252808225066,
+    "nodes": 1,
+    "ranks": 4,
+    "w_gpu": 123.48288826641767,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   },
+   {
+    "PIR": 4.4020934949718535,
+    "PPSE": 0.1213773440245269,
+    "S": 0.5343144165673307,
+    "mj_token": 115.22072088239736,
+    "nodes": 1,
+    "ranks": 8,
+    "w_gpu": 124.67053291062803,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   }
+  ],
+  "Rented H100 SXM DeepSpeed TP W-small (1/2/4/8 one node)": [
+   {
+    "PIR": 1.0,
+    "PPSE": 1.0,
+    "S": 1.0,
+    "mj_token": 12.9274748072727,
+    "nodes": 1,
+    "ranks": 1,
+    "w_gpu": 123.87238554720135,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   },
+   {
+    "PIR": 2.073025759541993,
+    "PPSE": 0.8346440317992235,
+    "S": 1.730238577967777,
+    "mj_token": 15.475076059129501,
+    "nodes": 1,
+    "ranks": 2,
+    "w_gpu": 128.39532306763286,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   },
+   {
+    "PIR": 4.2047188446829855,
+    "PPSE": 0.7300973301635512,
+    "S": 3.069854002591419,
+    "mj_token": 17.687991021634616,
+    "nodes": 1,
+    "ranks": 4,
+    "w_gpu": 130.21213846153844,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   },
+   {
+    "PIR": 8.420906195988614,
+    "PPSE": 0.45726892212208403,
+    "S": 3.8506186995308926,
+    "mj_token": 28.247642683379627,
+    "nodes": 1,
+    "ranks": 8,
+    "w_gpu": 130.38971737078978,
+    "window": "whole run incl. initialization (timestamped samples; measured steps not timestamped)"
+   }
+  ],
+  "Stampede3 H100 legacy W-medium DDP (ladder1 1/2/4 + ladder5gdr 8)": [
+   {
+    "PIR": 1.0,
+    "PPSE": 1.0,
+    "S": 1.0,
+    "mj_token": 13.616350446428573,
+    "nodes": 1,
+    "ranks": 1,
+    "w_gpu": 86.28818253968254,
+    "window": "whole run after process-group init (model build + 5 warmup + 20 measured steps)"
+   },
+   {
+    "PIR": 2.2094789670873505,
+    "PPSE": 0.7463658985516977,
+    "S": 1.6490797546012272,
+    "mj_token": 18.144959852430553,
+    "nodes": 1,
+    "ranks": 2,
+    "w_gpu": 112.75386805555556,
+    "window": "whole run after process-group init (model build + 5 warmup + 20 measured steps)"
+   },
+   {
+    "PIR": 4.204120480619313,
+    "PPSE": 0.7015297797853357,
+    "S": 2.9493157149598863,
+    "mj_token": 19.321114773220486,
+    "nodes": 1,
+    "ranks": 4,
+    "w_gpu": 150.55072222222222,
+    "window": "whole run after process-group init (model build + 5 warmup + 20 measured steps)"
+   },
+   {
+    "PIR": 8.314181475936714,
+    "PPSE": 0.7437952969456777,
+    "S": 6.184049079754601,
+    "mj_token": 18.17218921802662,
+    "nodes": 2,
+    "ranks": 8,
+    "w_gpu": 148.86657407407407,
+    "window": "whole run after process-group init (model build + 5 warmup + 20 measured steps)"
+   }
+  ],
+  "Stampede3 H100 legacy ladder1 W-small TP (1/2/4)": [
+   {
+    "PIR": 1.0,
+    "PPSE": 1.0,
+    "S": 1.0,
+    "mj_token": 2.4508544921875,
+    "nodes": 1,
+    "ranks": 1,
+    "w_gpu": 73.3755,
+    "window": "whole run after process-group init (model build + 5 warmup + 20 measured steps)"
+   },
+   {
+    "PIR": 2.664964355578448,
+    "PPSE": 0.45448267316907803,
+    "S": 1.2111801242236024,
+    "mj_token": 5.353495279947917,
+    "nodes": 1,
+    "ranks": 2,
+    "w_gpu": 94.46858333333333,
+    "window": "whole run after process-group init (model build + 5 warmup + 20 measured steps)"
+   },
+   {
+    "PIR": 5.904331891170031,
+    "PPSE": 0.36000751717788,
+    "S": 2.1256038647342996,
+    "mj_token": 6.739460972377232,
+    "nodes": 1,
+    "ranks": 4,
+    "w_gpu": 134.69035714285715,
+    "window": "whole run after process-group init (model build + 5 warmup + 20 measured steps)"
+   }
+  ],
+  "Stampede3 H100 legacy ladder6r8 W-small DDP (1/2/4/8)": [
+   {
+    "PIR": 1.0,
+    "PPSE": 1.0,
+    "S": 1.0,
+    "mj_token": 5.681396484375,
+    "nodes": 1,
+    "ranks": 1,
+    "w_gpu": 74.62334722222222,
+    "window": "whole run after process-group init (model build + 3 warmup + 10 measured steps)"
+   },
+   {
+    "PIR": 2.220810829457625,
+    "PPSE": 0.7223096579241776,
+    "S": 1.604113110539846,
+    "mj_token": 7.405126953125,
+    "nodes": 1,
+    "ranks": 2,
+    "w_gpu": 86.08485,
+    "window": "whole run after process-group init (model build + 3 warmup + 10 measured steps)"
+   },
+   {
+    "PIR": 4.563658621586384,
+    "PPSE": 0.5576637863515072,
+    "S": 2.544987146529563,
+    "mj_token": 9.578089904785156,
+    "nodes": 1,
+    "ranks": 4,
+    "w_gpu": 107.48804166666666,
+    "window": "whole run after process-group init (model build + 3 warmup + 10 measured steps)"
+   },
+   {
+    "PIR": 9.342925630624496,
+    "PPSE": 0.5679069711321648,
+    "S": 5.305912596401028,
+    "mj_token": 9.540587768554687,
+    "nodes": 2,
+    "ranks": 8,
+    "w_gpu": 110.02715833333335,
+    "window": "whole run after process-group init (model build + 3 warmup + 10 measured steps)"
+   }
+  ]
+ },
+ "gpu_matched_8": {
+  "Rented H100 SXM (1 node)": 164714.5410434453,
+  "Rented H100 SXM (2 nodes)": 221808.52907388596,
+  "Stampede3 H100": 568247.9726379098,
+  "Stampede3 H100 (8-rank host-staged lane)": 570321.4553096849,
+  "Stampede3 PVC (native XCCL)": 183402.3581346392
+ },
+ "gpu_matched_smallest": {
+  "Lonestar6 A100": 45459.499758307014,
+  "Rented H100 SXM (1 node)": 300962.7657564077,
+  "Stampede3 H100": 683496.6468504099,
+  "Stampede3 PVC (native XCCL)": 237733.05012041455
+ },
+ "gpu_weak": {
+  "Lonestar6 A100": {
+   "2": {
+    "baseline": "1 node = 3 A100 under DDP (3 ranks)",
+    "ci": [
+     0.8933713698398187,
+     0.9099680613065594
+    ],
+    "endpoint": "2 nodes = 6 A100",
+    "runs": "5+5",
+    "value": 0.9015307586965237
+   },
+   "4": {
+    "baseline": "1 node = 3 A100 under DDP (3 ranks)",
+    "ci": [
+     0.8599313530982924,
+     0.8736432443727359
+    ],
+    "endpoint": "4 nodes = 12 A100",
+    "runs": "5+5",
+    "value": 0.866533413087656
+   },
+   "8": {
+    "baseline": "1 node = 3 A100 under DDP (3 ranks)",
+    "ci": [
+     0.7165756181470219,
+     0.8362148855921612
+    ],
+    "endpoint": "8 nodes = 24 A100",
+    "runs": "5+5",
+    "value": 0.7772392367347133
+   }
+  },
+  "Rented H100 SXM (1 node)": {
+   "2": {
+    "baseline": "1 H100 SXM (DeepSpeed, world 1)",
+    "ci": [
+     0.86309611237178,
+     0.9975074530712713
+    ],
+    "endpoint": "2 H100 SXM on 1 node",
+    "runs": "3+3",
+    "value": 0.9463934698623258
+   },
+   "4": {
+    "baseline": "1 H100 SXM (DeepSpeed, world 1)",
+    "ci": [
+     0.8111377954001312,
+     0.8471995489148779
+    ],
+    "endpoint": "4 H100 SXM on 1 node",
+    "runs": "3+3",
+    "value": 0.8290120052705806
+   },
+   "8": {
+    "baseline": "1 H100 SXM (DeepSpeed, world 1)",
+    "ci": [
+     0.5214874609444621,
+     0.5659879573828018
+    ],
+    "endpoint": "8 H100 SXM on 1 node",
+    "runs": "3+3",
+    "value": 0.5472920898685568
+   }
+  },
+  "Rented H100 SXM (2 nodes)": {
+   "4": {
+    "baseline": "1 H100 SXM (DeepSpeed, world 1)",
+    "ci": [
+     0.8910161072597245,
+     0.9737037089992988
+    ],
+    "endpoint": "4 H100 SXM on 2 nodes",
+    "runs": "3+3",
+    "value": 0.9260422162725083
+   },
+   "8": {
+    "baseline": "1 H100 SXM (DeepSpeed, world 1)",
+    "ci": [
+     0.580421684264736,
+     0.8415813691575426
+    ],
+    "endpoint": "8 H100 SXM on 2 nodes",
+    "runs": "3+3",
+    "value": 0.7369965800135312
+   },
+   "16": {
+    "baseline": "1 H100 SXM (DeepSpeed, world 1)",
+    "ci": [
+     0.5050930848542358,
+     0.5530578312696024
+    ],
+    "endpoint": "16 H100 SXM on 2 nodes",
+    "runs": "3+3",
+    "value": 0.5323874795886967
+   }
+  },
+  "Stampede3 H100": {
+   "2": {
+    "baseline": "1 H100 (single device, no DDP wrapper)",
+    "ci": [
+     0.8993958781531364,
+     0.9110121130666095
+    ],
+    "endpoint": "2 H100 on 1 node(s)",
+    "runs": "10+10",
+    "value": 0.9049823726559296
+   },
+   "4": {
+    "baseline": "1 H100 (single device, no DDP wrapper)",
+    "ci": [
+     0.8836789789197919,
+     0.900840211190257
+    ],
+    "endpoint": "4 H100 on 1 node(s)",
+    "runs": "10+10",
+    "value": 0.8923500094347309
+   },
+   "8": {
+    "baseline": "1 H100 (single device, no DDP wrapper)",
+    "ci": [
+     0.8271541854501393,
+     0.8358050677962973
+    ],
+    "endpoint": "8 H100 on 2 node(s)",
+    "runs": "10+10",
+    "value": 0.8313837021094802
+   }
+  },
+  "Stampede3 PVC (native XCCL)": {
+   "2": {
+    "baseline": "1 PVC tile (single device, no DDP wrapper)",
+    "ci": [
+     0.8344110093553824,
+     0.8497280052442929
+    ],
+    "endpoint": "2 PVC tiles on 1 node (XCCL)",
+    "runs": "3+3",
+    "value": 0.8420294424760972
+   },
+   "4": {
+    "baseline": "1 PVC tile (single device, no DDP wrapper)",
+    "ci": [
+     0.7968892759443017,
+     0.8100421856490772
+    ],
+    "endpoint": "4 PVC tiles on 1 node (XCCL)",
+    "runs": "3+3",
+    "value": 0.8037039527295717
+   },
+   "8": {
+    "baseline": "1 PVC tile (single device, no DDP wrapper)",
+    "ci": [
+     0.7648684223800252,
+     0.7774309083878674
+    ],
+    "endpoint": "8 PVC tiles on 1 node (XCCL)",
+    "runs": "3+3",
+    "value": 0.7714634462551326
+   }
+  },
+  "Stampede3 PVC (socket fallback)": {
+   "2": {
+    "baseline": "1 PVC tile (ladder_native single device)",
+    "ci": [
+     0.2364833449707865,
+     0.26612518710888267
+    ],
+    "endpoint": "2 PVC tiles, gloo socket fallback",
+    "runs": "3+3",
+    "value": 0.25261408578201894
+   },
+   "4": {
+    "baseline": "1 PVC tile (ladder_native single device)",
+    "ci": [
+     0.17157727141649162,
+     0.18284392202181715
+    ],
+    "endpoint": "4 PVC tiles, gloo socket fallback",
+    "runs": "3+3",
+    "value": 0.1761984761042345
+   },
+   "8": {
+    "baseline": "1 PVC tile (ladder_native single device)",
+    "ci": [
+     0.12696903888209363,
+     0.13458679330373613
+    ],
+    "endpoint": "8 PVC tiles, gloo socket fallback",
+    "runs": "3+3",
+    "value": 0.13000280978973003
+   }
+  }
+ },
+ "scorecard_w8_range": [
+  0.5472920898685568,
+  0.8313837021094802
+ ],
+ "sources": {
+  "complexity_evidence.csv": "3488a9b2bbe63fcaaa3f14f64b848bc592942925fa13dd706c5f7c7eccb30682",
+  "cpu_metrics.csv": "61968769a4c8433fb1f66dbfc78cf7511f44deeca82dae9196a74deb5a9355ff",
+  "gpu_energy.csv": "2b657da1a96d955971fd6f4a527069894218afa18890b7b8dd4c37ee6aac200d",
+  "gpu_performance.csv": "4374766578c13d512d2cc3e414b72c94646a4cc061612f7f70ed09e0ffa271a9",
+  "gpu_support_states.csv": "4f13c8b8b6ee8ab48afa61bfad8a4d9c7b9c83b6b9973e5a5e9d84f6de9a9577"
+ },
+ "support": {
+  "DDP|Lonestar6 A100": {
+   "failed": 3,
+   "fallback path": 3,
+   "native": 118
+  },
+  "DDP|Rented H100 SXM": {
+   "native": 18
+  },
+  "DDP|Stampede3 H100": {
+   "failed": 10,
+   "fallback path": 11,
+   "native": 89,
+   "native after site configuration change": 51
+  },
+  "DDP|Stampede3 PVC": {
+   "fallback path": 9,
+   "native": 18,
+   "native after site configuration change": 10
+  },
+  "FSDP2|Lonestar6 A100": {
+   "native": 17
+  },
+  "FSDP2|Rented H100 SXM": null,
+  "FSDP2|Stampede3 H100": {
+   "native": 6,
+   "native after site configuration change": 11
+  },
+  "FSDP2|Stampede3 PVC": null,
+  "JAX|Lonestar6 A100": {
+   "native": 6
+  },
+  "JAX|Rented H100 SXM": null,
+  "JAX|Stampede3 H100": {
+   "native": 6,
+   "native after site configuration change": 11
+  },
+  "JAX|Stampede3 PVC": null,
+  "Megatron Core|Lonestar6 A100": {
+   "completed, did not train": 6,
+   "native": 12
+  },
+  "Megatron Core|Rented H100 SXM": null,
+  "Megatron Core|Stampede3 H100": {
+   "completed, did not train": 9,
+   "native": 6,
+   "native after site configuration change": 16
+  },
+  "Megatron Core|Stampede3 PVC": null,
+  "PP|Lonestar6 A100": {
+   "failed": 4,
+   "native after site configuration change": 6
+  },
+  "PP|Rented H100 SXM": {
+   "failed": 22,
+   "native": 18
+  },
+  "PP|Stampede3 H100": {
+   "native": 6,
+   "native after site configuration change": 3,
+   "unsupported": 3
+  },
+  "PP|Stampede3 PVC": {
+   "unsupported": 18
+  },
+  "TP|Lonestar6 A100": {
+   "native": 3
+  },
+  "TP|Rented H100 SXM": {
+   "native": 18
+  },
+  "TP|Stampede3 H100": {
+   "fallback path": 3,
+   "native": 28,
+   "native after site configuration change": 3
+  },
+  "TP|Stampede3 PVC": {
+   "unsupported": 18
+  }
+ },
+ "usefulness": {
+  "Cal112/3": {
+   "be_ls6": [
+    19.85337908440407,
+    20.495863983986116
+   ],
+   "be_spr": [
+    19.456150894473065,
+    19.828395692377885
+   ],
+   "profile_ls6": 1634.1311787078157,
+   "profile_spr": 2045.6158442925662
+  },
+  "Resident": {
+   "be_ls6": [
+    36.77157387302309,
+    37.96155673925677
+   ],
+   "be_spr": [
+    36.00094368462014,
+    36.68973172285802
+   ],
+   "profile_ls6": 3026.667405110318,
+   "profile_spr": 3785.132075207308
+  },
+  "crossover": {
+   "Lonestar6 (AMD EPYC 7763)": 866.7317873755292,
+   "Stampede3 SPR (Xeon Max 9480)": 1597.0816420578203
+  },
+  "focused": {
+   "cohort f3_v1": {
+    "break_even": "{'kind': 'never', 'first_profitable_H': None, 'last_profitable_H': None}",
+    "incremental_profile_node_s": "410.24717734288424",
+    "item": "cohort f3_v1",
+    "net_H100_node_s": "-2367.7524509755895",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "row_type": "focused",
+    "saving_per_trace_s": "-19.575052736327052"
+   },
+   "cohort f3_v2": {
+    "break_even": "{'kind': 'eventually', 'first_profitable_H': 34, 'last_profitable_H': None}",
+    "incremental_profile_node_s": "410.24717734288424",
+    "item": "cohort f3_v2",
+    "net_H100_node_s": "828.2665218310431",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "row_type": "focused",
+    "saving_per_trace_s": "12.385136991739273"
+   },
+   "cohort f3_v3": {
+    "break_even": "{'kind': 'never', 'first_profitable_H': None, 'last_profitable_H': None}",
+    "incremental_profile_node_s": "410.24717734288424",
+    "item": "cohort f3_v3",
+    "net_H100_node_s": "-2215.0018878197297",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "row_type": "focused",
+    "saving_per_trace_s": "-18.047547104768455"
+   },
+   "dense_source_complete (profiled policy, froze loky) vs fixed threading": {
+    "accepted_sessions": "20",
+    "case": "dense Covertype HGB N=32 K=3 P=8",
+    "complete_cohorts": "3",
+    "equal_cohort_mean_saving_node_s": "-8.412487616452077",
+    "item": "dense_source_complete (profiled policy, froze loky) vs fixed threading",
+    "max_cohort_saving_node_s": "12.385136991739273",
+    "min_cohort_saving_node_s": "-19.575052736327052",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "point_break_even": "{'kind': 'never', 'first_profitable_H': None, 'last_profitable_H': None}",
+    "row_type": "focused"
+   },
+   "first-session worker-preparation excess f3_cal0": {
+    "excess_s": "27.44645109431197",
+    "first_backend": "dask",
+    "item": "first-session worker-preparation excess f3_cal0",
+    "note": "post hoc",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "row_type": "focused"
+   },
+   "first-session worker-preparation excess f3_placement": {
+    "excess_s": "30.246176915243268",
+    "first_backend": "ray 1x16",
+    "item": "first-session worker-preparation excess f3_placement",
+    "note": "post hoc",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "row_type": "focused"
+   },
+   "first-session worker-preparation excess f3_v1": {
+    "excess_s": "26.289090955009062",
+    "first_backend": "loky",
+    "item": "first-session worker-preparation excess f3_v1",
+    "note": "post hoc",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "row_type": "focused"
+   },
+   "first-session worker-preparation excess f3_v2": {
+    "excess_s": "27.14283153663079",
+    "first_backend": "ray",
+    "item": "first-session worker-preparation excess f3_v2",
+    "note": "post hoc",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "row_type": "focused"
+   },
+   "first-session worker-preparation excess f3_v3": {
+    "excess_s": "25.212205729757745",
+    "first_backend": "loky",
+    "item": "first-session worker-preparation excess f3_v3",
+    "note": "post hoc",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "row_type": "focused"
+   },
+   "placement dask": {
+    "T_1node_16workers_s": "92.29077477753162",
+    "T_2nodes_8workers_s": "101.09883050899953",
+    "item": "placement dask",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "ratio_T1x16_over_T2x8": "0.9128767792157216",
+    "row_type": "focused",
+    "scope": "exploratory equal-total-worker placement; no 1x8 speedup or efficiency"
+   },
+   "placement ray": {
+    "T_1node_16workers_s": "138.14386601559818",
+    "T_2nodes_8workers_s": "102.60003269836307",
+    "item": "placement ray",
+    "platform": "Lonestar6 (AMD EPYC 7763)",
+    "ratio_T1x16_over_T2x8": "1.3464310135429636",
+    "row_type": "focused",
+    "scope": "exploratory equal-total-worker placement; no 1x8 speedup or efficiency"
+   }
+  },
+  "phase-wave": {
+   "be_ls6": [
+    54.20475413834769,
+    55.760335245353104
+   ],
+   "be_spr": [
+    54.19924802586849,
+    55.796748401159334
+   ],
+   "profile_ls6": 4660.798583818134,
+   "profile_spr": 5830.747919499874
+  }
+ },
+ "usefulness_mean_saving_ls6": {
+  "Cal112/3": 81.17948764580069,
+  "Resident": 81.17948764580069,
+  "phase-wave": 84.67153380032687
+ }
+}

@@ -1,0 +1,790 @@
+{
+  "identity": {
+    "allocation_id": "198",
+    "archive": "rented-h100",
+    "capsule_id": "bg-4cde408b8383d40ab232eaba",
+    "config_id": "pp_multi_node_scale_16",
+    "execution_path": "archives/two_node_pp_port_collision_20260321_090200/runs/pp_multi_node_scale_16/repeats/repeat_01",
+    "hostnames": [
+      "gpu-dp-hddbp-5cc54",
+      "gpu-dp-hddbp-5cc54,gpu-dp-hddbp-f2ffj"
+    ],
+    "repeat_id": "repeat_01",
+    "timestamp": "2026-03-21T08:24:01Z"
+  },
+  "integrity": {
+    "artifacts": [
+      {
+        "path": "execution/build_check.json",
+        "sha256": "21ac7ccc697a5b993d81981da0b86d047fc4467555bcc5ab2175cab13e9ac94e",
+        "size_bytes": 690
+      },
+      {
+        "path": "execution/device_metrics.csv",
+        "sha256": "63350273d072513ed399cf2fbc2ebab4d6b828661b1ab9b9630c64d0642f72f9",
+        "size_bytes": 2646353
+      },
+      {
+        "path": "execution/environment_fingerprint.json",
+        "sha256": "d090a0e7550c8963c640c731da57b2db3ab59416250535b190b59071c0af08d6",
+        "size_bytes": 640
+      },
+      {
+        "path": "execution/launcher_manifest.json",
+        "sha256": "543e701db3398e9f7165a63078ccc64f3603b69af72b871dec07f9fd7dde2b9d",
+        "size_bytes": 6448
+      },
+      {
+        "path": "execution/portability_check.json",
+        "sha256": "e58cfc43c9405a1a60451e4e973c71e52bb0edbf258918e58875f709060f9de7",
+        "size_bytes": 753
+      },
+      {
+        "path": "execution/pp_schedule.json",
+        "sha256": "e7f264ab3b4f4cda806a138eb995832144f64b01375ff7f22d586d5873276723",
+        "size_bytes": 2122
+      },
+      {
+        "path": "execution/resolved_deepspeed_config.json",
+        "sha256": "af81906f581e2434ad34f63306deea5b2b531995fde4655e17a9297f77f2562e",
+        "size_bytes": 311
+      },
+      {
+        "path": "execution/run_manifest.json",
+        "sha256": "95c7b1e2d9f164363d6482d627f21c4da87f6a0bbbab59a51c9011e82efc5429",
+        "size_bytes": 3340
+      },
+      {
+        "path": "execution/software_provenance.json",
+        "sha256": "72b6da3a4e9b406cb88cdc89dab19859cd9c8cd90b2138a775879a71a9ec009c",
+        "size_bytes": 7985
+      },
+      {
+        "path": "plan/planned_matrix.json",
+        "sha256": "803b103137cecedc0c60c41923b131c5a261422e44a4227635d5b68b7d616edb",
+        "size_bytes": 36607
+      },
+      {
+        "path": "source/build_check.json",
+        "sha256": "21ac7ccc697a5b993d81981da0b86d047fc4467555bcc5ab2175cab13e9ac94e",
+        "size_bytes": 690
+      },
+      {
+        "path": "source/controller_submission.json",
+        "sha256": "b8a02331345cf4ad85b294d193cd0ef02b1f275fbd442b0d018a756944bcce10",
+        "size_bytes": 2565
+      },
+      {
+        "path": "source/device_metrics.csv",
+        "sha256": "63350273d072513ed399cf2fbc2ebab4d6b828661b1ab9b9630c64d0642f72f9",
+        "size_bytes": 2646353
+      },
+      {
+        "path": "source/driver_query.json",
+        "sha256": "366002ddfe14d04e23fa2fee79033184eb7277c8eb321010bd3182d6231b657f",
+        "size_bytes": 289
+      },
+      {
+        "path": "source/environment_fingerprint.json",
+        "sha256": "d090a0e7550c8963c640c731da57b2db3ab59416250535b190b59071c0af08d6",
+        "size_bytes": 640
+      },
+      {
+        "path": "source/launcher_manifest.json",
+        "sha256": "543e701db3398e9f7165a63078ccc64f3603b69af72b871dec07f9fd7dde2b9d",
+        "size_bytes": 6448
+      },
+      {
+        "path": "source/logs/worker_gpu-dp-hddbp-5cc54_rank0.stderr.log",
+        "sha256": "2d02a346d50c3fccdaf875d9c54d151ad0bf0fa1bfa96528cfa9bcab22926f4f",
+        "size_bytes": 3791
+      },
+      {
+        "path": "source/logs/worker_gpu-dp-hddbp-5cc54_rank0.stdout.log",
+        "sha256": "f3029a6fd3c943cb97d1c31d479b080f99251cf7f9582d1a5c4b2e4495bbe294",
+        "size_bytes": 85473
+      },
+      {
+        "path": "source/logs/worker_gpu-dp-hddbp-f2ffj_rank1.stderr.log",
+        "sha256": "83679c379a0104b585737cabe1dd8e49fc709ec00baca614679914d41a0ba7a6",
+        "size_bytes": 19625
+      },
+      {
+        "path": "source/logs/worker_gpu-dp-hddbp-f2ffj_rank1.stdout.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/dcgm/discovery.json",
+        "sha256": "8703268970f30012a2cab29f12843afb8760f4ee8cfc7628f3fbc3002cd8e74f",
+        "size_bytes": 746
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/dcgm/hostengine.log",
+        "sha256": "b0ddcb3345253277856d9147ff304ad132bdb6942c8320babb81ec18fb22a49b",
+        "size_bytes": 71
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/dcgm/profile_fields.json",
+        "sha256": "3088c0cd73e1e519483ffb0e26753736397fbfb2f67a9b04cc874498a6080b80",
+        "size_bytes": 744
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/fabric_inventory_node.json",
+        "sha256": "8e72a55048f771c2f26425207b701846eb99bb1f398180a7ac799de47aa94139",
+        "size_bytes": 764
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/ibstat.json",
+        "sha256": "70f483caa2466fbd17c881e8b09bd60b4028ee6931113830613303d2955d0295",
+        "size_bytes": 3326
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/ibv_devinfo_list.json",
+        "sha256": "22c955fdb565c7ae373a67de36d37f0429df920e29b92281b896fa08cc8249e0",
+        "size_bytes": 236
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/nvbandwidth/device_to_device_bidirectional_memcpy_write_ce.json",
+        "sha256": "bb510169e8fe83438d573ba0e47e35bec888e20125ddc549ef98b5a35a22afb7",
+        "size_bytes": 13816
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/nvbandwidth/device_to_device_memcpy_write_ce.json",
+        "sha256": "9a7794b8f30d2ff34475f6cde541b09570c265c7f45a6fed366c53c1bb13ba28",
+        "size_bytes": 6503
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/nvbandwidth/device_to_host_memcpy_ce.json",
+        "sha256": "4ac6d35b4b3ca5ecaaf8c6768dfbf51f766d6e01b92de09beb737742abb5f529",
+        "size_bytes": 3322
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/nvbandwidth/host_to_device_memcpy_ce.json",
+        "sha256": "df9c09c4cbe5fb70bbfd86ef67591318273bfc5668af8f1de7892e8439f9231d",
+        "size_bytes": 3323
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/nvbandwidth_summary.json",
+        "sha256": "7e68f718f1fe769923cd69086bdc593a92859842a777746f200eb20f06b7af88",
+        "size_bytes": 1587
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/nvidia_topology.json",
+        "sha256": "fe1b54df2b4777c3da27904ba100a9dffa927c5e847cac48a2baa8d28c105dc4",
+        "size_bytes": 2625
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/perfquery_probe.json",
+        "sha256": "e79ca94c0a6bb793a5df9c7076ef4bc9e531249288368b8ee4c48f09acfdfe54",
+        "size_bytes": 313
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-5cc54/telemetry_profile.json",
+        "sha256": "f9e397e030780518feba34bc18c5303650a9c893d3dfa2e018062c6d9c69f29b",
+        "size_bytes": 226
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/dcgm/discovery.json",
+        "sha256": "11c91596d369c37fbae046251c84f5f97e7018d2430c9c053ed0fa4369f96914",
+        "size_bytes": 746
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/dcgm/hostengine.log",
+        "sha256": "b0ddcb3345253277856d9147ff304ad132bdb6942c8320babb81ec18fb22a49b",
+        "size_bytes": 71
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/dcgm/profile_fields.json",
+        "sha256": "8bba037a517fc89c5032249bc86f1d42a6b5cd96e769993cbde36d1e28846033",
+        "size_bytes": 744
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/dcgm_metrics.json",
+        "sha256": "2266930982be023de9d6f7f8329cf3dc29f166eee491bbb63ee846824e2e37f1",
+        "size_bytes": 778
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/fabric_inventory_node.json",
+        "sha256": "c7a9d2916f7b4e93455b4c44d57587917d5c0b0151875df22ed7551b79b4f1c5",
+        "size_bytes": 764
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/ibstat.json",
+        "sha256": "be4178058538b58195114482141de252d4bad3c1a0b43672f94db951c75f0f74",
+        "size_bytes": 3326
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/ibv_devinfo_list.json",
+        "sha256": "22c955fdb565c7ae373a67de36d37f0429df920e29b92281b896fa08cc8249e0",
+        "size_bytes": 236
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/nvbandwidth/device_to_device_bidirectional_memcpy_write_ce.json",
+        "sha256": "9395365ac81cfa019260d566509cbf2353e5de73c80af002a0dd238b8b45c1b0",
+        "size_bytes": 13816
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/nvbandwidth/device_to_device_memcpy_write_ce.json",
+        "sha256": "ee5542bee0a9ead6a8215f71dcc7d139bf2c0296c15670cadb34d0dcb5cfd22e",
+        "size_bytes": 6511
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/nvbandwidth/device_to_host_memcpy_ce.json",
+        "sha256": "a601bcd62c330b177a88a266937d843af79293f883f4c45e354a4d5229497e96",
+        "size_bytes": 3324
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/nvbandwidth/host_to_device_memcpy_ce.json",
+        "sha256": "70996358189871e329645591c842835f5eb071a8369d05336180be89122319ce",
+        "size_bytes": 3323
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/nvbandwidth_summary.json",
+        "sha256": "632430ecec8e46e824b604794f0a174b5ba56e773277a053153b9659c1f18fd4",
+        "size_bytes": 1579
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/nvidia_topology.json",
+        "sha256": "fe1b54df2b4777c3da27904ba100a9dffa927c5e847cac48a2baa8d28c105dc4",
+        "size_bytes": 2625
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/perfquery_probe.json",
+        "sha256": "4ced0b8d1a4b54237581c6a14ba3ed96198524e76539bc12daabffd9e6e25d17",
+        "size_bytes": 312
+      },
+      {
+        "path": "source/node_telemetry/gpu-dp-hddbp-f2ffj/telemetry_profile.json",
+        "sha256": "400655a2f69b7209ce3af39cfb4dd9c6ee810f1d9d8a475da17101709e875d7a",
+        "size_bytes": 226
+      },
+      {
+        "path": "source/nvidia_smi_inventory.json",
+        "sha256": "ba0978af6d44c5b0d33c6f7e17a5fcd76b3cea4c9bd1faf684ceac64b42e3edd",
+        "size_bytes": 772
+      },
+      {
+        "path": "source/portability_check.json",
+        "sha256": "e58cfc43c9405a1a60451e4e973c71e52bb0edbf258918e58875f709060f9de7",
+        "size_bytes": 753
+      },
+      {
+        "path": "source/pp_schedule.json",
+        "sha256": "e7f264ab3b4f4cda806a138eb995832144f64b01375ff7f22d586d5873276723",
+        "size_bytes": 2122
+      },
+      {
+        "path": "source/pre_nonwait_attempt_archive/controller_submission.json.pre_nonwait",
+        "sha256": "9b989de110ed4c07d592c808af3a2e0cc5b8455b1f7f25686527e5bd132c68d3",
+        "size_bytes": 2565
+      },
+      {
+        "path": "source/pre_nonwait_attempt_archive/launcher_manifest.json.pre_nonwait",
+        "sha256": "543e701db3398e9f7165a63078ccc64f3603b69af72b871dec07f9fd7dde2b9d",
+        "size_bytes": 6448
+      },
+      {
+        "path": "source/resolved_deepspeed_config.json",
+        "sha256": "af81906f581e2434ad34f63306deea5b2b531995fde4655e17a9297f77f2562e",
+        "size_bytes": 311
+      },
+      {
+        "path": "source/runtime_tools.json",
+        "sha256": "d76707c3ec4b21ad39f04a783cb81f76c7c155fa0643b3ddd000f849ca4a6fdb",
+        "size_bytes": 658
+      },
+      {
+        "path": "source/software_provenance.json",
+        "sha256": "72b6da3a4e9b406cb88cdc89dab19859cd9c8cd90b2138a775879a71a9ec009c",
+        "size_bytes": 7985
+      }
+    ],
+    "capsule_hash": "562b358b1eaeed2cbf908fa79dc3d666dd1f91ee2b6bc9ddc78ad6593eb6215d"
+  },
+  "observation": {
+    "communication": null,
+    "measurement_boundary": null,
+    "memory_bytes": null,
+    "power_watts": null,
+    "step_time_ms": null,
+    "throughput_tokens_per_s": null,
+    "tokens": null
+  },
+  "outcome": {
+    "error_signature": "ChildFailedError",
+    "failure_stage": "first collective or distributed rendezvous",
+    "source": "source/logs/worker_gpu-dp-hddbp-5cc54_rank0.stderr.log",
+    "status": "failed_first_collective"
+  },
+  "planned_vs_resolved": {
+    "requested": {
+      "launcher_contract": {
+        "activation_checkpointing": "disabled",
+        "anchor_id": "ANCHOR-PP-207",
+        "config_id": "pp_multi_node_scale_16",
+        "dcgm_poll_ms": 250,
+        "implementation_id": "task207_deepspeed_pp_v1",
+        "launcher_kind": "srun+torchrun",
+        "measured_steps": 10,
+        "micro_batch_size": 8,
+        "mode": "pp",
+        "node_count": 2,
+        "parallelism_type": "pipeline_parallel",
+        "pipeline_microbatches": 16,
+        "pipeline_stages": 16,
+        "precision_mode": "bf16",
+        "repeat_id": "repeat_01",
+        "runtime_backend": "deepspeed",
+        "scale_label": "SCALE-16",
+        "scale_value": 16,
+        "telemetry_profile": "tools/task207_assets/telemetry/together_h100_sxm_capability_v1.json",
+        "tensor_parallel_degree": null,
+        "topology_label": "two_node_h100_sxm",
+        "trial_id": "trial01",
+        "trial_index": 1,
+        "warmup_steps": 3
+      },
+      "planned_matrix": {
+        "activation_checkpointing": "disabled",
+        "allow_failure": true,
+        "bandwidth_scope": "local_memory_and_intra_node_peer_bandwidth",
+        "baseline_reference_config_id": "pp_multi_node_scale_8",
+        "config_id": "pp_multi_node_scale_16",
+        "device_count": 16,
+        "expected_repeat_ids": [
+          "repeat_01",
+          "repeat_02",
+          "repeat_03"
+        ],
+        "fabric_counter_policy": "bounded_if_permission_blocked",
+        "implementation_id": "task207_deepspeed_pp_v1",
+        "measured_steps": 10,
+        "micro_batch_size": 8,
+        "node_count": 2,
+        "notes": "Generated from task207 plan two_node_full; anchor=ANCHOR-PP-207; runtime_backend=deepspeed; topology=two_node_h100_sxm; baseline_reference=pp_multi_node_scale_8; telemetry_profile=together_h100_sxm_task217_20260320_v1.",
+        "paradigm": "pp",
+        "parallelism_type": "pipeline_parallel",
+        "pipeline_microbatches": 16,
+        "pipeline_stages": 8,
+        "precision_mode": "bf16",
+        "provenance_note": "Cross-node scaling-extension point for pipeline_parallel via deepspeed; baseline reference is the prior cross-node rung pp_multi_node_scale_8.",
+        "require_bandwidth_metrics": true,
+        "require_communication_metrics": true,
+        "require_compute_communication_isolation": true,
+        "require_fabric_inventory": true,
+        "require_pp_schedule": true,
+        "require_profiler_trace": true,
+        "runtime_backend": "deepspeed",
+        "scope": "multi_node",
+        "telemetry_profile_id": "together_h100_sxm_task217_20260320_v1",
+        "tensor_parallel_degree": null,
+        "warmup_steps": 3
+      },
+      "planned_schedule": {
+        "device_count": 16,
+        "generated_at": "2026-03-21T08:24:01Z",
+        "launcher_kind": "srun+torchrun",
+        "microbatch_count": 16,
+        "node_count": 2,
+        "paradigm": "pp",
+        "planned_stage_layout": [
+          {
+            "planned_global_ranks": [
+              0
+            ],
+            "stage_index": 0
+          },
+          {
+            "planned_global_ranks": [
+              1
+            ],
+            "stage_index": 1
+          },
+          {
+            "planned_global_ranks": [
+              2
+            ],
+            "stage_index": 2
+          },
+          {
+            "planned_global_ranks": [
+              3
+            ],
+            "stage_index": 3
+          },
+          {
+            "planned_global_ranks": [
+              4
+            ],
+            "stage_index": 4
+          },
+          {
+            "planned_global_ranks": [
+              5
+            ],
+            "stage_index": 5
+          },
+          {
+            "planned_global_ranks": [
+              6
+            ],
+            "stage_index": 6
+          },
+          {
+            "planned_global_ranks": [
+              7
+            ],
+            "stage_index": 7
+          },
+          {
+            "planned_global_ranks": [
+              8
+            ],
+            "stage_index": 8
+          },
+          {
+            "planned_global_ranks": [
+              9
+            ],
+            "stage_index": 9
+          },
+          {
+            "planned_global_ranks": [
+              10
+            ],
+            "stage_index": 10
+          },
+          {
+            "planned_global_ranks": [
+              11
+            ],
+            "stage_index": 11
+          },
+          {
+            "planned_global_ranks": [
+              12
+            ],
+            "stage_index": 12
+          },
+          {
+            "planned_global_ranks": [
+              13
+            ],
+            "stage_index": 13
+          },
+          {
+            "planned_global_ranks": [
+              14
+            ],
+            "stage_index": 14
+          },
+          {
+            "planned_global_ranks": [
+              15
+            ],
+            "stage_index": 15
+          }
+        ],
+        "runtime_backend": "deepspeed",
+        "scale_label": "SCALE-16",
+        "source_refs": {
+          "deepspeed_config": "resolved_deepspeed_config.json",
+          "stderr": "coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1/raw_runs/pp_multi_node_scale_16/trial01/logs/worker_%N_rank%t.stderr.log",
+          "stdout": "coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1/raw_runs/pp_multi_node_scale_16/trial01/logs/worker_%N_rank%t.stdout.log"
+        },
+        "stage_count": 16,
+        "status": "planned"
+      }
+    },
+    "resolved": {
+      "runtime_configuration": {
+        "bf16": {
+          "enabled": true
+        },
+        "fp16": {
+          "enabled": false
+        },
+        "gradient_accumulation_steps": 1,
+        "gradient_clipping": 1.0,
+        "steps_per_print": 1000,
+        "train_batch_size": 8,
+        "train_micro_batch_size_per_gpu": 8,
+        "wall_clock_breakdown": false,
+        "zero_optimization": {
+          "stage": 0
+        }
+      }
+    }
+  },
+  "schema_version": "1.1.0",
+  "software": {
+    "code_commit": null,
+    "collective_library": {
+      "name": "NCCL",
+      "version": "2.27.5"
+    },
+    "driver": {
+      "version": "570.195.03\n570.195.03\n570.195.03\n570.195.03\n570.195.03\n570.195.03\n570.195.03\n570.195.03"
+    },
+    "environment_digest": "e9d1a70db91eceb5ebc0d32680c1d5bc6858ffe0a7fd0f98e72b842c00546557",
+    "framework": null,
+    "launcher": {
+      "command": [
+        "srun",
+        "--nodes",
+        "2",
+        "--ntasks",
+        "2",
+        "--ntasks-per-node",
+        "1",
+        "--gpus-per-node",
+        "8",
+        "--cpus-per-task",
+        "24",
+        "--output",
+        "/data/home/abdu/task222_tpds_wave_repo/coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1/raw_runs/pp_multi_node_scale_16/trial01/logs/worker_%N_rank%t.stdout.log",
+        "--error",
+        "/data/home/abdu/task222_tpds_wave_repo/coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1/raw_runs/pp_multi_node_scale_16/trial01/logs/worker_%N_rank%t.stderr.log",
+        "bash",
+        "-lc",
+        "export MASTER_ADDR=$(scontrol show hostnames \"$SLURM_JOB_NODELIST\" | head -n1); export MASTER_PORT=29500; torchrun --nnodes=2 --nproc_per_node=8 --node_rank=$SLURM_NODEID --master_addr=$MASTER_ADDR --master_port=$MASTER_PORT /data/home/abdu/task222_tpds_wave_repo/tools/task207_mature_stack_anchor_bench.py --mode pp --runtime-backend deepspeed --anchor-id ANCHOR-PP-207 --parallelism-type pipeline_parallel --output-dir /data/home/abdu/task222_tpds_wave_repo/coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1/raw_runs/pp_multi_node_scale_16/trial01 --scale-label SCALE-16 --implementation-id task207_deepspeed_pp_v1 --workload-id transformer_trainstep_v2 --model-size-label tiny_transformer_mature_stack_v1 --global-batch-size 8 --micro-batch-size 8 --seq-len 1024 --vocab-size 8192 --hidden-size 512 --num-heads 8 --num-layers 6 --mlp-ratio 4 --warmup-steps 3 --measured-steps 10 --activation-checkpointing disabled --learning-rate 0.001 --seed 17 --precision bf16 --sampler-poll-ms 250 --trial-id trial01 --trial-index 1 --repeat-count 3 --launcher-kind srun+torchrun --node-count 2 --topology-label two_node_h100_sxm --pipeline-stages 16 --pipeline-microbatches 16 --tensor-parallel-degree 0 --stdout-log-ref coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1/raw_runs/pp_multi_node_scale_16/trial01/logs/worker_%N_rank%t.stdout.log --stderr-log-ref coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1/raw_runs/pp_multi_node_scale_16/trial01/logs/worker_%N_rank%t.stderr.log --enable-torch-profiler --write-profiler-trace --telemetry-profile tools/task207_assets/telemetry/together_h100_sxm_capability_v1.json --dcgm-poll-ms 250 --deepspeed-config /data/home/abdu/task222_tpds_wave_repo/coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1/raw_runs/pp_multi_node_scale_16/trial01/resolved_deepspeed_config.json"
+      ],
+      "name": null
+    },
+    "nondefault_environment": {
+      "CUDA_DEVICE_MAX_CONNECTIONS": "1",
+      "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+      "CUDA_VERSION": "12.8.0",
+      "CUDA_VISIBLE_DEVICES": "0,1,2,3,4,5,6,7",
+      "LOCAL_RANK": "0",
+      "LOCAL_WORLD_SIZE": "8",
+      "MASTER_ADDR": "gpu-dp-hddbp-5cc54",
+      "MASTER_PORT": "29500",
+      "NCCL_ALGO": "RING",
+      "NCCL_DEBUG": "INFO",
+      "NCCL_IB_AR_THRESHOLD": "0",
+      "NCCL_IB_HCA": "mlx5_4:1,mlx5_5:1,mlx5_6:1,mlx5_7:1,mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1",
+      "NCCL_IB_PCI_RELAXED_ORDERING": "1",
+      "NCCL_IB_QPS_PER_CONNECTION": "2",
+      "NCCL_IB_SPLIT_DATA_ON_QPS": "0",
+      "NCCL_IGNORE_CPU_AFFINITY": "1",
+      "NCCL_SOCKET_IFNAME": "eth0",
+      "NCCL_TESTS_COMMITISH": "2cbb968",
+      "NCCL_VERSION": "2.25.1-1",
+      "RANK": "0",
+      "SLURMD_DEBUG": "2",
+      "SLURMD_NODENAME": "gpu-dp-hddbp-5cc54",
+      "SLURM_CLUSTER_NAME": "slurm",
+      "SLURM_CONF": "/var/spool/slurmd/conf-cache/slurm.conf",
+      "SLURM_CPUS_ON_NODE": "24",
+      "SLURM_CPUS_PER_TASK": "24",
+      "SLURM_CPU_BIND": "quiet,mask_cpu:0x00000FFF00000FFF",
+      "SLURM_CPU_BIND_LIST": "0x00000FFF00000FFF",
+      "SLURM_CPU_BIND_TYPE": "mask_cpu:",
+      "SLURM_CPU_BIND_VERBOSE": "quiet",
+      "SLURM_DISTRIBUTION": "cyclic",
+      "SLURM_EXPORT_ENV": "ALL,TASK207_REPO_ROOT=/data/home/abdu/task222_tpds_wave_repo,TASK207_RUNTIME_ROOT=/data/home/abdu/task222_tpds_wave_repo/coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1,TASK207_PLAN_NAME=two_node_full,TASK207_PLAN_FILE=/data/home/abdu/task222_tpds_wave_repo/tools/task207_assets/plans/task207_execution_matrix_v1.json,TASK207_CONFIG_ID=pp_multi_node_scale_16,TASK207_TRIAL_INDEX=1",
+      "SLURM_GET_USER_ENV": "1",
+      "SLURM_GPUS_ON_NODE": "8",
+      "SLURM_GPUS_PER_NODE": "8",
+      "SLURM_GTIDS": "0",
+      "SLURM_JOBID": "198",
+      "SLURM_JOB_CPUS_PER_NODE": "24(x2)",
+      "SLURM_JOB_END_TIME": "1774087984",
+      "SLURM_JOB_GID": "200000000",
+      "SLURM_JOB_GPUS": "0,1,2,3,4,5,6,7",
+      "SLURM_JOB_ID": "198",
+      "SLURM_JOB_NAME": "t207_pp_tn_s16_t1",
+      "SLURM_JOB_NODELIST": "gpu-dp-hddbp-5cc54,gpu-dp-hddbp-f2ffj",
+      "SLURM_JOB_NUM_NODES": "2",
+      "SLURM_JOB_PARTITION": "all",
+      "SLURM_JOB_QOS": "normal",
+      "SLURM_JOB_START_TIME": "1774081384",
+      "SLURM_JOB_UID": "243002260",
+      "SLURM_JOB_USER": "abdu",
+      "SLURM_LAUNCH_NODE_IPADDR": "10.245.116.166",
+      "SLURM_LOCALID": "0",
+      "SLURM_LOGIN_PORT": "tcp://10.97.221.165:22",
+      "SLURM_LOGIN_PORT_22_TCP": "tcp://10.97.221.165:22",
+      "SLURM_LOGIN_PORT_22_TCP_ADDR": "10.97.221.165",
+      "SLURM_LOGIN_PORT_22_TCP_PORT": "22",
+      "SLURM_LOGIN_PORT_22_TCP_PROTO": "tcp",
+      "SLURM_LOGIN_SERVICE_HOST": "10.97.221.165",
+      "SLURM_LOGIN_SERVICE_PORT": "22",
+      "SLURM_LOGIN_SERVICE_PORT_SSH": "22",
+      "SLURM_MARIADB_PORT": "tcp://10.97.135.178:3306",
+      "SLURM_MARIADB_PORT_3306_TCP": "tcp://10.97.135.178:3306",
+      "SLURM_MARIADB_PORT_3306_TCP_ADDR": "10.97.135.178",
+      "SLURM_MARIADB_PORT_3306_TCP_PORT": "3306",
+      "SLURM_MARIADB_PORT_3306_TCP_PROTO": "tcp",
+      "SLURM_MARIADB_SERVICE_HOST": "10.97.135.178",
+      "SLURM_MARIADB_SERVICE_PORT": "3306",
+      "SLURM_MARIADB_SERVICE_PORT_MYSQL": "3306",
+      "SLURM_MEM_PER_CPU": "1",
+      "SLURM_METRICS_EXPORTER_PORT": "tcp://10.97.101.192:9092",
+      "SLURM_METRICS_EXPORTER_PORT_9092_TCP": "tcp://10.97.101.192:9092",
+      "SLURM_METRICS_EXPORTER_PORT_9092_TCP_ADDR": "10.97.101.192",
+      "SLURM_METRICS_EXPORTER_PORT_9092_TCP_PORT": "9092",
+      "SLURM_METRICS_EXPORTER_PORT_9092_TCP_PROTO": "tcp",
+      "SLURM_METRICS_EXPORTER_SERVICE_HOST": "10.97.101.192",
+      "SLURM_METRICS_EXPORTER_SERVICE_PORT": "9092",
+      "SLURM_METRICS_EXPORTER_SERVICE_PORT_METRICS": "9092",
+      "SLURM_NNODES": "2",
+      "SLURM_NODEID": "0",
+      "SLURM_NODELIST": "gpu-dp-hddbp-5cc54,gpu-dp-hddbp-f2ffj",
+      "SLURM_NPROCS": "2",
+      "SLURM_NTASKS": "2",
+      "SLURM_NTASKS_PER_NODE": "1",
+      "SLURM_PRIO_PROCESS": "0",
+      "SLURM_PROCID": "0",
+      "SLURM_SRUN_COMM_HOST": "10.245.116.166",
+      "SLURM_SRUN_COMM_PORT": "45925",
+      "SLURM_STEPID": "0",
+      "SLURM_STEPMGR": "gpu-dp-hddbp-5cc54",
+      "SLURM_STEP_GPUS": "0,1,2,3,4,5,6,7",
+      "SLURM_STEP_ID": "0",
+      "SLURM_STEP_LAUNCHER_PORT": "45925",
+      "SLURM_STEP_NODELIST": "gpu-dp-hddbp-5cc54,gpu-dp-hddbp-f2ffj",
+      "SLURM_STEP_NUM_NODES": "2",
+      "SLURM_STEP_NUM_TASKS": "2",
+      "SLURM_STEP_TASKS_PER_NODE": "1(x2)",
+      "SLURM_SUBMIT_DIR": "/data/home/abdu/task222_tpds_wave_repo",
+      "SLURM_SUBMIT_HOST": "slurm-login-68b9cd64df-67lrr",
+      "SLURM_TASKS_PER_NODE": "1(x2)",
+      "SLURM_TASK_PID": "104479",
+      "SLURM_TOPOLOGY_ADDR": "gpu-dp-hddbp-5cc54",
+      "SLURM_TOPOLOGY_ADDR_PATTERN": "node",
+      "SLURM_TRES_PER_TASK": "cpu=24",
+      "SLURM_UMASK": "0022",
+      "WORLD_SIZE": "16"
+    }
+  },
+  "topology": {
+    "devices_per_node": 8,
+    "interconnect": null,
+    "node_count": 2,
+    "rank_semantics": "card",
+    "rank_to_device": null,
+    "world_size": 16
+  },
+  "transport": {
+    "deciding_environment": {
+      "CUDA_DEVICE_MAX_CONNECTIONS": "1",
+      "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+      "CUDA_VERSION": "12.8.0",
+      "CUDA_VISIBLE_DEVICES": "0,1,2,3,4,5,6,7",
+      "MASTER_ADDR": "gpu-dp-hddbp-5cc54",
+      "MASTER_PORT": "29500",
+      "NCCL_ALGO": "RING",
+      "NCCL_DEBUG": "INFO",
+      "NCCL_IB_AR_THRESHOLD": "0",
+      "NCCL_IB_HCA": "mlx5_4:1,mlx5_5:1,mlx5_6:1,mlx5_7:1,mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1",
+      "NCCL_IB_PCI_RELAXED_ORDERING": "1",
+      "NCCL_IB_QPS_PER_CONNECTION": "2",
+      "NCCL_IB_SPLIT_DATA_ON_QPS": "0",
+      "NCCL_IGNORE_CPU_AFFINITY": "1",
+      "NCCL_SOCKET_IFNAME": "eth0",
+      "NCCL_TESTS_COMMITISH": "2cbb968",
+      "NCCL_VERSION": "2.25.1-1",
+      "RANK": "0",
+      "SLURM_CLUSTER_NAME": "slurm",
+      "SLURM_CONF": "/var/spool/slurmd/conf-cache/slurm.conf",
+      "SLURM_CPUS_ON_NODE": "24",
+      "SLURM_CPUS_PER_TASK": "24",
+      "SLURM_CPU_BIND": "quiet,mask_cpu:0x00000FFF00000FFF",
+      "SLURM_CPU_BIND_LIST": "0x00000FFF00000FFF",
+      "SLURM_CPU_BIND_TYPE": "mask_cpu:",
+      "SLURM_CPU_BIND_VERBOSE": "quiet",
+      "SLURM_DISTRIBUTION": "cyclic",
+      "SLURM_EXPORT_ENV": "ALL,TASK207_REPO_ROOT=/data/home/abdu/task222_tpds_wave_repo,TASK207_RUNTIME_ROOT=/data/home/abdu/task222_tpds_wave_repo/coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1,TASK207_PLAN_NAME=two_node_full,TASK207_PLAN_FILE=/data/home/abdu/task222_tpds_wave_repo/tools/task207_assets/plans/task207_execution_matrix_v1.json,TASK207_CONFIG_ID=pp_multi_node_scale_16,TASK207_TRIAL_INDEX=1",
+      "SLURM_GET_USER_ENV": "1",
+      "SLURM_GPUS_ON_NODE": "8",
+      "SLURM_GPUS_PER_NODE": "8",
+      "SLURM_GTIDS": "0",
+      "SLURM_JOBID": "198",
+      "SLURM_JOB_CPUS_PER_NODE": "24(x2)",
+      "SLURM_JOB_END_TIME": "1774087984",
+      "SLURM_JOB_GID": "200000000",
+      "SLURM_JOB_GPUS": "0,1,2,3,4,5,6,7",
+      "SLURM_JOB_ID": "198",
+      "SLURM_JOB_NAME": "t207_pp_tn_s16_t1",
+      "SLURM_JOB_NODELIST": "gpu-dp-hddbp-5cc54,gpu-dp-hddbp-f2ffj",
+      "SLURM_JOB_NUM_NODES": "2",
+      "SLURM_JOB_PARTITION": "all",
+      "SLURM_JOB_QOS": "normal",
+      "SLURM_JOB_START_TIME": "1774081384",
+      "SLURM_JOB_UID": "243002260",
+      "SLURM_JOB_USER": "abdu",
+      "SLURM_LAUNCH_NODE_IPADDR": "10.245.116.166",
+      "SLURM_LOCALID": "0",
+      "SLURM_LOGIN_PORT": "tcp://10.97.221.165:22",
+      "SLURM_LOGIN_PORT_22_TCP": "tcp://10.97.221.165:22",
+      "SLURM_LOGIN_PORT_22_TCP_ADDR": "10.97.221.165",
+      "SLURM_LOGIN_PORT_22_TCP_PORT": "22",
+      "SLURM_LOGIN_PORT_22_TCP_PROTO": "tcp",
+      "SLURM_LOGIN_SERVICE_HOST": "10.97.221.165",
+      "SLURM_LOGIN_SERVICE_PORT": "22",
+      "SLURM_LOGIN_SERVICE_PORT_SSH": "22",
+      "SLURM_MARIADB_PORT": "tcp://10.97.135.178:3306",
+      "SLURM_MARIADB_PORT_3306_TCP": "tcp://10.97.135.178:3306",
+      "SLURM_MARIADB_PORT_3306_TCP_ADDR": "10.97.135.178",
+      "SLURM_MARIADB_PORT_3306_TCP_PORT": "3306",
+      "SLURM_MARIADB_PORT_3306_TCP_PROTO": "tcp",
+      "SLURM_MARIADB_SERVICE_HOST": "10.97.135.178",
+      "SLURM_MARIADB_SERVICE_PORT": "3306",
+      "SLURM_MARIADB_SERVICE_PORT_MYSQL": "3306",
+      "SLURM_MEM_PER_CPU": "1",
+      "SLURM_METRICS_EXPORTER_PORT": "tcp://10.97.101.192:9092",
+      "SLURM_METRICS_EXPORTER_PORT_9092_TCP": "tcp://10.97.101.192:9092",
+      "SLURM_METRICS_EXPORTER_PORT_9092_TCP_ADDR": "10.97.101.192",
+      "SLURM_METRICS_EXPORTER_PORT_9092_TCP_PORT": "9092",
+      "SLURM_METRICS_EXPORTER_PORT_9092_TCP_PROTO": "tcp",
+      "SLURM_METRICS_EXPORTER_SERVICE_HOST": "10.97.101.192",
+      "SLURM_METRICS_EXPORTER_SERVICE_PORT": "9092",
+      "SLURM_METRICS_EXPORTER_SERVICE_PORT_METRICS": "9092",
+      "SLURM_NNODES": "2",
+      "SLURM_NODEID": "0",
+      "SLURM_NODELIST": "gpu-dp-hddbp-5cc54,gpu-dp-hddbp-f2ffj",
+      "SLURM_NPROCS": "2",
+      "SLURM_NTASKS": "2",
+      "SLURM_NTASKS_PER_NODE": "1",
+      "SLURM_PRIO_PROCESS": "0",
+      "SLURM_PROCID": "0",
+      "SLURM_SRUN_COMM_HOST": "10.245.116.166",
+      "SLURM_SRUN_COMM_PORT": "45925",
+      "SLURM_STEPID": "0",
+      "SLURM_STEPMGR": "gpu-dp-hddbp-5cc54",
+      "SLURM_STEP_GPUS": "0,1,2,3,4,5,6,7",
+      "SLURM_STEP_ID": "0",
+      "SLURM_STEP_LAUNCHER_PORT": "45925",
+      "SLURM_STEP_NODELIST": "gpu-dp-hddbp-5cc54,gpu-dp-hddbp-f2ffj",
+      "SLURM_STEP_NUM_NODES": "2",
+      "SLURM_STEP_NUM_TASKS": "2",
+      "SLURM_STEP_TASKS_PER_NODE": "1(x2)",
+      "SLURM_SUBMIT_DIR": "/data/home/abdu/task222_tpds_wave_repo",
+      "SLURM_SUBMIT_HOST": "slurm-login-68b9cd64df-67lrr",
+      "SLURM_TASKS_PER_NODE": "1(x2)",
+      "SLURM_TASK_PID": "104479",
+      "SLURM_TOPOLOGY_ADDR": "gpu-dp-hddbp-5cc54",
+      "SLURM_TOPOLOGY_ADDR_PATTERN": "node",
+      "SLURM_TRES_PER_TASK": "cpu=24",
+      "SLURM_UMASK": "0022",
+      "WORLD_SIZE": "16"
+    },
+    "observed_backend": "nccl",
+    "observed_transport": null,
+    "requested_backend": "deepspeed"
+  },
+  "workload": {
+    "dataset": null,
+    "global_batch_size": 8,
+    "model": null,
+    "optimizer": null,
+    "per_rank_batch_size": 8,
+    "precision": null,
+    "sequence_length": null,
+    "tokens_per_step": null,
+    "workload_hash": "3f6a0d3d0463c6465d90a9301ad5d9ecbb2d4b8ec73e3453d35a601b3b3d9fcc"
+  }
+}

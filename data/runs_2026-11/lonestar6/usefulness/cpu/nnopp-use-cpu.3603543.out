@@ -1,0 +1,251 @@
+JOB 3603543 start 2026-11-22T01:17:28Z host c307-006.ls6.tacc.utexas.edu
+{
+ "utc": "2026-11-22T01:17:29Z",
+ "host": "c307-006.ls6.tacc.utexas.edu",
+ "os_cpu_count": 128,
+ "affinity": 128,
+ "slurm_cpus_per_task": "128",
+ "errors": {},
+ "joblib_version": "1.5.3",
+ "joblib_cpu_count": 128,
+ "joblib_loky_effective_n_jobs": 128,
+ "joblib_loky_distinct_workers_seen": 49,
+ "joblib_threading_effective_n_jobs": 128,
+ "joblib_threading_distinct_workers_seen": 2,
+ "dask_version": "2026.8.0",
+ "distributed_version": "2026.8.0",
+ "dask_system_cpu_count": 128,
+ "dask_nprocesses_nthreads": [
+  16,
+  8
+ ],
+ "dask_localcluster_n_workers": 16,
+ "dask_localcluster_threads_per_worker": [
+  8
+ ],
+ "dask_localcluster_total_threads": 128,
+ "dask_localcluster_start_s": 1.6949858665466309,
+ "ray_version": "2.58.0",
+ "ray_init_cluster_cpus": 128.0,
+ "ray_init_start_s": 16.95739197731018,
+ "harness_default_workers": {
+  "joblib": 128,
+  "joblib_threading": 128,
+  "dask": 128,
+  "ray": 128
+ },
+ "dask_note": "bare LocalCluster() gave 16 processes x [8] threads (nprocesses_nthreads: [16, 8]); the harness runs dask with one thread per worker process, so the default is run as 128 single-thread workers (the same task slots)"
+}RUN cal_n112_k3_joblib_14_s1 a1 exit=0 status=ok e2e=43.53813542239368 44650 ms
+RUN cal_n112_k3_joblib_56_s1 a1 exit=0 status=ok e2e=19.10902374610305 20247 ms
+RUN cal_n112_k3_joblib_112_s1 a1 exit=0 status=ok e2e=15.489956641569734 16849 ms
+RUN cal_n112_k3_joblib_128_s1 a1 exit=0 status=ok e2e=16.5960292853415 17539 ms
+RUN cal_n112_k3_joblib_threading_14_s1 a1 exit=0 status=ok e2e=46.0020762309432 46919 ms
+RUN cal_n112_k3_joblib_threading_56_s1 a1 exit=0 status=ok e2e=18.10726393945515 19021 ms
+RUN cal_n112_k3_joblib_threading_112_s1 a1 exit=0 status=ok e2e=17.43671053647995 19484 ms
+RUN cal_n112_k3_joblib_threading_128_s1 a1 exit=0 status=ok e2e=17.782738648355007 18762 ms
+RUN cal_n112_k3_dask_14_s1 a1 exit=0 status=ok e2e=45.50682715512812 48779 ms
+RUN cal_n112_k3_dask_56_s1 a1 exit=0 status=ok e2e=20.90399070829153 21805 ms
+RUN cal_n112_k3_dask_112_s1 a1 exit=0 status=ok e2e=20.50655910745263 21769 ms
+RUN cal_n112_k3_dask_128_s1 a1 exit=0 status=ok e2e=20.975548775866628 21850 ms
+RUN cal_n112_k3_ray_14_s1 a1 exit=0 status=ok e2e=53.06434986181557 53993 ms
+RUN cal_n112_k3_ray_56_s1 a1 exit=0 status=ok e2e=29.674208058044314 30663 ms
+RUN cal_n112_k3_ray_112_s1 a1 exit=0 status=ok e2e=27.754292234778404 28722 ms
+RUN cal_n112_k3_ray_128_s1 a1 exit=0 status=ok e2e=30.373676542192698 31197 ms
+RUN cal_n112_k3_joblib_threading_56_s2 a1 exit=0 status=ok e2e=18.102179108187556 19054 ms
+RUN cal_n112_k3_joblib_threading_112_s2 a1 exit=0 status=ok e2e=17.240287048742175 18174 ms
+RUN cal_n112_k3_joblib_threading_128_s2 a1 exit=0 status=ok e2e=21.973926508799195 22818 ms
+RUN cal_n112_k3_joblib_threading_14_s2 a1 exit=0 status=ok e2e=40.79926086962223 41625 ms
+RUN cal_n112_k3_dask_56_s2 a1 exit=0 status=ok e2e=21.05246921814978 22988 ms
+RUN cal_n112_k3_dask_112_s2 a1 exit=0 status=ok e2e=22.093545204028487 23168 ms
+RUN cal_n112_k3_dask_128_s2 a1 exit=0 status=ok e2e=19.988147985190153 20871 ms
+RUN cal_n112_k3_dask_14_s2 a1 exit=0 status=ok e2e=45.00506306812167 45912 ms
+RUN cal_n112_k3_ray_56_s2 a1 exit=0 status=ok e2e=29.322687678039074 30133 ms
+RUN cal_n112_k3_ray_112_s2 a1 exit=0 status=ok e2e=27.625260576605797 28620 ms
+RUN cal_n112_k3_ray_128_s2 a1 exit=0 status=ok e2e=29.687838681042194 30639 ms
+RUN cal_n112_k3_ray_14_s2 a1 exit=0 status=ok e2e=53.36315597593784 54287 ms
+RUN cal_n112_k3_joblib_56_s2 a1 exit=0 status=ok e2e=18.70095337368548 19499 ms
+RUN cal_n112_k3_joblib_112_s2 a1 exit=0 status=ok e2e=15.894307691603899 16888 ms
+RUN cal_n112_k3_joblib_128_s2 a1 exit=0 status=ok e2e=17.99118834361434 18874 ms
+RUN cal_n112_k3_joblib_14_s2 a1 exit=0 status=ok e2e=50.956845570355654 51835 ms
+{
+ "dask": {
+  "recommendation_workers": 128,
+  "mean_end_to_end_s": {
+   "14": 45.2559451116249,
+   "56": 20.978229963220656,
+   "112": 21.30005215574056,
+   "128": 20.48184838052839
+  },
+  "sessions": {
+   "14": 2,
+   "56": 2,
+   "112": 2,
+   "128": 2
+  },
+  "mean_launch_to_exit_s": {
+   "14": 47.3462715335,
+   "56": 22.3973577495,
+   "112": 22.4691028655,
+   "128": 21.360953031500003
+  }
+ },
+ "joblib": {
+  "recommendation_workers": 112,
+  "mean_end_to_end_s": {
+   "14": 47.24749049637467,
+   "56": 18.904988559894264,
+   "112": 15.692132166586816,
+   "128": 17.29360881447792
+  },
+  "sessions": {
+   "14": 2,
+   "56": 2,
+   "112": 2,
+   "128": 2
+  },
+  "mean_launch_to_exit_s": {
+   "14": 48.2425285445,
+   "56": 19.8733395395,
+   "112": 16.869135726499998,
+   "128": 18.2068347365
+  }
+ },
+ "joblib_threading": {
+  "recommendation_workers": 112,
+  "mean_end_to_end_s": {
+   "14": 43.40066855028272,
+   "56": 18.104721523821354,
+   "112": 17.338498792611063,
+   "128": 19.8783325785771
+  },
+  "sessions": {
+   "14": 2,
+   "56": 2,
+   "112": 2,
+   "128": 2
+  },
+  "mean_launch_to_exit_s": {
+   "14": 44.2723662995,
+   "56": 19.037834879000002,
+   "112": 18.829788471500002,
+   "128": 20.7903163505
+  }
+ },
+ "ray": {
+  "recommendation_workers": 112,
+  "mean_end_to_end_s": {
+   "14": 53.21375291887671,
+   "56": 29.498447868041694,
+   "112": 27.6897764056921,
+   "128": 30.030757611617446
+  },
+  "sessions": {
+   "14": 2,
+   "56": 2,
+   "112": 2,
+   "128": 2
+  },
+  "mean_launch_to_exit_s": {
+   "14": 54.140529675500005,
+   "56": 30.398523405,
+   "112": 28.671169186500002,
+   "128": 30.918475036
+  }
+ }
+}
+RUN n168_k4_joblib_14_r01 a1 exit=0 status=ok e2e=79.4171754475683 80696 ms
+RUN n56_k4_joblib_14_r01 a1 exit=0 status=ok e2e=37.14528996311128 38965 ms
+RUN n168_k1_joblib_14_r01 a1 exit=0 status=ok e2e=29.320797119289637 30160 ms
+RUN n56_k1_joblib_14_r01 a1 exit=0 status=ok e2e=10.94591323286295 11892 ms
+RUN n168_k4_joblib_56_r01 a1 exit=0 status=ok e2e=35.14408018626273 36141 ms
+RUN n56_k4_joblib_56_r01 a1 exit=0 status=ok e2e=16.44865265674889 17546 ms
+RUN n168_k1_joblib_56_r01 a1 exit=0 status=ok e2e=19.252761382609606 23708 ms
+RUN n56_k1_joblib_56_r01 a1 exit=0 status=ok e2e=12.79216680303216 14740 ms
+RUN n168_k4_joblib_112_r01 a1 exit=0 status=ok e2e=25.659526493400335 26779 ms
+RUN n56_k4_joblib_112_r01 a1 exit=0 status=ok e2e=28.620454719290137 29559 ms
+RUN n168_k1_joblib_112_r01 a1 exit=0 status=ok e2e=11.433852802962065 12331 ms
+RUN n56_k1_joblib_112_r01 a1 exit=0 status=ok e2e=13.075624380260706 13773 ms
+RUN n168_k4_joblib_128_r01 a1 exit=0 status=ok e2e=28.315927635878325 29310 ms
+RUN n56_k4_joblib_128_r01 a1 exit=0 status=ok e2e=18.69792192056775 19836 ms
+RUN n168_k1_joblib_128_r01 a1 exit=0 status=ok e2e=12.333779307082295 13174 ms
+RUN n56_k1_joblib_128_r01 a1 exit=0 status=ok e2e=9.820809472352266 10598 ms
+RUN n168_k4_joblib_threading_14_r01 a1 exit=0 status=ok e2e=84.37403360754251 85241 ms
+RUN n56_k4_joblib_threading_14_r01 a1 exit=0 status=ok e2e=29.87868476100266 31087 ms
+RUN n168_k1_joblib_threading_14_r01 a1 exit=0 status=ok e2e=30.4763017129153 33964 ms
+RUN n56_k1_joblib_threading_14_r01 a1 exit=0 status=ok e2e=11.393399761989713 12077 ms
+RUN n168_k4_joblib_threading_56_r01 a1 exit=0 status=ok e2e=29.827220184728503 30851 ms
+RUN n56_k4_joblib_threading_56_r01 a1 exit=0 status=ok e2e=16.196470702067018 18817 ms
+RUN n168_k1_joblib_threading_56_r01 a1 exit=0 status=ok e2e=11.789232648909092 12543 ms
+RUN n56_k1_joblib_threading_56_r01 a1 exit=0 status=ok e2e=8.582232009619474 9359 ms
+RUN n168_k4_joblib_threading_112_r01 a1 exit=0 status=ok e2e=28.08470395952463 29080 ms
+RUN n56_k4_joblib_threading_112_r01 a1 exit=0 status=ok e2e=16.323835430666804 17207 ms
+RUN n168_k1_joblib_threading_112_r01 a1 exit=0 status=ok e2e=13.880049711093307 14767 ms
+RUN n56_k1_joblib_threading_112_r01 a1 exit=0 status=ok e2e=9.68735852651298 10384 ms
+RUN n168_k4_joblib_threading_128_r01 a1 exit=0 status=ok e2e=32.05112735927105 33065 ms
+RUN n56_k4_joblib_threading_128_r01 a1 exit=0 status=ok e2e=17.857331082224846 18743 ms
+RUN n168_k1_joblib_threading_128_r01 a1 exit=0 status=ok e2e=14.171440050005913 14987 ms
+RUN n56_k1_joblib_threading_128_r01 a1 exit=0 status=ok e2e=12.241194797679782 13019 ms
+RUN n168_k4_dask_14_r01 a1 exit=0 status=ok e2e=83.17169399000704 84330 ms
+RUN n56_k4_dask_14_r01 a1 exit=0 status=ok e2e=33.581767136231065 34490 ms
+RUN n168_k1_dask_14_r01 a1 exit=0 status=ok e2e=34.73275480419397 35456 ms
+RUN n56_k1_dask_14_r01 a1 exit=0 status=ok e2e=14.040622308850288 14657 ms
+RUN n168_k4_dask_56_r01 a1 exit=0 status=ok e2e=34.929075106978416 36324 ms
+RUN n56_k4_dask_56_r01 a1 exit=0 status=ok e2e=17.900841677561402 18621 ms
+RUN n168_k1_dask_56_r01 a1 exit=0 status=ok e2e=14.84550735168159 15727 ms
+RUN n56_k1_dask_56_r01 a1 exit=0 status=ok e2e=11.441912306472659 12154 ms
+RUN n168_k4_dask_112_r01 a1 exit=0 status=ok e2e=29.5256236679852 30687 ms
+RUN n56_k4_dask_112_r01 a1 exit=0 status=ok e2e=18.653581453487277 19857 ms
+RUN n168_k1_dask_112_r01 a1 exit=0 status=ok e2e=18.36476649530232 21463 ms
+RUN n56_k1_dask_112_r01 a1 exit=0 status=ok e2e=13.150727301836014 13797 ms
+RUN n168_k4_dask_128_r01 a1 exit=0 status=ok e2e=32.07556498982012 38316 ms
+RUN n56_k4_dask_128_r01 a1 exit=0 status=ok e2e=22.13245185650885 22903 ms
+RUN n168_k1_dask_128_r01 a1 exit=0 status=ok e2e=19.61705733835697 20428 ms
+RUN n56_k1_dask_128_r01 a1 exit=0 status=ok e2e=15.365655580535531 16234 ms
+RUN n168_k4_ray_14_r01 a1 exit=0 status=ok e2e=90.92668763920665 91826 ms
+RUN n56_k4_ray_14_r01 a1 exit=0 status=ok e2e=41.340692318975925 42177 ms
+RUN n168_k1_ray_14_r01 a1 exit=0 status=ok e2e=35.02740794233978 35907 ms
+RUN n56_k1_ray_14_r01 a1 exit=0 status=ok e2e=22.158603051677346 22891 ms
+RUN n168_k4_ray_56_r01 a1 exit=0 status=ok e2e=41.19879052974284 42199 ms
+RUN n56_k4_ray_56_r01 a1 exit=0 status=ok e2e=28.17157069221139 29007 ms
+RUN n168_k1_ray_56_r01 a1 exit=0 status=ok e2e=24.762154422700405 25582 ms
+RUN n56_k1_ray_56_r01 a1 exit=0 status=ok e2e=20.003581726923585 20613 ms
+RUN n168_k4_ray_112_r01 a1 exit=0 status=ok e2e=37.88547995686531 38816 ms
+RUN n56_k4_ray_112_r01 a1 exit=0 status=ok e2e=27.117726420983672 27981 ms
+RUN n168_k1_ray_112_r01 a1 exit=0 status=ok e2e=23.018911723047495 23811 ms
+RUN n56_k1_ray_112_r01 a1 exit=0 status=ok e2e=21.229591185227036 21864 ms
+RUN n168_k4_ray_128_r01 a1 exit=0 status=ok e2e=43.8315385337919 44906 ms
+RUN n56_k4_ray_128_r01 a1 exit=0 status=ok e2e=28.139409629628062 28973 ms
+RUN n168_k1_ray_128_r01 a1 exit=0 status=ok e2e=24.427295107394457 25521 ms
+RUN n56_k1_ray_128_r01 a1 exit=0 status=ok e2e=22.086856922134757 22963 ms
+RUN n56_k4_joblib_threading_56_r02 a1 exit=0 status=ok e2e=13.551792023703456 14534 ms
+RUN n168_k1_joblib_threading_56_r02 a1 exit=0 status=ok e2e=10.850087387487292 13088 ms
+RUN n56_k1_joblib_threading_56_r02 a1 exit=0 status=ok e2e=6.629704823717475 7435 ms
+RUN n168_k4_joblib_threading_56_r02 a1 exit=0 status=ok e2e=30.271279338747263 31406 ms
+RUN n56_k4_joblib_threading_112_r02 a1 exit=0 status=ok e2e=16.30125016346574 17186 ms
+RUN n168_k1_joblib_threading_112_r02 a1 exit=0 status=ok e2e=13.412459768354893 14206 ms
+RUN n56_k1_joblib_threading_112_r02 a1 exit=0 status=ok e2e=10.38483220525086 11255 ms
+RUN n168_k4_joblib_threading_112_r02 a1 exit=0 status=ok e2e=27.753547566011548 29178 ms
+RUN n56_k4_joblib_threading_128_r02 a1 exit=0 status=ok e2e=16.497750896960497 17879 ms
+RUN n168_k1_joblib_threading_128_r02 a1 exit=0 status=ok e2e=13.871484445407987 15018 ms
+RUN n56_k1_joblib_threading_128_r02 a1 exit=0 status=ok e2e=11.533062268048525 12475 ms
+RUN n168_k4_joblib_threading_128_r02 a1 exit=0 status=ok e2e=29.576851615682244 30528 ms
+RUN n56_k4_joblib_threading_14_r02 a1 exit=0 status=ok e2e=29.326927304267883 30136 ms
+RUN n168_k1_joblib_threading_14_r02 a1 exit=0 status=ok e2e=23.61054280027747 24424 ms
+RUN n56_k1_joblib_threading_14_r02 a1 exit=0 status=ok e2e=10.438724555075169 11348 ms
+RUN n168_k4_joblib_threading_14_r02 a1 exit=0 status=ok e2e=75.80821613781154 76726 ms
+RUN n56_k4_dask_56_r02 a1 exit=0 status=ok e2e=17.450034694746137 18366 ms
+RUN n168_k1_dask_56_r02 a1 exit=0 status=ok e2e=14.407388221472502 15351 ms
+RUN n56_k1_dask_56_r02 a1 exit=0 status=ok e2e=11.393637781962752 12213 ms
+RUN n168_k4_dask_56_r02 a1 exit=0 status=ok e2e=33.64144396968186 34599 ms
+RUN n56_k4_dask_112_r02 a1 exit=0 status=ok e2e=19.403063248842955 20292 ms
+RUN n168_k1_dask_112_r02 a1 exit=0 status=ok e2e=14.811380315572023 15593 ms
+RUN n56_k1_dask_112_r02 a1 exit=0 status=ok e2e=12.240884125232697 12918 ms
+RUN n168_k4_dask_112_r02 a1 exit=0 status=ok e2e=28.879467610269785 30636 ms
+RUN n56_k4_dask_128_r02 a1 exit=0 status=ok e2e=19.797495836392045 20516 ms
+RUN n168_k1_dask_128_r02 a1 exit=0 status=ok e2e=16.31244768202305 17106 ms
+RUN n56_k1_dask_128_r02 a1 exit=0 status=ok e2e=13.34428727068007 14087 ms
+RUN n168_k4_dask_128_r02 a1 exit=0 status=ok e2e=31.820411160588264 33024 ms
+RUN n56_k4_dask_14_r02 a1 exit=0 status=ok e2e=33.4736562371254 34416 ms
+RUN n168_k1_dask_14_r02 a1 exit=0 status=ok e2e=26.163213020190597 26994 ms
+RUN n56_k1_dask_14_r02 a1 exit=0 status=ok e2e=13.489869458600879 14144 ms
+STOP before n168_k4_dask_14_r02: needs 129s, 101s left

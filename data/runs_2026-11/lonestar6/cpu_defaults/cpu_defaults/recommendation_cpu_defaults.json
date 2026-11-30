@@ -1,0 +1,84 @@
+{
+ "utc": "2026-11-23T21:58:19Z",
+ "rule": "lowest mean end_to_end_seconds at N=112, K=3, 112 slots",
+ "status": {
+  "cal_n112_k3_dask_benchmark_s1": "ok",
+  "cal_n112_k3_dask_benchmark_s2": "ok",
+  "cal_n112_k3_dask_default_s1": "ok",
+  "cal_n112_k3_dask_default_s2": "ok",
+  "cal_n112_k3_joblib_benchmark_s1": "ok",
+  "cal_n112_k3_joblib_benchmark_s2": "ok",
+  "cal_n112_k3_joblib_default_s1": "ok",
+  "cal_n112_k3_joblib_default_s2": "ok",
+  "cal_n112_k3_joblib_threading_benchmark_s1": "ok",
+  "cal_n112_k3_joblib_threading_benchmark_s2": "ok",
+  "cal_n112_k3_joblib_threading_default_s1": "ok",
+  "cal_n112_k3_joblib_threading_default_s2": "ok",
+  "cal_n112_k3_ray_benchmark_s1": "ok",
+  "cal_n112_k3_ray_benchmark_s2": "ok",
+  "cal_n112_k3_ray_default_s1": "ok",
+  "cal_n112_k3_ray_default_s2": "ok"
+ },
+ "methods": {
+  "dask": {
+   "pick": "default",
+   "mean_end_to_end_s": {
+    "benchmark": 20.08570786647033,
+    "default": 17.49993919651024
+   },
+   "sessions": {
+    "benchmark": 2,
+    "default": 2
+   },
+   "mean_launch_to_exit_s": {
+    "benchmark": 21.448459530500003,
+    "default": 18.901847725
+   }
+  },
+  "joblib": {
+   "pick": "default",
+   "mean_end_to_end_s": {
+    "benchmark": 17.8854706765851,
+    "default": 16.76227560103871
+   },
+   "sessions": {
+    "benchmark": 2,
+    "default": 2
+   },
+   "mean_launch_to_exit_s": {
+    "benchmark": 19.384852792,
+    "default": 19.9249507675
+   }
+  },
+  "joblib_threading": {
+   "pick": "default",
+   "mean_end_to_end_s": {
+    "benchmark": 18.9709639250068,
+    "default": 17.633901571505703
+   },
+   "sessions": {
+    "benchmark": 2,
+    "default": 2
+   },
+   "mean_launch_to_exit_s": {
+    "benchmark": 20.1834344015,
+    "default": 18.770696123500002
+   }
+  },
+  "ray": {
+   "pick": "default",
+   "mean_end_to_end_s": {
+    "benchmark": 29.06635939248372,
+    "default": 28.669923478504643
+   },
+   "sessions": {
+    "benchmark": 2,
+    "default": 2
+   },
+   "mean_launch_to_exit_s": {
+    "benchmark": 30.080159158500003,
+    "default": 29.8640479035
+   }
+  }
+ }
+}

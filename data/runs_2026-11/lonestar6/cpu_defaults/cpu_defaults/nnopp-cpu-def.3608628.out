@@ -1,0 +1,189 @@
+JOB 3608628 start 2026-11-23T21:50:58Z host c310-006.ls6.tacc.utexas.edu
+md5: a1a25b35536d5d9afa97e567ea1adabf  /scratch/08447/<user>/nnopp-ext-ls6/cpu/src/benchmark_harness_cputime.py | b83a411ca7bcc985e6f8543404b8a3ae  /scratch/08447/<user>/nnopp-usefulness/cpu_defaults/code/benchmark_harness_cputime_settings.py
+utc 2026-11-23T21:50:58Z job 3608628 host c310-006.ls6.tacc.utexas.edu
+a1a25b35536d5d9afa97e567ea1adabf  /scratch/08447/<user>/nnopp-ext-ls6/cpu/src/benchmark_harness_cputime.py
+b83a411ca7bcc985e6f8543404b8a3ae  /scratch/08447/<user>/nnopp-usefulness/cpu_defaults/code/benchmark_harness_cputime_settings.py
+joblib 1.5.3 Parallel (self, n_jobs=default(None), backend=default(None), return_as='list', verbose=default(0), timeout=None, pre_dispatch='2 * n_jobs', batch_size='auto', temp_folder=default(None), max_nbytes=default('1M'), mmap_mode=default('r'), prefer=default(None), require=default(None), **backend_kwargs)
+dask 2026.8.0 distributed 2026.8.0 nprocesses_nthreads(112) = (14, 8)
+LocalCluster (self, name=None, n_workers=None, threads_per_worker=None, processes=None, loop=None, start=None, host=None, ip=None, scheduler_port=0, silence_logs=30, dashboard_address=':8787', worker_dashboard_address=None, services=None, worker_services=None, service_kwargs=None, asynchronous=False, security=None, protocol=None, blocked_handlers=None, interface=None, worker_class=None, scheduler_kwargs=None, scheduler_sync_interval=1, **worker_kwargs)
+worker-saturation 1.1 work-stealing True
+ray 2.58.0 sklearn 1.8.0
+RUN pre_n56_k1_joblib_default a1 exit=0 status=ok e2e=10.572122653014958 11963 ms
+RUN pre_n56_k1_joblib_threading_default a1 exit=0 status=ok e2e=11.037830977002159 12126 ms
+RUN pre_n56_k1_dask_default a1 exit=0 status=ok e2e=11.78719118097797 13146 ms
+RUN pre_n56_k1_ray_default a1 exit=0 status=ok e2e=28.973172361031175 30193 ms
+RUN cal_n112_k3_joblib_benchmark_s1 a1 exit=0 status=ok e2e=19.14054549508728 20737 ms
+RUN cal_n112_k3_joblib_default_s1 a1 exit=0 status=ok e2e=17.71020534611307 22960 ms
+RUN cal_n112_k3_joblib_threading_benchmark_s1 a1 exit=0 status=ok e2e=19.37865484203212 20869 ms
+RUN cal_n112_k3_joblib_threading_default_s1 a1 exit=0 status=ok e2e=18.406966651091352 19680 ms
+RUN cal_n112_k3_dask_benchmark_s1 a1 exit=0 status=ok e2e=20.143989260075614 21098 ms
+RUN cal_n112_k3_dask_default_s1 a1 exit=0 status=ok e2e=16.998981043929234 18229 ms
+RUN cal_n112_k3_ray_benchmark_s1 a1 exit=0 status=ok e2e=29.109114524908364 30306 ms
+RUN cal_n112_k3_ray_default_s1 a1 exit=0 status=ok e2e=28.901544366963208 29882 ms
+RUN cal_n112_k3_joblib_threading_default_s2 a1 exit=0 status=ok e2e=16.860836491920054 17861 ms
+RUN cal_n112_k3_joblib_threading_benchmark_s2 a1 exit=0 status=ok e2e=18.56327300798148 19497 ms
+RUN cal_n112_k3_dask_default_s2 a1 exit=0 status=ok e2e=18.000897349091247 19573 ms
+RUN cal_n112_k3_dask_benchmark_s2 a1 exit=0 status=ok e2e=20.027426472865045 21798 ms
+RUN cal_n112_k3_ray_default_s2 a1 exit=0 status=ok e2e=28.438302590046078 29845 ms
+RUN cal_n112_k3_ray_benchmark_s2 a1 exit=0 status=ok e2e=29.023604260059074 29854 ms
+RUN cal_n112_k3_joblib_default_s2 a1 exit=0 status=ok e2e=15.814345855964348 16889 ms
+RUN cal_n112_k3_joblib_benchmark_s2 a1 exit=0 status=ok e2e=16.63039585808292 18032 ms
+{
+ "dask": {
+  "pick": "default",
+  "mean_end_to_end_s": {
+   "benchmark": 20.08570786647033,
+   "default": 17.49993919651024
+  },
+  "sessions": {
+   "benchmark": 2,
+   "default": 2
+  },
+  "mean_launch_to_exit_s": {
+   "benchmark": 21.448459530500003,
+   "default": 18.901847725
+  }
+ },
+ "joblib": {
+  "pick": "default",
+  "mean_end_to_end_s": {
+   "benchmark": 17.8854706765851,
+   "default": 16.76227560103871
+  },
+  "sessions": {
+   "benchmark": 2,
+   "default": 2
+  },
+  "mean_launch_to_exit_s": {
+   "benchmark": 19.384852792,
+   "default": 19.9249507675
+  }
+ },
+ "joblib_threading": {
+  "pick": "default",
+  "mean_end_to_end_s": {
+   "benchmark": 18.9709639250068,
+   "default": 17.633901571505703
+  },
+  "sessions": {
+   "benchmark": 2,
+   "default": 2
+  },
+  "mean_launch_to_exit_s": {
+   "benchmark": 20.1834344015,
+   "default": 18.770696123500002
+  }
+ },
+ "ray": {
+  "pick": "default",
+  "mean_end_to_end_s": {
+   "benchmark": 29.06635939248372,
+   "default": 28.669923478504643
+  },
+  "sessions": {
+   "benchmark": 2,
+   "default": 2
+  },
+  "mean_launch_to_exit_s": {
+   "benchmark": 30.080159158500003,
+   "default": 29.8640479035
+  }
+ }
+}
+RUN n168_k4_joblib_benchmark_r01 a1 exit=0 status=ok e2e=26.61066286196001 28315 ms
+RUN n56_k4_joblib_benchmark_r01 a1 exit=0 status=ok e2e=17.29743866692297 18364 ms
+RUN n168_k1_joblib_benchmark_r01 a1 exit=0 status=ok e2e=12.080648041097447 13092 ms
+RUN n56_k1_joblib_benchmark_r01 a1 exit=0 status=ok e2e=9.598598371027038 10572 ms
+RUN n168_k4_joblib_default_r01 a1 exit=0 status=ok e2e=26.072064901934937 28805 ms
+RUN n56_k4_joblib_default_r01 a1 exit=0 status=ok e2e=17.758586574112996 19399 ms
+RUN n168_k1_joblib_default_r01 a1 exit=0 status=ok e2e=13.382614912930876 14697 ms
+RUN n56_k1_joblib_default_r01 a1 exit=0 status=ok e2e=11.457866932963952 12342 ms
+RUN n168_k4_joblib_threading_benchmark_r01 a1 exit=0 status=ok e2e=31.241643595974892 33022 ms
+RUN n56_k4_joblib_threading_benchmark_r01 a1 exit=0 status=ok e2e=18.2975867530331 19274 ms
+RUN n168_k1_joblib_threading_benchmark_r01 a1 exit=0 status=ok e2e=12.943945541977882 16320 ms
+RUN n56_k1_joblib_threading_benchmark_r01 a1 exit=0 status=ok e2e=9.58238507504575 10706 ms
+RUN n168_k4_joblib_threading_default_r01 a1 exit=0 status=ok e2e=30.937839521095157 32076 ms
+RUN n56_k4_joblib_threading_default_r01 a1 exit=0 status=ok e2e=17.697045146021992 18824 ms
+RUN n168_k1_joblib_threading_default_r01 a1 exit=0 status=ok e2e=13.062622057041153 13986 ms
+RUN n56_k1_joblib_threading_default_r01 a1 exit=0 status=ok e2e=9.635506900027394 10756 ms
+RUN n168_k4_dask_benchmark_r01 a1 exit=0 status=ok e2e=30.836962842848152 32116 ms
+RUN n56_k4_dask_benchmark_r01 a1 exit=0 status=ok e2e=20.75362103804946 21743 ms
+RUN n168_k1_dask_benchmark_r01 a1 exit=0 status=ok e2e=17.07500207819976 18131 ms
+RUN n56_k1_dask_benchmark_r01 a1 exit=0 status=ok e2e=12.44611664605327 13310 ms
+RUN n168_k4_dask_default_r01 a1 exit=0 status=ok e2e=27.266225632978603 28616 ms
+RUN n56_k4_dask_default_r01 a1 exit=0 status=ok e2e=17.498914260882884 19490 ms
+RUN n168_k1_dask_default_r01 a1 exit=0 status=ok e2e=12.79788630316034 14459 ms
+RUN n56_k1_dask_default_r01 a1 exit=0 status=ok e2e=10.884927708189934 11812 ms
+RUN n168_k4_ray_benchmark_r01 a1 exit=0 status=ok e2e=38.185030770953745 39338 ms
+RUN n56_k4_ray_benchmark_r01 a1 exit=0 status=ok e2e=28.343144724844024 29808 ms
+RUN n168_k1_ray_benchmark_r01 a1 exit=0 status=ok e2e=24.561768129002303 25598 ms
+RUN n56_k1_ray_benchmark_r01 a1 exit=0 status=ok e2e=21.679716447833925 22918 ms
+RUN n168_k4_ray_default_r01 a1 exit=0 status=ok e2e=38.74475922691636 42551 ms
+RUN n56_k4_ray_default_r01 a1 exit=0 status=ok e2e=29.50595108908601 31025 ms
+RUN n168_k1_ray_default_r01 a1 exit=0 status=ok e2e=24.28175443294458 25343 ms
+RUN n56_k1_ray_default_r01 a1 exit=0 status=ok e2e=21.407596583943814 22415 ms
+RUN n56_k4_joblib_threading_default_r02 a1 exit=0 status=ok e2e=16.95176612609066 17878 ms
+RUN n168_k1_joblib_threading_default_r02 a1 exit=0 status=ok e2e=13.500938239973038 14539 ms
+RUN n56_k1_joblib_threading_default_r02 a1 exit=0 status=ok e2e=10.790435468079522 11549 ms
+RUN n168_k4_joblib_threading_default_r02 a1 exit=0 status=ok e2e=30.729788971832022 32002 ms
+RUN n56_k4_joblib_threading_benchmark_r02 a1 exit=0 status=ok e2e=16.845585751114413 18088 ms
+RUN n168_k1_joblib_threading_benchmark_r02 a1 exit=0 status=ok e2e=14.064556677825749 16424 ms
+RUN n56_k1_joblib_threading_benchmark_r02 a1 exit=0 status=ok e2e=9.731227573007345 10630 ms
+RUN n168_k4_joblib_threading_benchmark_r02 a1 exit=0 status=ok e2e=28.510244501987472 29750 ms
+RUN n56_k4_dask_default_r02 a1 exit=0 status=ok e2e=17.499006232013926 18631 ms
+RUN n168_k1_dask_default_r02 a1 exit=0 status=ok e2e=13.195872340817004 14324 ms
+RUN n56_k1_dask_default_r02 a1 exit=0 status=ok e2e=10.483510009013116 11348 ms
+RUN n168_k4_dask_default_r02 a1 exit=0 status=ok e2e=28.130810211179778 29261 ms
+RUN n56_k4_dask_benchmark_r02 a1 exit=0 status=ok e2e=20.611018616938964 22022 ms
+RUN n168_k1_dask_benchmark_r02 a1 exit=0 status=ok e2e=15.409820299129933 16587 ms
+RUN n56_k1_dask_benchmark_r02 a1 exit=0 status=ok e2e=12.591721206204966 13390 ms
+RUN n168_k4_dask_benchmark_r02 a1 exit=0 status=ok e2e=30.87616615393199 32027 ms
+RUN n56_k4_ray_default_r02 a1 exit=0 status=ok e2e=27.7771313150879 29471 ms
+RUN n168_k1_ray_default_r02 a1 exit=0 status=ok e2e=24.096075017936528 26214 ms
+RUN n56_k1_ray_default_r02 a1 exit=0 status=ok e2e=21.48782604187727 22668 ms
+RUN n168_k4_ray_default_r02 a1 exit=0 status=ok e2e=39.90571300312877 41493 ms
+RUN n56_k4_ray_benchmark_r02 a1 exit=0 status=ok e2e=28.257820301922038 29264 ms
+RUN n168_k1_ray_benchmark_r02 a1 exit=0 status=ok e2e=23.947728374041617 24896 ms
+RUN n56_k1_ray_benchmark_r02 a1 exit=0 status=ok e2e=21.37141536618583 22516 ms
+RUN n168_k4_ray_benchmark_r02 a1 exit=0 status=ok e2e=38.165871631819755 39578 ms
+RUN n56_k4_joblib_default_r02 a1 exit=0 status=ok e2e=16.659635678865016 17706 ms
+RUN n168_k1_joblib_default_r02 a1 exit=0 status=ok e2e=11.601512386929244 12639 ms
+RUN n56_k1_joblib_default_r02 a1 exit=0 status=ok e2e=9.689733191160485 10510 ms
+RUN n168_k4_joblib_default_r02 a1 exit=0 status=ok e2e=25.329110210062936 26438 ms
+RUN n56_k4_joblib_benchmark_r02 a1 exit=0 status=ok e2e=16.986344318836927 18270 ms
+RUN n168_k1_joblib_benchmark_r02 a1 exit=0 status=ok e2e=11.866764381993562 12901 ms
+RUN n56_k1_joblib_benchmark_r02 a1 exit=0 status=ok e2e=9.430155290057883 10330 ms
+RUN n168_k4_joblib_benchmark_r02 a1 exit=0 status=ok e2e=26.073061584029347 27445 ms
+RUN n168_k1_dask_benchmark_r03 a1 exit=0 status=ok e2e=14.989407640183344 15979 ms
+RUN n56_k1_dask_benchmark_r03 a1 exit=0 status=ok e2e=13.655787548050284 14796 ms
+RUN n168_k4_dask_benchmark_r03 a1 exit=0 status=ok e2e=31.44940792582929 32963 ms
+RUN n56_k4_dask_benchmark_r03 a1 exit=0 status=ok e2e=20.081923997029662 21246 ms
+RUN n168_k1_dask_default_r03 a1 exit=0 status=ok e2e=13.447848337003961 14373 ms
+RUN n56_k1_dask_default_r03 a1 exit=0 status=ok e2e=10.735681868856773 11699 ms
+RUN n168_k4_dask_default_r03 a1 exit=0 status=ok e2e=26.061151809990406 27354 ms
+RUN n56_k4_dask_default_r03 a1 exit=0 status=ok e2e=17.447983121033758 18459 ms
+RUN n168_k1_ray_benchmark_r03 a1 exit=0 status=ok e2e=24.142318452941254 26430 ms
+RUN n56_k1_ray_benchmark_r03 a1 exit=0 status=ok e2e=21.573149038944393 22802 ms
+RUN n168_k4_ray_benchmark_r03 a1 exit=0 status=ok e2e=43.00032098707743 44245 ms
+RUN n56_k4_ray_benchmark_r03 a1 exit=0 status=ok e2e=30.492980611976236 31612 ms
+RUN n168_k1_ray_default_r03 a1 exit=0 status=ok e2e=25.619711400941014 26561 ms
+RUN n56_k1_ray_default_r03 a1 exit=0 status=ok e2e=22.03876673290506 22831 ms
+RUN n168_k4_ray_default_r03 a1 exit=0 status=ok e2e=38.51387559622526 39551 ms
+RUN n56_k4_ray_default_r03 a1 exit=0 status=ok e2e=27.909459708957 28819 ms
+RUN n168_k1_joblib_benchmark_r03 a1 exit=0 status=ok e2e=11.81118082604371 13403 ms
+RUN n56_k1_joblib_benchmark_r03 a1 exit=0 status=ok e2e=10.118434322997928 10932 ms
+RUN n168_k4_joblib_benchmark_r03 a1 exit=0 status=ok e2e=25.55603207903914 26671 ms
+RUN n56_k4_joblib_benchmark_r03 a1 exit=0 status=ok e2e=16.52128177904524 17615 ms
+RUN n168_k1_joblib_default_r03 a1 exit=0 status=ok e2e=12.385401183040813 14958 ms
+RUN n56_k1_joblib_default_r03 a1 exit=0 status=ok e2e=9.608506476972252 10446 ms
+RUN n168_k4_joblib_default_r03 a1 exit=0 status=ok e2e=25.39782397192903 26798 ms
+RUN n56_k4_joblib_default_r03 a1 exit=0 status=ok e2e=16.918885023798794 19720 ms
+RUN n168_k1_joblib_threading_benchmark_r03 a1 exit=0 status=ok e2e=14.47279749205336 15482 ms
+RUN n56_k1_joblib_threading_benchmark_r03 a1 exit=0 status=ok e2e=11.163376505021006 12289 ms
+RUN n168_k4_joblib_threading_benchmark_r03 a1 exit=0 status=ok e2e=31.02192761306651 32241 ms
+RUN n56_k4_joblib_threading_benchmark_r03 a1 exit=0 status=ok e2e=19.014776796102524 20060 ms
+RUN n168_k1_joblib_threading_default_r03 a1 exit=0 status=ok e2e=14.403867556946352 15513 ms
+RUN n56_k1_joblib_threading_default_r03 a1 exit=0 status=ok e2e=9.985044922912493 10827 ms
+RUN n168_k4_joblib_threading_default_r03 a1 exit=0 status=ok e2e=29.53141233115457 30616 ms
+RUN n56_k4_joblib_threading_default_r03 a1 exit=0 status=ok e2e=18.699587784009054 19592 ms
+ALL DONE 2026-11-23T22:33:23Z runs=116

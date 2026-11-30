@@ -1,0 +1,445 @@
+{
+  "accepted": true,
+  "bound_artifacts": [
+    {
+      "archive": "stampede3-h100",
+      "capsule_id": "p6-archive-bg-d6d4e4a19802193f66110766",
+      "locator": "execution/failure_report.json",
+      "role": null,
+      "sha256": "1ddf8dc80c1901d785554ed19ae86011f8b7371b6392a0ab20c5237e190a1c06",
+      "size_bytes": 1254
+    },
+    {
+      "archive": "stampede3-h100",
+      "capsule_id": "p6-archive-bg-d6d4e4a19802193f66110766",
+      "locator": "execution/power_samples.csv",
+      "role": null,
+      "sha256": "68a9b47c4389f7a4d9394e8dc079f8eba44c662f5571c2810b3815c4a6959055",
+      "size_bytes": 138
+    },
+    {
+      "archive": "stampede3-h100",
+      "capsule_id": "p6-archive-bg-d6d4e4a19802193f66110766",
+      "locator": "execution/run_manifest.json",
+      "role": null,
+      "sha256": "2b128db2105587738eef8c0bcc83f6ab06a437271a29ac02600bf68080e1ea62",
+      "size_bytes": 1626
+    },
+    {
+      "archive": "stampede3-h100",
+      "capsule_id": "p6-archive-bg-402a91b0b4ad0da9670f4c50",
+      "locator": "execution/failure_report.json",
+      "role": null,
+      "sha256": "1ddf8dc80c1901d785554ed19ae86011f8b7371b6392a0ab20c5237e190a1c06",
+      "size_bytes": 1254
+    },
+    {
+      "archive": "stampede3-h100",
+      "capsule_id": "p6-archive-bg-402a91b0b4ad0da9670f4c50",
+      "locator": "execution/power_samples.csv",
+      "role": null,
+      "sha256": "a813ce73cae8b40696122d7505c9cd22bb8a42d8dade4f4cb16eace67099a288",
+      "size_bytes": 83
+    },
+    {
+      "archive": "stampede3-h100",
+      "capsule_id": "p6-archive-bg-402a91b0b4ad0da9670f4c50",
+      "locator": "execution/run_manifest.json",
+      "role": null,
+      "sha256": "f546a9bf2fc8914420b160c5d6656fd1ca07c134becfde6338ea516d57bf8084",
+      "size_bytes": 1626
+    },
+    {
+      "archive": "stampede3-h100",
+      "capsule_id": "p6-archive-bg-3ef454faa82ad92bd90cd24b",
+      "locator": "execution/failure_report.json",
+      "role": null,
+      "sha256": "1ddf8dc80c1901d785554ed19ae86011f8b7371b6392a0ab20c5237e190a1c06",
+      "size_bytes": 1254
+    },
+    {
+      "archive": "stampede3-h100",
+      "capsule_id": "p6-archive-bg-3ef454faa82ad92bd90cd24b",
+      "locator": "execution/power_samples.csv",
+      "role": null,
+      "sha256": "44f14f4c8b3a09b3f06d1a5334c22deb51b35a10dfcbe55bf68c794197173165",
+      "size_bytes": 105
+    },
+    {
+      "archive": "stampede3-h100",
+      "capsule_id": "p6-archive-bg-3ef454faa82ad92bd90cd24b",
+      "locator": "execution/run_manifest.json",
+      "role": null,
+      "sha256": "94bc40d538a092a5dd9438213dd95d4a11028abbabc8a35db0f1d6bb7498d2fb",
+      "size_bytes": 1626
+    }
+  ],
+  "bound_capsule_hashes": [
+    {
+      "capsule_hash": "556d1dffea1e4b2ade907a363efb341389dededb9afa92bf729efd0b8b016277",
+      "capsule_id": "p6-archive-bg-d6d4e4a19802193f66110766"
+    },
+    {
+      "capsule_hash": "d4381c5cd5bbce0079fc16cdc8dc452524928226a9073635febc1292532d20db",
+      "capsule_id": "p6-archive-bg-402a91b0b4ad0da9670f4c50"
+    },
+    {
+      "capsule_hash": "149e0da4813d1bb6d823464a98a4127270a7cda6025070bb5ca7f3c934c30129",
+      "capsule_id": "p6-archive-bg-3ef454faa82ad92bd90cd24b"
+    }
+  ],
+  "bound_capsule_ids": [
+    "p6-archive-bg-d6d4e4a19802193f66110766",
+    "p6-archive-bg-402a91b0b4ad0da9670f4c50",
+    "p6-archive-bg-3ef454faa82ad92bd90cd24b"
+  ],
+  "checks": [
+    {
+      "code": "ARTIFACT_INTEGRITY",
+      "details": {
+        "capsule_count": 3
+      },
+      "status": "pass"
+    },
+    {
+      "code": "FIXED_FIELD_MISMATCH",
+      "details": {
+        "fields": [
+          "software.collective_library",
+          "software.framework",
+          "topology.devices_per_node",
+          "topology.node_count",
+          "topology.world_size",
+          "transport.observed_backend",
+          "transport.requested_backend",
+          "workload.model",
+          "workload.per_rank_batch_size",
+          "workload.precision",
+          "workload.sequence_length",
+          "workload.workload_hash"
+        ],
+        "required_values": {
+          "software.collective_library": {
+            "name": "nccl",
+            "version": null
+          },
+          "software.framework": {
+            "name": "pytorch",
+            "python": "3.12.11",
+            "runtime": null,
+            "version": "2.11.0+cu128"
+          },
+          "topology.devices_per_node": 4,
+          "topology.node_count": 2,
+          "topology.world_size": 8,
+          "transport.observed_backend": "nccl",
+          "transport.requested_backend": "nccl",
+          "workload.model": {
+            "hidden_size": 512,
+            "mlp_ratio": 4,
+            "name": "TinyTransformerLM",
+            "num_heads": 8,
+            "num_layers": 6,
+            "vocab_size": 8192
+          },
+          "workload.per_rank_batch_size": 8,
+          "workload.precision": "bf16",
+          "workload.sequence_length": 1024,
+          "workload.workload_hash": "38b218e87ae286c663819a52f3096aa67099a92b1654f9f4214ebc943b40e3ef"
+        }
+      },
+      "status": "pass"
+    },
+    {
+      "code": "UNDECLARED_VARIATION",
+      "details": {
+        "changed_fields_declared": true
+      },
+      "status": "pass"
+    },
+    {
+      "code": "RANK_SEMANTICS_MISMATCH",
+      "details": {
+        "values": {
+          "p6-archive-bg-3ef454faa82ad92bd90cd24b": "card",
+          "p6-archive-bg-402a91b0b4ad0da9670f4c50": "card",
+          "p6-archive-bg-d6d4e4a19802193f66110766": "card"
+        }
+      },
+      "status": "pass"
+    },
+    {
+      "code": "SCALING_CONTRACT_MISMATCH",
+      "details": {
+        "errors": [],
+        "regime": "none"
+      },
+      "status": "pass"
+    },
+    {
+      "code": "PLANNED_RESOLVED_MISMATCH",
+      "details": {
+        "resolved_fields_used": true
+      },
+      "status": "pass"
+    },
+    {
+      "code": "TRANSPORT_MISMATCH",
+      "details": {
+        "observed": {
+          "p6-archive-bg-3ef454faa82ad92bd90cd24b": null,
+          "p6-archive-bg-402a91b0b4ad0da9670f4c50": null,
+          "p6-archive-bg-d6d4e4a19802193f66110766": null
+        },
+        "required": null
+      },
+      "status": "pass"
+    },
+    {
+      "code": "UNIT_MISMATCH",
+      "details": {
+        "unit": "state"
+      },
+      "status": "pass"
+    },
+    {
+      "code": "ARITHMETIC_MISMATCH",
+      "details": {
+        "errors": [],
+        "formula": "support_state"
+      },
+      "status": "pass"
+    },
+    {
+      "code": "STATISTICS_MISMATCH",
+      "details": {
+        "errors": [],
+        "group_sizes": {
+          "ordered": 3
+        },
+        "method": "none",
+        "minimum_repeats": 3
+      },
+      "status": "pass"
+    },
+    {
+      "code": "MEASUREMENT_BOUNDARY_MISMATCH",
+      "details": {
+        "state": "uniformly_unrecorded"
+      },
+      "status": "pass"
+    },
+    {
+      "code": "SUPPORT_STATE_MISMATCH",
+      "details": {
+        "required": "unsupported_configuration",
+        "states": {
+          "p6-archive-bg-3ef454faa82ad92bd90cd24b": "unsupported_configuration",
+          "p6-archive-bg-402a91b0b4ad0da9670f4c50": "unsupported_configuration",
+          "p6-archive-bg-d6d4e4a19802193f66110766": "unsupported_configuration"
+        }
+      },
+      "status": "pass"
+    }
+  ],
+  "claim_hash": "b9606fd8169f672e472db4aaf5c4b7e3e9f43db9bfff1a9f43fef5481efeaef7",
+  "claim_id": "p6_coverage_stampede_h100_pp_unsupported",
+  "compatibility_class": "audit-only",
+  "compiler_version": "1.0.0",
+  "contract": {
+    "allowed_to_vary": [
+      "planned_vs_resolved"
+    ],
+    "bindings": {
+      "ordered_capsule_ids": [
+        "p6-archive-bg-d6d4e4a19802193f66110766",
+        "p6-archive-bg-402a91b0b4ad0da9670f4c50",
+        "p6-archive-bg-3ef454faa82ad92bd90cd24b"
+      ]
+    },
+    "claim_id": "p6_coverage_stampede_h100_pp_unsupported",
+    "estimator": {
+      "name": "identity"
+    },
+    "hold_constant": [
+      "software.collective_library",
+      "software.framework",
+      "topology.devices_per_node",
+      "topology.node_count",
+      "topology.world_size",
+      "transport.observed_backend",
+      "transport.requested_backend",
+      "workload.model",
+      "workload.per_rank_batch_size",
+      "workload.precision",
+      "workload.sequence_length",
+      "workload.workload_hash"
+    ],
+    "metric": {
+      "direction": "identity",
+      "expression": "uniform resolved support state over bound executions",
+      "kind": "support_state",
+      "source_field": "outcome.status",
+      "unit": "state"
+    },
+    "permitted_interpretation": {
+      "support_state": "unsupported_configuration",
+      "text": "Resolved support state for the Stampede3 H100 PP unsupported matrix cell.",
+      "transport": null
+    },
+    "required_values": {
+      "software.collective_library": {
+        "name": "nccl",
+        "version": null
+      },
+      "software.framework": {
+        "name": "pytorch",
+        "python": "3.12.11",
+        "runtime": null,
+        "version": "2.11.0+cu128"
+      },
+      "topology.devices_per_node": 4,
+      "topology.node_count": 2,
+      "topology.world_size": 8,
+      "transport.observed_backend": "nccl",
+      "transport.requested_backend": "nccl",
+      "workload.model": {
+        "hidden_size": 512,
+        "mlp_ratio": 4,
+        "name": "TinyTransformerLM",
+        "num_heads": 8,
+        "num_layers": 6,
+        "vocab_size": 8192
+      },
+      "workload.per_rank_batch_size": 8,
+      "workload.precision": "bf16",
+      "workload.sequence_length": 1024,
+      "workload.workload_hash": "38b218e87ae286c663819a52f3096aa67099a92b1654f9f4214ebc943b40e3ef"
+    },
+    "scaling": {
+      "regime": "none",
+      "scale_field": null,
+      "work_field": null
+    },
+    "schema_version": "1.1.0",
+    "uncertainty": {
+      "confidence_level": null,
+      "method": "none",
+      "minimum_repeats": 3
+    }
+  },
+  "contract_hash": "d9b3b3c9ffe8e6cee3b40ec9f00dbc0b4ac90fae48a208641bfd0f8fba56d561",
+  "fixed_fields": {
+    "fingerprint": "944aae10d59fb4f0fecd26c3b303f32c6a492d45041e1099a3377ce24af6dce7",
+    "paths": [
+      "software.collective_library",
+      "software.framework",
+      "topology.devices_per_node",
+      "topology.node_count",
+      "topology.world_size",
+      "transport.observed_backend",
+      "transport.requested_backend",
+      "workload.model",
+      "workload.per_rank_batch_size",
+      "workload.precision",
+      "workload.sequence_length",
+      "workload.workload_hash"
+    ],
+    "values": [
+      {
+        "path": "software.collective_library",
+        "value": {
+          "name": "nccl",
+          "version": null
+        }
+      },
+      {
+        "path": "software.framework",
+        "value": {
+          "name": "pytorch",
+          "python": "3.12.11",
+          "runtime": null,
+          "version": "2.11.0+cu128"
+        }
+      },
+      {
+        "path": "topology.devices_per_node",
+        "value": 4
+      },
+      {
+        "path": "topology.node_count",
+        "value": 2
+      },
+      {
+        "path": "topology.world_size",
+        "value": 8
+      },
+      {
+        "path": "transport.observed_backend",
+        "value": "nccl"
+      },
+      {
+        "path": "transport.requested_backend",
+        "value": "nccl"
+      },
+      {
+        "path": "workload.model",
+        "value": {
+          "hidden_size": 512,
+          "mlp_ratio": 4,
+          "name": "TinyTransformerLM",
+          "num_heads": 8,
+          "num_layers": 6,
+          "vocab_size": 8192
+        }
+      },
+      {
+        "path": "workload.per_rank_batch_size",
+        "value": 8
+      },
+      {
+        "path": "workload.precision",
+        "value": "bf16"
+      },
+      {
+        "path": "workload.sequence_length",
+        "value": 1024
+      },
+      {
+        "path": "workload.workload_hash",
+        "value": "38b218e87ae286c663819a52f3096aa67099a92b1654f9f4214ebc943b40e3ef"
+      }
+    ]
+  },
+  "metric": {
+    "contract_expression": "uniform resolved support state over bound executions",
+    "derived_value": "unsupported_configuration",
+    "formula": "support_state",
+    "interval": null,
+    "kind": "support_state",
+    "raw_samples": [
+      "unsupported_configuration",
+      "unsupported_configuration",
+      "unsupported_configuration"
+    ],
+    "source_field": "outcome.status",
+    "unit": "state"
+  },
+  "schema_version": "1.0.0",
+  "support_state": {
+    "by_capsule": {
+      "p6-archive-bg-3ef454faa82ad92bd90cd24b": "unsupported_configuration",
+      "p6-archive-bg-402a91b0b4ad0da9670f4c50": "unsupported_configuration",
+      "p6-archive-bg-d6d4e4a19802193f66110766": "unsupported_configuration"
+    },
+    "observed": [
+      "unsupported_configuration"
+    ],
+    "permitted": "unsupported_configuration"
+  },
+  "uncertainty": {
+    "confidence_level": null,
+    "method": "none",
+    "minimum_repeats": 3
+  }
+}

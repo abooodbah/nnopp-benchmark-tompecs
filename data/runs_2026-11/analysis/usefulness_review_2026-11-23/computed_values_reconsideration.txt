@@ -1,0 +1,49 @@
+=== A on CPU, main campaign (analysis/cpu_metrics.csv through computed_values.json), case N=168, K=4 ===
+reference: the serial run of the same case on the same platform; configuration: the harness setting the paper reports
+Lonestar6 Loky: complete session at 14, 56, 112 workers: 0.906, 0.591, 0.366; steady state: 0.967, 0.769, 0.514; stored E_sess at 112: 0.366
+Lonestar6 Threading: complete session at 14, 56, 112 workers: 0.903, 0.600, 0.319; steady state: 0.959, 0.719, 0.449; stored E_sess at 112: 0.319
+Lonestar6 Dask: complete session at 14, 56, 112 workers: 0.834, 0.550, 0.302; steady state: 0.915, 0.746, 0.460; stored E_sess at 112: 0.302
+Lonestar6 Ray: complete session at 14, 56, 112 workers: 0.775, 0.425, 0.238; steady state: 0.945, 0.758, 0.495; stored E_sess at 112: 0.238
+Stampede3 Loky: complete session at 14, 56, 112 workers: 0.912, 0.589, 0.376; steady state: 0.975, 0.717, 0.504; stored E_sess at 112: 0.376
+Stampede3 Threading: complete session at 14, 56, 112 workers: 0.769, 0.554, 0.324; steady state: 0.802, 0.638, 0.468; stored E_sess at 112: 0.324
+Stampede3 Dask: complete session at 14, 56, 112 workers: 0.883, 0.541, 0.290; steady state: 0.973, 0.714, 0.416; stored E_sess at 112: 0.290
+Stampede3 Ray: complete session at 14, 56, 112 workers: 0.801, 0.408, 0.239; steady state: 0.967, 0.623, 0.432; stored E_sess at 112: 0.239
+
+=== A on GPU, W-small, Stampede3 H100, October runs (analysis/gpu_ext2610.csv), steady-state tokens/s ===
+reference: one-GPU PyTorch DDP, 675784 tokens/s
+DDP: U at 1 GPUs 1.000, 4 GPUs 0.868; own-reference efficiency at 4 0.868
+FSDP2: U at 1 GPUs 0.302, 2 GPUs 0.272, 4 GPUs 0.265, 8 GPUs 0.264; own-reference efficiency at 2 0.900, 4 0.877, 8 0.872
+Megatron Core: U at 1 GPUs 0.336, 2 GPUs 0.324, 4 GPUs 0.328; own-reference efficiency at 2 0.966, 4 0.978
+JAX: U at 1 GPUs 0.989, 2 GPUs 0.937, 4 GPUs 0.939, 8 GPUs 0.815; own-reference efficiency at 2 0.947, 4 0.949, 8 0.824
+TP: U at 1 GPUs 0.988, 2 GPUs 0.358, 4 GPUs 0.309; own-reference efficiency at 2 0.363, 4 0.313
+Pipeline parallelism: U at 2 GPUs 0.144, 4 GPUs 0.104, 8 GPUs 0.073; no one-stage run
+
+=== A on GPU, W-large, Lonestar6 A100, 11-22 runs (whole job, node-s); reference: one-GPU DDP of the same job ===
+DDP: 1 GPU 1.000 [1.000, 1.000]; 2 GPUs direct copies 0.595 [0.587, 0.602], default 0.590 [0.567, 0.613]; 3 GPUs direct copies 0.491 [0.465, 0.518], default 0.055 [0.045, 0.064]
+FSDP2: 1 GPU 0.771 [0.618, 0.925]; 2 GPUs direct copies 0.390 [0.277, 0.503], default 0.433 [0.365, 0.500]; 3 GPUs direct copies 0.351 [0.280, 0.422], default 0.079 [0.077, 0.080]
+Megatron Core: 1 GPU 0.418 [0.402, 0.433]; 2 GPUs direct copies 0.227 [0.226, 0.228], default 0.228 [0.223, 0.232]; 3 GPUs direct copies 0.196 [0.189, 0.203], default 0.026 [0.025, 0.026]
+TP: 1 GPU 0.552 [0.530, 0.575]; 2 GPUs direct copies 0.230 [0.122, 0.338], default 0.269 [0.208, 0.330]; 3 GPUs direct copies 0.212 [0.148, 0.275], default 0.047 [0.043, 0.052]
+October runs, steady-state tokens/s, reference one-GPU DDP 20461 tokens/s:
+DDP: 1 GPUs one device 1.000, 3 GPUs direct 0.511, 3 GPUs default 0.049, 6 GPUs direct 0.181, 6 GPUs default 0.041
+FSDP2: 1 GPUs one device 0.895, 3 GPUs direct 0.378, 3 GPUs default 0.072, 6 GPUs direct 0.175, 6 GPUs default 0.072
+Megatron Core: 1 GPUs one device 0.408, 3 GPUs direct 0.196, 3 GPUs default 0.024, 6 GPUs direct 0.079, 6 GPUs default 0.021
+TP: 1 GPUs one device 0.539, 3 GPUs direct 0.251, 3 GPUs default 0.045
+
+largest A values in all data: 1.158 (Rented H100 SXM PP (1 node)|2); 0.946 (Rented H100 SXM (1 node)|2); 0.926 (Rented H100 SXM (2 nodes)|4)
+largest A value on the scorecard's GPU platform (Stampede3 H100, any scale, the reference run itself left out): 0.989
+JAX at 4 GPUs with the October reference 0.939; with the archived single-device reference 0.929
+complete-session form at 4 Stampede3 H100 GPUs (1 s resolution): DDP 0.897, TP 0.660, FSDP2 0.614, JAX 0.479, Megatron Core 0.417
+
+=== B: the same three-GPU runs with two measured testing costs ===
+C2 = the two calibration runs at three GPUs (default, direct copies). C5 = all five calibration runs of the
+11-22 job for that method (1 GPU, 2 GPUs x 2 settings, 3 GPUs x 2 settings). R_selected and R_default are unchanged.
+DDP 3 GPUs: C2 154.1, payoff 0.850; C5 272.2, payoff 0.820
+FSDP2 3 GPUs: C2 130.7, payoff 0.727; C5 245.4, payoff 0.685
+Megatron Core 3 GPUs: C2 200.5, payoff 0.844; C5 389.4, payoff 0.822
+TP 3 GPUs: C2 129.8, payoff 0.745; C5 260.1, payoff 0.716
+CPU, Lonestar6, 112 slots: testing cost of the two-setting calibration (11-23) and of the worker-count calibration (11-22):
+Loky: 69.3 and 198.3 node-s; payoff before the cap -1.061 (11-23, two settings) and -2.998 (11-22, worker counts as candidates)
+Threading: 73.2 and 197.4 node-s; payoff before the cap -1.017 (11-23, two settings) and -2.518 (11-22, worker counts as candidates)
+Dask: 75.2 and 216.0 node-s; payoff before the cap -1.098 (11-23, two settings) and -2.554 (11-22, worker counts as candidates)
+Ray: 115.5 and 280.9 node-s; payoff before the cap -1.015 (11-23, two settings) and -2.378 (11-22, worker counts as candidates)
+B by scale, W-large: 2 GPUs DDP 0.000, FSDP2 0.000, Megatron Core 0.000, TP 0.000; 3 GPUs DDP 0.850, FSDP2 0.727, Megatron Core 0.844, TP 0.745

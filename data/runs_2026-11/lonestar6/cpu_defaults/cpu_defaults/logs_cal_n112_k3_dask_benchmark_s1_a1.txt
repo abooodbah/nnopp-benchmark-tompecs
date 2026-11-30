@@ -1,0 +1,181 @@
+2026-11-23 15:54:02,060 - distributed.worker - ERROR - Failed to communicate with scheduler during heartbeat.
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 226, in read
+    frames_nosplit_nbytes_bin = await stream.read_bytes(fmt_size)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/worker.py", line 1165, in heartbeat
+    response = await retry_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 420, in retry_operation
+    return await retry(
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 399, in retry
+    return await coro()
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 1212, in send_recv_from_rpc
+    return await send_recv(comm=comm, op=key, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 982, in send_recv
+    response = await comm.read(deserializers=deserializers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 237, in read
+    convert_stream_closed_error(self, e)
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) ConnectionPool.heartbeat_worker local=tcp://127.0.0.1:48070 remote=tcp://127.0.0.1:37773>: Stream is closed
+2026-11-23 15:54:02,068 - distributed.worker - ERROR - Failed to communicate with scheduler during heartbeat.
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 226, in read
+    frames_nosplit_nbytes_bin = await stream.read_bytes(fmt_size)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/worker.py", line 1165, in heartbeat
+    response = await retry_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 420, in retry_operation
+    return await retry(
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 399, in retry
+    return await coro()
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 1212, in send_recv_from_rpc
+    return await send_recv(comm=comm, op=key, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 982, in send_recv
+    response = await comm.read(deserializers=deserializers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 237, in read
+    convert_stream_closed_error(self, e)
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) ConnectionPool.heartbeat_worker local=tcp://127.0.0.1:48046 remote=tcp://127.0.0.1:37773>: Stream is closed
+2026-11-23 15:54:02,070 - distributed.worker - ERROR - Failed to communicate with scheduler during heartbeat.
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 226, in read
+    frames_nosplit_nbytes_bin = await stream.read_bytes(fmt_size)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/worker.py", line 1165, in heartbeat
+    response = await retry_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 420, in retry_operation
+    return await retry(
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 399, in retry
+    return await coro()
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 1212, in send_recv_from_rpc
+    return await send_recv(comm=comm, op=key, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 982, in send_recv
+    response = await comm.read(deserializers=deserializers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 237, in read
+    convert_stream_closed_error(self, e)
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) ConnectionPool.heartbeat_worker local=tcp://127.0.0.1:48028 remote=tcp://127.0.0.1:37773>: Stream is closed
+2026-11-23 15:54:02,075 - distributed.worker - ERROR - Failed to communicate with scheduler during heartbeat.
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 226, in read
+    frames_nosplit_nbytes_bin = await stream.read_bytes(fmt_size)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/worker.py", line 1165, in heartbeat
+    response = await retry_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 420, in retry_operation
+    return await retry(
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 399, in retry
+    return await coro()
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 1212, in send_recv_from_rpc
+    return await send_recv(comm=comm, op=key, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 982, in send_recv
+    response = await comm.read(deserializers=deserializers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 237, in read
+    convert_stream_closed_error(self, e)
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) ConnectionPool.heartbeat_worker local=tcp://127.0.0.1:48062 remote=tcp://127.0.0.1:37773>: Stream is closed
+2026-11-23 15:54:02,076 - distributed.worker - ERROR - Failed to communicate with scheduler during heartbeat.
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 226, in read
+    frames_nosplit_nbytes_bin = await stream.read_bytes(fmt_size)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/worker.py", line 1165, in heartbeat
+    response = await retry_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 420, in retry_operation
+    return await retry(
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 399, in retry
+    return await coro()
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 1212, in send_recv_from_rpc
+    return await send_recv(comm=comm, op=key, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 982, in send_recv
+    response = await comm.read(deserializers=deserializers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 237, in read
+    convert_stream_closed_error(self, e)
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) ConnectionPool.heartbeat_worker local=tcp://127.0.0.1:48086 remote=tcp://127.0.0.1:37773>: Stream is closed
+2026-11-23 15:54:02,078 - distributed.worker - ERROR - Failed to communicate with scheduler during heartbeat.
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 226, in read
+    frames_nosplit_nbytes_bin = await stream.read_bytes(fmt_size)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/worker.py", line 1165, in heartbeat
+    response = await retry_operation(
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 420, in retry_operation
+    return await retry(
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/utils_comm.py", line 399, in retry
+    return await coro()
+           ^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 1212, in send_recv_from_rpc
+    return await send_recv(comm=comm, op=key, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/core.py", line 982, in send_recv
+    response = await comm.read(deserializers=deserializers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 237, in read
+    convert_stream_closed_error(self, e)
+  File "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/venv/lib/python3.12/site-packages/distributed/comm/tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) ConnectionPool.heartbeat_worker local=tcp://127.0.0.1:48032 remote=tcp://127.0.0.1:37773>: Stream is closed
+{"status": "ok", "output": "/scratch/08447/<user>/nnopp-usefulness/cpu_defaults/results/cal_n112_k3_dask_benchmark_s1_a1.json", "end_to_end_seconds": 20.143989260075614}

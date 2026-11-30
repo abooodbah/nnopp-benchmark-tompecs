@@ -1,0 +1,134 @@
+{
+  "identity": {
+    "allocation_id": null,
+    "archive": "stampede3-h100",
+    "capsule_id": "bg-e7f6d3f362b5703c3638c67b",
+    "config_id": "gate_hfi_probe",
+    "execution_path": "ladder4mlx/gate_hfi_probe/r01",
+    "hostnames": null,
+    "repeat_id": "r01",
+    "timestamp": null
+  },
+  "integrity": {
+    "artifacts": [
+      {
+        "path": "archive/nnopp-h100-l4mlx.3377707.out",
+        "sha256": "284e9a2a72ed88fa85af96e2f6241ca15c4c63a1dc1dea9dbef38fa234acc3c5",
+        "size_bytes": 132060
+      },
+      {
+        "path": "execution/power_samples.csv",
+        "sha256": "1930fc4a0839ca5eab63d3620ea3ffc77d2ba2cdded86c69eab7bf696816fa33",
+        "size_bytes": 356
+      }
+    ],
+    "capsule_hash": "8d8d704711991d63dc48123c476b368763cdd7bc7028af88e158b78ec8526ec6"
+  },
+  "observation": {
+    "communication": null,
+    "measurement_boundary": null,
+    "memory_bytes": null,
+    "power_watts": [
+      67.49,
+      100.48,
+      83.28,
+      90.5,
+      108.45,
+      108.83,
+      111.36,
+      112.37,
+      113.07,
+      108.77,
+      110.87,
+      112.17,
+      113.35,
+      108.85,
+      111.03,
+      112.32,
+      113.17,
+      108.83,
+      110.94,
+      112.25,
+      113.11,
+      108.8,
+      110.93,
+      112.25,
+      113.2,
+      108.81,
+      110.95,
+      112.24,
+      113.14,
+      108.8,
+      110.94,
+      112.27,
+      113.06,
+      108.74,
+      111.0,
+      112.28,
+      113.55,
+      108.74,
+      110.97,
+      112.25,
+      117.39,
+      112.57,
+      114.76,
+      116.06,
+      111.83,
+      88.11,
+      115.13,
+      112.16,
+      67.82,
+      65.61,
+      73.04,
+      66.97
+    ],
+    "step_time_ms": null,
+    "throughput_tokens_per_s": null,
+    "tokens": null
+  },
+  "outcome": {
+    "error_signature": "CONFIG_FAIL",
+    "failure_stage": "first collective or transport configuration",
+    "source": "archive/nnopp-h100-l4mlx.3377707.out",
+    "status": "failed_first_collective"
+  },
+  "planned_vs_resolved": {
+    "requested": null,
+    "resolved": null
+  },
+  "schema_version": "1.1.0",
+  "software": {
+    "code_commit": null,
+    "collective_library": null,
+    "driver": null,
+    "environment_digest": null,
+    "framework": null,
+    "launcher": null,
+    "nondefault_environment": null
+  },
+  "topology": {
+    "devices_per_node": null,
+    "interconnect": null,
+    "node_count": null,
+    "rank_semantics": "card",
+    "rank_to_device": null,
+    "world_size": 8
+  },
+  "transport": {
+    "deciding_environment": null,
+    "observed_backend": null,
+    "observed_transport": "rdma_gdr",
+    "requested_backend": null
+  },
+  "workload": {
+    "dataset": null,
+    "global_batch_size": null,
+    "model": null,
+    "optimizer": null,
+    "per_rank_batch_size": null,
+    "precision": null,
+    "sequence_length": null,
+    "tokens_per_step": null,
+    "workload_hash": "7a7c701d580f7d557f17e247dc5b1bc20982fe5cad8ce22a293338f1dbce1a62"
+  }
+}

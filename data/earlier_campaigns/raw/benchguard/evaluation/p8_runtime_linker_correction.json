@@ -1,0 +1,69 @@
+{
+  "approved_runtime": {
+    "interpreter": {
+      "realpath": "/opt/apps/python/3.12.11/bin/python3.12",
+      "sha256": "473160197a610e9a609362edc07952223e0de4f7534112cf82e46c5577d74cd1"
+    },
+    "library": {
+      "directory": "/opt/apps/python/3.12.11/lib",
+      "path": "/opt/apps/python/3.12.11/lib/libpython3.12.so.1.0",
+      "sha256": "581ecaf3ff0c0dd21685ae5013a75f32003e3d636e252a1b9fa5618c3b40ca00",
+      "size_bytes": 31664152,
+      "soname": "libpython3.12.so.1.0"
+    },
+    "loader": {
+      "required_exact_resolution": "/opt/apps/python/3.12.11/lib/libpython3.12.so.1.0",
+      "required_needed_entry": "libpython3.12.so.1.0",
+      "unresolved_dependency_allowed": false
+    },
+    "supervisor_python": "/scratch/08447/<user>/nnopp-h100/venv/bin/python"
+  },
+  "correction_id": "p8-linker-c1",
+  "diagnosis": {
+    "cause": "the explicit batch export omitted the approved runtime-library directory",
+    "failed_dependency": "libpython3.12.so.1.0",
+    "failure_boundary": "before project Python, harness initialization, or framework initialization",
+    "scientific_outcome": "not_observed"
+  },
+  "execution": {
+    "job_name": "bg-p8-capability-c1",
+    "group": "capability_c1",
+    "remote_namespace": "/scratch/08447/<user>/nnopp-h100/p8-corrections/linker-c1",
+    "result_root": "/scratch/08447/<user>/nnopp-h100/p8-corrections/linker-c1/results/capability_c1",
+    "retrieval_root": "/scratch/08447/<user>/nnopp-h100/p8-corrections/linker-c1/retrievals/capability_c1",
+    "source_binding": "deferred_to_sealed_execution_authorization",
+    "submission_root": "/scratch/08447/<user>/nnopp-h100/p8-corrections/linker-c1/submissions/capability_c1"
+  },
+  "failed_attempt": {
+    "archive_sha256": "5fab38615c17df497de788cacb9fc4559fd45d8b267b43a8b2aaf31e664c9424",
+    "stderr_sha256": "cbe096be20c9db41adebcc5a45afaee8bc1c6e765ec950b25d139f0a3fd663a3",
+    "group": "capability",
+    "job_id": 3393870,
+    "original_preregistration_sha256": "e3b0fd26538848be36f1faf2a85cfd53bb9d0946043d27abc85cd449243601c1",
+    "scientific_samples_produced": 0,
+    "source_tag": "p8-source-5fab38615c17df49",
+    "stage_manifest_sha256": "86644e4443a9f5cc6d48a52eab1f6d079114851edecdc48b6d65f7faa8b22dba",
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "terminal_class": "pre_harness_bootstrap_failure"
+  },
+  "invariants": {
+    "environment_package_lock_unchanged": true,
+    "hypotheses_unchanged": true,
+    "original_v8_source_preserved": true,
+    "preregistered_sample_plan_unchanged": true,
+    "scientific_contract_unchanged": true,
+    "workload_unchanged": true
+  },
+  "launcher_delta": {
+    "LD_LIBRARY_PATH": "/opt/apps/python/3.12.11/lib",
+    "reject_ambient_or_shadow_paths": true,
+    "scope": "bootstrap_linker_export_only",
+    "shell_preflight_before_python": true,
+    "slurm_export_equivalent_smoke": "env -i with the exact linker path and frozen venv interpreter"
+  },
+  "schema_version": "benchguard.p8_runtime_linker_correction.v1",
+  "seal": {
+    "algorithm": "sha256",
+    "canonical_payload_sha256": "9dfba62c72af9a19a079c4ae66df29644ee66590b930004ebf6c86f2cd6a5f6f"
+  }
+}

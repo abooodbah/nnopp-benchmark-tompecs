@@ -1,0 +1,49 @@
+JOB 3595974 start 2026-11-19T16:27:16Z host c301-004.ls6.tacc.utexas.edu
+== 2026-11-19T16:27:16Z c301-004.ls6.tacc.utexas.edu job 3595974
+== cat /sys/class/powercap/intel-rapl:0/energy_uj
+27804320806
+== nvidia-smi
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-bc48391b-c6ad-685d-9607-fd02aff2e8d6)
+GPU 1: NVIDIA A100-PCIE-40GB (UUID: GPU-da07da9d-6305-11d9-5b72-799f42474172)
+GPU 2: NVIDIA A100-PCIE-40GB (UUID: GPU-ca6a9400-eafa-2b23-33a0-362266b830e6)
+index, clocks.max.sm [MHz], power.limit [W], temperature.gpu
+0, 1410 MHz, 250.00 W, 33
+1, 1410 MHz, 250.00 W, 35
+2, 1410 MHz, 250.00 W, 34
+== 10 s power log lines: 295
+RUN f0_smoke_fsdp2_1g_rbend_nolog_r01 exit=0 211913 ms {"run_id": "f0_smoke_fsdp2_1g_rbend_nolog_r01", "status": "N", "steady_tok_s": 14847.380590480796, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbstep_log_r01 exit=0 118243 ms {"run_id": "f1_large_fsdp2_1g_default_rbstep_log_r01", "status": "N", "steady_tok_s": 9126.703155197261, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbend_log_r01 exit=0 83169 ms {"run_id": "f1_large_fsdp2_1g_default_rbend_log_r01", "status": "N", "steady_tok_s": 15544.218123189756, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbstep_nolog_r01 exit=0 105036 ms {"run_id": "f1_large_fsdp2_1g_default_rbstep_nolog_r01", "status": "N", "steady_tok_s": 11475.439688516342, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbend_nolog_r01 exit=0 93794 ms {"run_id": "f1_large_fsdp2_1g_default_rbend_nolog_r01", "status": "N", "steady_tok_s": 13111.658104732156, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f2_large_ddp_1g_default_rbstep_log_r01 exit=0 73441 ms {"run_id": "f2_large_ddp_1g_default_rbstep_log_r01", "status": "N", "steady_tok_s": 20175.98806323342, "peak_alloc_gib": 14.74, "failure": ""}
+RUN f3_large_fsdp2_3g_SYS_rbstep_log_r01 exit=0 156581 ms {"run_id": "f3_large_fsdp2_3g_SYS_rbstep_log_r01", "status": "C", "steady_tok_s": 21343.650984405584, "peak_alloc_gib": 7.62, "failure": ""}
+RUN f2_large_ddp_1g_default_rbend_nolog_r01 exit=0 87271 ms {"run_id": "f2_large_ddp_1g_default_rbend_nolog_r01", "status": "N", "steady_tok_s": 20231.06973394073, "peak_alloc_gib": 14.74, "failure": ""}
+RUN f3_large_fsdp2_3g_SYS_rbend_nolog_r01 exit=0 138296 ms {"run_id": "f3_large_fsdp2_3g_SYS_rbend_nolog_r01", "status": "C", "steady_tok_s": 21449.370884964897, "peak_alloc_gib": 7.62, "failure": ""}
+RUN f4_large_megatron_3g_SYS_r01 exit=0 231769 ms {"run_id": "f4_large_megatron_3g_SYS_r01", "status": "C", "steady_tok_s": 11987.419251414101, "peak_alloc_gib": 21.83, "failure": ""}
+RUN f4_large_megatron_1g_default_r01 exit=0 123624 ms {"run_id": "f4_large_megatron_1g_default_r01", "status": "N", "steady_tok_s": 8298.909803283324, "peak_alloc_gib": 21.83, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbend_log_r02 exit=0 132363 ms {"run_id": "f1_large_fsdp2_1g_default_rbend_log_r02", "status": "N", "steady_tok_s": 11103.525380200295, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbstep_nolog_r02 exit=0 142289 ms {"run_id": "f1_large_fsdp2_1g_default_rbstep_nolog_r02", "status": "N", "steady_tok_s": 10120.084937587595, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbend_nolog_r02 exit=0 123387 ms {"run_id": "f1_large_fsdp2_1g_default_rbend_nolog_r02", "status": "N", "steady_tok_s": 12707.323456857386, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbstep_log_r02 exit=0 90955 ms {"run_id": "f1_large_fsdp2_1g_default_rbstep_log_r02", "status": "N", "steady_tok_s": 12814.912335177556, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f2_large_ddp_1g_default_rbend_nolog_r02 exit=0 84228 ms {"run_id": "f2_large_ddp_1g_default_rbend_nolog_r02", "status": "N", "steady_tok_s": 20185.77190675913, "peak_alloc_gib": 14.74, "failure": ""}
+RUN f3_large_fsdp2_3g_SYS_rbend_nolog_r02 exit=0 164975 ms {"run_id": "f3_large_fsdp2_3g_SYS_rbend_nolog_r02", "status": "C", "steady_tok_s": 19426.52052888185, "peak_alloc_gib": 7.62, "failure": ""}
+RUN f2_large_ddp_1g_default_rbstep_log_r02 exit=0 93164 ms {"run_id": "f2_large_ddp_1g_default_rbstep_log_r02", "status": "N", "steady_tok_s": 20197.71443579311, "peak_alloc_gib": 14.74, "failure": ""}
+RUN f3_large_fsdp2_3g_SYS_rbstep_log_r02 exit=0 156635 ms {"run_id": "f3_large_fsdp2_3g_SYS_rbstep_log_r02", "status": "C", "steady_tok_s": 20357.91994466909, "peak_alloc_gib": 7.62, "failure": ""}
+RUN f4_large_megatron_3g_SYS_r02 exit=0 195895 ms {"run_id": "f4_large_megatron_3g_SYS_r02", "status": "C", "steady_tok_s": 11994.982108990707, "peak_alloc_gib": 21.83, "failure": ""}
+RUN f4_large_megatron_1g_default_r02 exit=0 111939 ms {"run_id": "f4_large_megatron_1g_default_r02", "status": "N", "steady_tok_s": 8277.69733637522, "peak_alloc_gib": 21.83, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbstep_nolog_r03 exit=0 100401 ms {"run_id": "f1_large_fsdp2_1g_default_rbstep_nolog_r03", "status": "N", "steady_tok_s": 14019.674465299746, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbend_nolog_r03 exit=0 104758 ms {"run_id": "f1_large_fsdp2_1g_default_rbend_nolog_r03", "status": "N", "steady_tok_s": 11525.320413925569, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbstep_log_r03 exit=0 87187 ms {"run_id": "f1_large_fsdp2_1g_default_rbstep_log_r03", "status": "N", "steady_tok_s": 14175.49065657649, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbend_log_r03 exit=0 93580 ms {"run_id": "f1_large_fsdp2_1g_default_rbend_log_r03", "status": "N", "steady_tok_s": 13657.295119803512, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f2_large_ddp_1g_default_rbstep_log_r03 exit=0 86375 ms {"run_id": "f2_large_ddp_1g_default_rbstep_log_r03", "status": "N", "steady_tok_s": 20187.068283707893, "peak_alloc_gib": 14.74, "failure": ""}
+RUN f3_large_fsdp2_3g_SYS_rbstep_log_r03 exit=0 176144 ms {"run_id": "f3_large_fsdp2_3g_SYS_rbstep_log_r03", "status": "C", "steady_tok_s": 18712.2085243192, "peak_alloc_gib": 7.62, "failure": ""}
+RUN f2_large_ddp_1g_default_rbend_nolog_r03 exit=0 95025 ms {"run_id": "f2_large_ddp_1g_default_rbend_nolog_r03", "status": "N", "steady_tok_s": 20254.736176531467, "peak_alloc_gib": 14.74, "failure": ""}
+RUN f3_large_fsdp2_3g_SYS_rbend_nolog_r03 exit=0 154155 ms {"run_id": "f3_large_fsdp2_3g_SYS_rbend_nolog_r03", "status": "C", "steady_tok_s": 20725.95192565309, "peak_alloc_gib": 7.62, "failure": ""}
+RUN f4_large_megatron_3g_SYS_r03 exit=0 188879 ms {"run_id": "f4_large_megatron_3g_SYS_r03", "status": "C", "steady_tok_s": 12001.975683504814, "peak_alloc_gib": 21.83, "failure": ""}
+RUN f4_large_megatron_1g_default_r03 exit=0 113358 ms {"run_id": "f4_large_megatron_1g_default_r03", "status": "N", "steady_tok_s": 8295.932371666462, "peak_alloc_gib": 21.83, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbend_nolog_r04 exit=0 99954 ms {"run_id": "f1_large_fsdp2_1g_default_rbend_nolog_r04", "status": "N", "steady_tok_s": 12433.280866013902, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbstep_log_r04 exit=0 91228 ms {"run_id": "f1_large_fsdp2_1g_default_rbstep_log_r04", "status": "N", "steady_tok_s": 13407.099577228113, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbend_log_r04 exit=0 92795 ms {"run_id": "f1_large_fsdp2_1g_default_rbend_log_r04", "status": "N", "steady_tok_s": 13903.951690862148, "peak_alloc_gib": 12.89, "failure": ""}
+RUN f1_large_fsdp2_1g_default_rbstep_nolog_r04 exit=0 127995 ms {"run_id": "f1_large_fsdp2_1g_default_rbstep_nolog_r04", "status": "N", "steady_tok_s": 10775.819533482343, "peak_alloc_gib": 12.89, "failure": ""}
+ALL DONE 2026-11-19T17:40:33Z runs=35

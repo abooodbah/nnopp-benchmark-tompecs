@@ -1,0 +1,92 @@
+{
+  "anchor_id": "ANCHOR-TP-207",
+  "bandwidth_summary": {
+    "avg_memory_bandwidth_gbps": null,
+    "bandwidth_aggregate_gbps": {
+      "max": null,
+      "mean": null,
+      "min": null,
+      "sample_count": 0
+    },
+    "dcgm_counter_status": "failed",
+    "evidence_tier": "bounded_unavailable",
+    "generated_at": "2026-03-24T02:55:05Z",
+    "inter_node_fabric_counter_reason": "Inter-node fabric counters do not apply to single-node runs.",
+    "inter_node_fabric_counter_status": "not_applicable",
+    "local_bandwidth_scope": "local_memory_and_intra_node_peer_bandwidth",
+    "node_count_captured": 0,
+    "node_count_expected": 1,
+    "per_node_results": [
+      {
+        "dcgm_metrics_ref": "node_telemetry/43318d3a5f64/dcgm_metrics.json",
+        "dcgm_status": "failed",
+        "fabric_inventory_ref": "node_telemetry/43318d3a5f64/fabric_inventory_node.json",
+        "hca_names": [],
+        "hostname": "43318d3a5f64",
+        "infiniband_link_rates": [],
+        "local_bandwidth_gbps": null,
+        "local_bandwidth_scope": "unavailable",
+        "nvbandwidth_summary_ref": "node_telemetry/43318d3a5f64/nvbandwidth_summary.json",
+        "perfquery_probe": {
+          "hca_name": null,
+          "reason": "No HCA name was discovered for the node.",
+          "status": "not_applicable"
+        }
+      }
+    ],
+    "profile_id": "rtx5090_single_node_phase2_task266_20260322_v1",
+    "reason": "Bandwidth capture is partial or unavailable; inspect node-level sidecars.",
+    "status": "unavailable",
+    "tool_refs": {
+      "43318d3a5f64": {
+        "dcgm_metrics": "node_telemetry/43318d3a5f64/dcgm_metrics.json",
+        "fabric_inventory": "node_telemetry/43318d3a5f64/fabric_inventory_node.json",
+        "nvbandwidth_summary": "node_telemetry/43318d3a5f64/nvbandwidth_summary.json"
+      }
+    },
+    "world_size": 1
+  },
+  "baseline_comparison": {
+    "available": false,
+    "baseline_runtime_mean_ms": null,
+    "baseline_throughput_mean_tokens_per_s": null,
+    "runtime_delta_ms": null,
+    "throughput_delta_tokens_per_s": null
+  },
+  "communication_profile": {
+    "communication_cuda_ms": null,
+    "communication_share": null,
+    "compute_cuda_ms": null,
+    "status": "disabled"
+  },
+  "config_id": "tp_single_node_scale_1",
+  "failed_trials": 0,
+  "generated_at": "2026-03-24T03:32:26Z",
+  "memory_aggregate": {
+    "peak_gpu_memory_bytes": 2140151296.0
+  },
+  "power_aggregate_watts": {
+    "max": 71.5335,
+    "mean": 70.87467368421052
+  },
+  "runtime_aggregate_ms": {
+    "ci95_high": 248.08662072540687,
+    "ci95_low": 243.92432470916344,
+    "mean": 246.00547271728516,
+    "median": 245.48571166992187,
+    "p95": 248.72246368408202,
+    "sample_count": 5,
+    "std": 2.374279804795122
+  },
+  "scale_label": "SCALE-1",
+  "successful_trials": 5,
+  "throughput_aggregate_tokens_per_s": {
+    "ci95_high": 33581.802361110254,
+    "ci95_low": 33083.01336199869,
+    "mean": 33332.40786155447,
+    "median": 33371.36267251264,
+    "p95": 33615.91715122786,
+    "sample_count": 5,
+    "std": 284.52196643942796
+  }
+}

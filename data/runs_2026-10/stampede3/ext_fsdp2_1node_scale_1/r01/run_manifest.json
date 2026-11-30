@@ -1,0 +1,82 @@
+{
+ "schema": "nnopp_ext_run_v1",
+ "config_id": "ext_fsdp2_1node_scale_1",
+ "repeat_id": "r01",
+ "paradigm": "fsdp2",
+ "world_size": 1,
+ "node_count": 1,
+ "workload": {
+  "model": "TinyTransformerLM",
+  "vocab_size": 8192,
+  "hidden_size": 512,
+  "num_layers": 6,
+  "num_heads": 8,
+  "mlp_ratio": 4,
+  "seq_len": 1024,
+  "micro_batch_size": 8,
+  "global_batch_size": 8,
+  "per_rank_batch": 8,
+  "warmup_steps": 5,
+  "measured_steps": 200,
+  "precision": "bf16",
+  "seed": 17
+ },
+ "stack": {
+  "torch_version": "2.11.0+cu128",
+  "dist_backend": "nccl",
+  "runtime_backend_detail": "torch.distributed.fsdp.fully_shard (FSDP2), bf16 params, fp32 reduce",
+  "python": "3.12.11",
+  "hostname": "c562-005.stampede3.tacc.utexas.edu"
+ },
+ "cuda_inventory": {
+  "device_count": 4,
+  "devices": [
+   {
+    "index": 0,
+    "name": "NVIDIA H100",
+    "total_memory_bytes": 99996401664
+   },
+   {
+    "index": 1,
+    "name": "NVIDIA H100",
+    "total_memory_bytes": 99996401664
+   },
+   {
+    "index": 2,
+    "name": "NVIDIA H100",
+    "total_memory_bytes": 99996401664
+   },
+   {
+    "index": 3,
+    "name": "NVIDIA H100",
+    "total_memory_bytes": 99996401664
+   }
+  ]
+ },
+ "env": {
+  "SLURM_JOB_USER": "<user>",
+  "SLURM_JOB_UID": "877463",
+  "SLURM_JOB_START_TIME": "1792542347",
+  "SLURM_JOB_END_TIME": "1792548647",
+  "SLURM_JOB_CPUS_PER_NODE": "96",
+  "NCCL_NET_GDR_LEVEL": "LOC",
+  "SLURM_JOB_PARTITION": "h100",
+  "SLURM_JOB_NUM_NODES": "1",
+  "SLURM_JOBID": "3609841",
+  "NCCL_IB_HCA": "=mlx5_0",
+  "SLURM_JOB_QOS": "qdefault",
+  "SLURM_JOB_EXCLUSIVE": "NODE",
+  "SLURM_JOB_ACCOUNT": "<account>",
+  "SLURM_JOB_ID": "3609841",
+  "SLURM_JOB_OVERSUBSCRIBE": "NO",
+  "SLURM_JOB_SLUID": "sB0NM56GD4ZB00",
+  "SLURM_JOB_NAME": "nnopp-ext-l1n",
+  "SLURM_JOB_GROUP": "G-816108",
+  "SLURM_JOB_GID": "816108",
+  "SLURM_JOB_NODELIST": "c562-005",
+  "TORCH_NCCL_ASYNC_ERROR_HANDLING": "1"
+ },
+ "started_at": "2026-10-21T00:26:08Z",
+ "finished_at": "2026-10-21T00:26:29Z",
+ "status": "completed"
+}

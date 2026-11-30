@@ -1,0 +1,425 @@
+{
+  "accepted": true,
+  "bound_artifacts": [
+    {
+      "archive": "stampede3-pvc",
+      "capsule_id": "p6-archive-bg-af348d830dd24108335daa96",
+      "locator": "archive/nnopp-pvc-drmfd.3332927.err",
+      "role": null,
+      "sha256": "9ce098384330761a7cbe8a93a8a4df1b90d394e53aff6e8ff398210da3e7bdb6",
+      "size_bytes": 6587
+    },
+    {
+      "archive": "stampede3-pvc",
+      "capsule_id": "p6-archive-bg-af348d830dd24108335daa96",
+      "locator": "archive/nnopp-pvc-drmfd.3332927.err",
+      "role": null,
+      "sha256": "9ce098384330761a7cbe8a93a8a4df1b90d394e53aff6e8ff398210da3e7bdb6",
+      "size_bytes": 6587
+    },
+    {
+      "archive": "stampede3-pvc",
+      "capsule_id": "p6-archive-bg-af348d830dd24108335daa96",
+      "locator": "execution/run_manifest.json",
+      "role": null,
+      "sha256": "7af5df646cfed3520646c8f6e85a72ec700afbe3b00d975c724c2c9566143c15",
+      "size_bytes": 2111
+    },
+    {
+      "archive": "stampede3-pvc",
+      "capsule_id": "p6-archive-bg-af348d830dd24108335daa96",
+      "locator": "execution/run_manifest.json",
+      "role": null,
+      "sha256": "7af5df646cfed3520646c8f6e85a72ec700afbe3b00d975c724c2c9566143c15",
+      "size_bytes": 2111
+    },
+    {
+      "archive": "stampede3-pvc",
+      "capsule_id": "p6-archive-bg-af348d830dd24108335daa96",
+      "locator": "execution/summary_metrics.json",
+      "role": null,
+      "sha256": "82034550ed311f8ac11b2f7ef567cdac2c91a06535fb34b41172e50a51f734c7",
+      "size_bytes": 604
+    },
+    {
+      "archive": "stampede3-pvc",
+      "capsule_id": "p6-archive-bg-af348d830dd24108335daa96",
+      "locator": "execution/summary_metrics.json",
+      "role": null,
+      "sha256": "82034550ed311f8ac11b2f7ef567cdac2c91a06535fb34b41172e50a51f734c7",
+      "size_bytes": 604
+    }
+  ],
+  "bound_capsule_hashes": [
+    {
+      "capsule_hash": "d5d218e345bfca6f58fca091ca1a3bf6edd4c3504dd1bfca4ffb392ed50b0660",
+      "capsule_id": "p6-archive-bg-af348d830dd24108335daa96"
+    },
+    {
+      "capsule_hash": "d5d218e345bfca6f58fca091ca1a3bf6edd4c3504dd1bfca4ffb392ed50b0660",
+      "capsule_id": "p6-archive-bg-af348d830dd24108335daa96"
+    }
+  ],
+  "bound_capsule_ids": [
+    "p6-archive-bg-af348d830dd24108335daa96",
+    "p6-archive-bg-af348d830dd24108335daa96"
+  ],
+  "checks": [
+    {
+      "code": "ARTIFACT_INTEGRITY",
+      "details": {
+        "capsule_count": 2
+      },
+      "status": "pass"
+    },
+    {
+      "code": "FIXED_FIELD_MISMATCH",
+      "details": {
+        "fields": [
+          "software.collective_library",
+          "software.framework",
+          "topology.devices_per_node",
+          "topology.node_count",
+          "topology.world_size",
+          "transport.observed_backend",
+          "transport.requested_backend",
+          "workload.global_batch_size",
+          "workload.model",
+          "workload.per_rank_batch_size",
+          "workload.precision",
+          "workload.sequence_length",
+          "workload.tokens_per_step",
+          "workload.workload_hash"
+        ],
+        "required_values": {
+          "software.collective_library": {
+            "name": "xccl",
+            "version": null
+          },
+          "software.framework": {
+            "name": "pytorch",
+            "python": "3.12.11",
+            "runtime": "torch.distributed.tensor.parallel",
+            "version": "2.13.0+xpu"
+          },
+          "topology.devices_per_node": 8,
+          "topology.node_count": 1,
+          "topology.world_size": 2,
+          "transport.observed_backend": "xccl",
+          "transport.requested_backend": "xccl",
+          "workload.global_batch_size": 16,
+          "workload.model": {
+            "hidden_size": 512,
+            "mlp_ratio": 4,
+            "name": "TinyTransformerLM",
+            "num_heads": 8,
+            "num_layers": 6,
+            "vocab_size": 8192
+          },
+          "workload.per_rank_batch_size": 8,
+          "workload.precision": "bf16",
+          "workload.sequence_length": 1024,
+          "workload.tokens_per_step": 16384,
+          "workload.workload_hash": "41626ba0a3fda65f4887cbc3292641f3a717faf3894e4a416ea34f8a07278d0f"
+        }
+      },
+      "status": "pass"
+    },
+    {
+      "code": "UNDECLARED_VARIATION",
+      "details": {
+        "changed_fields_declared": true
+      },
+      "status": "pass"
+    },
+    {
+      "code": "RANK_SEMANTICS_MISMATCH",
+      "details": {
+        "values": {
+          "p6-archive-bg-af348d830dd24108335daa96": "tile"
+        }
+      },
+      "status": "pass"
+    },
+    {
+      "code": "SCALING_CONTRACT_MISMATCH",
+      "details": {
+        "errors": [],
+        "regime": "none"
+      },
+      "status": "pass"
+    },
+    {
+      "code": "PLANNED_RESOLVED_MISMATCH",
+      "details": {
+        "resolved_fields_used": true
+      },
+      "status": "pass"
+    },
+    {
+      "code": "TRANSPORT_MISMATCH",
+      "details": {
+        "observed": {
+          "p6-archive-bg-af348d830dd24108335daa96": null
+        },
+        "required": null
+      },
+      "status": "pass"
+    },
+    {
+      "code": "UNIT_MISMATCH",
+      "details": {
+        "unit": "state"
+      },
+      "status": "pass"
+    },
+    {
+      "code": "ARITHMETIC_MISMATCH",
+      "details": {
+        "errors": [],
+        "formula": "support_state"
+      },
+      "status": "pass"
+    },
+    {
+      "code": "STATISTICS_MISMATCH",
+      "details": {
+        "errors": [],
+        "group_sizes": {
+          "baseline": 1,
+          "treatment": 1
+        },
+        "method": "none",
+        "minimum_repeats": 1
+      },
+      "status": "pass"
+    },
+    {
+      "code": "MEASUREMENT_BOUNDARY_MISMATCH",
+      "details": {
+        "state": "uniformly_unrecorded"
+      },
+      "status": "pass"
+    },
+    {
+      "code": "SUPPORT_STATE_MISMATCH",
+      "details": {
+        "required": "failed_during_measurement",
+        "states": {
+          "p6-archive-bg-af348d830dd24108335daa96": "failed_during_measurement"
+        }
+      },
+      "status": "pass"
+    }
+  ],
+  "claim_hash": "36fff774b5795ceade038d1e5fe7646f32ce2c4542fae6efe0f73d6b9bb41208",
+  "claim_id": "p6_pvc_drmfd_log_derived_outcome",
+  "compatibility_class": "audit-only",
+  "compiler_version": "1.0.0",
+  "contract": {
+    "allowed_to_vary": [],
+    "bindings": {
+      "baseline_capsule_ids": [
+        "p6-archive-bg-af348d830dd24108335daa96"
+      ],
+      "treatment_capsule_ids": [
+        "p6-archive-bg-af348d830dd24108335daa96"
+      ]
+    },
+    "claim_id": "p6_pvc_drmfd_log_derived_outcome",
+    "estimator": {
+      "name": "identity"
+    },
+    "hold_constant": [
+      "software.collective_library",
+      "software.framework",
+      "topology.devices_per_node",
+      "topology.node_count",
+      "topology.world_size",
+      "transport.observed_backend",
+      "transport.requested_backend",
+      "workload.global_batch_size",
+      "workload.model",
+      "workload.per_rank_batch_size",
+      "workload.precision",
+      "workload.sequence_length",
+      "workload.tokens_per_step",
+      "workload.workload_hash"
+    ],
+    "metric": {
+      "direction": "identity",
+      "expression": "outcome derived from terminal log evidence",
+      "kind": "support_state",
+      "source_field": "outcome.status",
+      "unit": "state"
+    },
+    "permitted_interpretation": {
+      "support_state": "failed_during_measurement",
+      "text": "Execution outcome derived from the terminal runtime log for the PVC DRMFD gate, independent of the harness JSON success flag.",
+      "transport": null
+    },
+    "required_values": {
+      "software.collective_library": {
+        "name": "xccl",
+        "version": null
+      },
+      "software.framework": {
+        "name": "pytorch",
+        "python": "3.12.11",
+        "runtime": "torch.distributed.tensor.parallel",
+        "version": "2.13.0+xpu"
+      },
+      "topology.devices_per_node": 8,
+      "topology.node_count": 1,
+      "topology.world_size": 2,
+      "transport.observed_backend": "xccl",
+      "transport.requested_backend": "xccl",
+      "workload.global_batch_size": 16,
+      "workload.model": {
+        "hidden_size": 512,
+        "mlp_ratio": 4,
+        "name": "TinyTransformerLM",
+        "num_heads": 8,
+        "num_layers": 6,
+        "vocab_size": 8192
+      },
+      "workload.per_rank_batch_size": 8,
+      "workload.precision": "bf16",
+      "workload.sequence_length": 1024,
+      "workload.tokens_per_step": 16384,
+      "workload.workload_hash": "41626ba0a3fda65f4887cbc3292641f3a717faf3894e4a416ea34f8a07278d0f"
+    },
+    "scaling": {
+      "regime": "none",
+      "scale_field": null,
+      "work_field": null
+    },
+    "schema_version": "1.1.0",
+    "uncertainty": {
+      "confidence_level": null,
+      "method": "none",
+      "minimum_repeats": 1
+    }
+  },
+  "contract_hash": "2352b7535fa89994a24624541aa27b1f7dbe723b7900edd91e6588a41d7b1178",
+  "fixed_fields": {
+    "fingerprint": "7cb11f9bb410a265aa841e0dcb0fba85b6ebbb331196475d4224a855a7465e9e",
+    "paths": [
+      "software.collective_library",
+      "software.framework",
+      "topology.devices_per_node",
+      "topology.node_count",
+      "topology.world_size",
+      "transport.observed_backend",
+      "transport.requested_backend",
+      "workload.global_batch_size",
+      "workload.model",
+      "workload.per_rank_batch_size",
+      "workload.precision",
+      "workload.sequence_length",
+      "workload.tokens_per_step",
+      "workload.workload_hash"
+    ],
+    "values": [
+      {
+        "path": "software.collective_library",
+        "value": {
+          "name": "xccl",
+          "version": null
+        }
+      },
+      {
+        "path": "software.framework",
+        "value": {
+          "name": "pytorch",
+          "python": "3.12.11",
+          "runtime": "torch.distributed.tensor.parallel",
+          "version": "2.13.0+xpu"
+        }
+      },
+      {
+        "path": "topology.devices_per_node",
+        "value": 8
+      },
+      {
+        "path": "topology.node_count",
+        "value": 1
+      },
+      {
+        "path": "topology.world_size",
+        "value": 2
+      },
+      {
+        "path": "transport.observed_backend",
+        "value": "xccl"
+      },
+      {
+        "path": "transport.requested_backend",
+        "value": "xccl"
+      },
+      {
+        "path": "workload.global_batch_size",
+        "value": 16
+      },
+      {
+        "path": "workload.model",
+        "value": {
+          "hidden_size": 512,
+          "mlp_ratio": 4,
+          "name": "TinyTransformerLM",
+          "num_heads": 8,
+          "num_layers": 6,
+          "vocab_size": 8192
+        }
+      },
+      {
+        "path": "workload.per_rank_batch_size",
+        "value": 8
+      },
+      {
+        "path": "workload.precision",
+        "value": "bf16"
+      },
+      {
+        "path": "workload.sequence_length",
+        "value": 1024
+      },
+      {
+        "path": "workload.tokens_per_step",
+        "value": 16384
+      },
+      {
+        "path": "workload.workload_hash",
+        "value": "41626ba0a3fda65f4887cbc3292641f3a717faf3894e4a416ea34f8a07278d0f"
+      }
+    ]
+  },
+  "metric": {
+    "contract_expression": "outcome derived from terminal log evidence",
+    "derived_value": "failed_during_measurement",
+    "formula": "support_state",
+    "interval": null,
+    "kind": "support_state",
+    "raw_samples": [
+      "failed_during_measurement",
+      "failed_during_measurement"
+    ],
+    "source_field": "outcome.status",
+    "unit": "state"
+  },
+  "schema_version": "1.0.0",
+  "support_state": {
+    "by_capsule": {
+      "p6-archive-bg-af348d830dd24108335daa96": "failed_during_measurement"
+    },
+    "observed": [
+      "failed_during_measurement"
+    ],
+    "permitted": "failed_during_measurement"
+  },
+  "uncertainty": {
+    "confidence_level": null,
+    "method": "none",
+    "minimum_repeats": 1
+  }
+}

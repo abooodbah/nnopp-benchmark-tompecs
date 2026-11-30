@@ -1,0 +1,155 @@
+{
+ "what": "coll",
+ "size": "xl",
+ "world": 3,
+ "block_params": 78676480,
+ "root_params": 41956352,
+ "layers": 32,
+ "results": [
+  {
+   "label": "probe_repeat_1.4GB_bf16",
+   "op": "all_reduce",
+   "dtype": "torch.bfloat16",
+   "bytes": 1410000000,
+   "seconds": 0.12710301189799794,
+   "busbw_GBps": 14.791152246720385
+  },
+  {
+   "label": "block_all_gather_bf16",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 157352958,
+   "seconds": 0.012898020201828331,
+   "busbw_GBps": 8.133184035882488
+  },
+  {
+   "label": "block_reduce_scatter_fp32",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 314705916,
+   "seconds": 0.01533005609526299,
+   "busbw_GBps": 13.68579101708765
+  },
+  {
+   "label": "root_all_gather_bf16",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 83912700,
+   "seconds": 0.006894232897320762,
+   "busbw_GBps": 8.114289266575273
+  },
+  {
+   "label": "root_reduce_scatter_fp32",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 167825400,
+   "seconds": 0.008218607195885852,
+   "busbw_GBps": 13.613450227431207
+  },
+  {
+   "label": "sweep_all_gather_1MB",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 1048572,
+   "seconds": 0.00011712800478562713,
+   "busbw_GBps": 5.9682396304746135
+  },
+  {
+   "label": "sweep_reduce_scatter_1MB",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 1048572,
+   "seconds": 8.70242016389966e-05,
+   "busbw_GBps": 8.032799920416025
+  },
+  {
+   "label": "sweep_all_gather_4MB",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 4194300,
+   "seconds": 0.00037083690403960645,
+   "busbw_GBps": 7.54024200272516
+  },
+  {
+   "label": "sweep_reduce_scatter_4MB",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 4194300,
+   "seconds": 0.0002424935984890908,
+   "busbw_GBps": 11.531026045315562
+  },
+  {
+   "label": "sweep_all_gather_16MB",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 16777212,
+   "seconds": 0.0014206820982508362,
+   "busbw_GBps": 7.872843624742575
+  },
+  {
+   "label": "sweep_reduce_scatter_16MB",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 16777212,
+   "seconds": 0.0008659503015223891,
+   "busbw_GBps": 12.916223922246441
+  },
+  {
+   "label": "sweep_all_gather_64MB",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 67108860,
+   "seconds": 0.005531436996534467,
+   "busbw_GBps": 8.088176730211307
+  },
+  {
+   "label": "sweep_reduce_scatter_64MB",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 67108860,
+   "seconds": 0.003340907901292667,
+   "busbw_GBps": 13.39134191118811
+  },
+  {
+   "label": "sweep_all_gather_256MB",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 268435452,
+   "seconds": 0.02197675869683735,
+   "busbw_GBps": 8.143010098470684
+  },
+  {
+   "label": "sweep_reduce_scatter_256MB",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 268435452,
+   "seconds": 0.012897769798291847,
+   "busbw_GBps": 13.875031947282908
+  },
+  {
+   "label": "sweep_all_gather_1024MB",
+   "op": "all_gather",
+   "dtype": "torch.bfloat16",
+   "bytes": 1073741820,
+   "seconds": 0.08731941200094298,
+   "busbw_GBps": 8.197809210995027
+  },
+  {
+   "label": "sweep_reduce_scatter_1024MB",
+   "op": "reduce_scatter",
+   "dtype": "torch.float32",
+   "bytes": 1073741820,
+   "seconds": 0.0518480951024685,
+   "busbw_GBps": 13.806252256428978
+  }
+ ],
+ "exchange_per_step_s_if_serial": 1.3311479280586356,
+ "nccl_env": {
+  "NCCL_P2P_LEVEL": "SYS"
+ },
+ "host": "c301-002.ls6.tacc.utexas.edu",
+ "torch": "2.11.0+cu128",
+ "nccl": "(2, 28, 9)",
+ "job": "3596099",
+ "label": "s2_coll_xl_SYS_r02"
+}

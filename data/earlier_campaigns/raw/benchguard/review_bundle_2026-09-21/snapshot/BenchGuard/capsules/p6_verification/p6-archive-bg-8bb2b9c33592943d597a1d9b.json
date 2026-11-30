@@ -1,0 +1,211 @@
+{
+  "identity": {
+    "allocation_id": "3375320",
+    "archive": "stampede3-pvc",
+    "capsule_id": "p6-archive-bg-8bb2b9c33592943d597a1d9b",
+    "config_id": "pvc_wm_ddp_1node_scale_8",
+    "execution_path": "ladder_wm/pvc_wm_ddp_1node_scale_8/r03",
+    "hostnames": [
+      "c551-003.stampede3.tacc.utexas.edu",
+      "c551-003"
+    ],
+    "repeat_id": "r03",
+    "timestamp": "2026-08-05T14:50:39Z"
+  },
+  "integrity": {
+    "artifacts": [
+      {
+        "path": "execution/run_manifest.json",
+        "sha256": "a6bcfe19a3b9854ec4a75514f61ca35241553fd05cf9e8c4cd2ec9cf0a688b1e",
+        "size_bytes": 2105
+      },
+      {
+        "path": "execution/summary_metrics.json",
+        "sha256": "f829f86922e2f8304fde5c7e364b6088fe5d8003f45e78ef91ebdb9cc11601f3",
+        "size_bytes": 1730
+      }
+    ],
+    "capsule_hash": "a9764c58680a17c4e8edeb33473c528f6348b390d33f1176c3c6861a3a51c4a5"
+  },
+  "observation": {
+    "communication": null,
+    "measurement_boundary": null,
+    "memory_bytes": [
+      12118418432
+    ],
+    "power_watts": null,
+    "step_time_ms": [
+      222.1673410385847,
+      222.62463066726923,
+      224.26996007561684,
+      220.77344078570604,
+      223.8892111927271,
+      223.3633678406477,
+      221.21859900653362,
+      224.35526549816132,
+      219.65216100215912,
+      223.84580597281456,
+      221.69121447950602,
+      220.84220219403505,
+      219.85330060124397,
+      226.76172200590372,
+      221.92263044416904,
+      220.76634224504232,
+      221.16165608167648,
+      225.45315232127905,
+      221.57434653490782,
+      224.0752037614584
+    ],
+    "throughput_tokens_per_s": [
+      147492.42551500423,
+      147189.46372548715,
+      146109.6260460012,
+      148423.65043269083,
+      146358.10196228183,
+      146702.65906528328,
+      148124.97749808192,
+      146054.071551392,
+      149181.32309965254,
+      146386.4817908609,
+      147809.19522198386,
+      148377.4372581631,
+      149044.8399473089,
+      144504.1063815298,
+      147655.06309300766,
+      148428.42285998812,
+      148163.11552622195,
+      145342.8335892345,
+      147887.1562184099,
+      146236.6181082826
+    ],
+    "tokens": [
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768
+    ]
+  },
+  "outcome": {
+    "error_signature": null,
+    "failure_stage": null,
+    "source": "execution/summary_metrics.json",
+    "status": "native_success"
+  },
+  "planned_vs_resolved": {
+    "requested": null,
+    "resolved": {
+      "benchguard_archive_adapter": {
+        "source_artifact_set_sha256": "a64603733d753106d0c3255639b4458eb0a1a46b70fb46cade2590e8bbef4211",
+        "source_capsule_hash": "e32b7ecff887e30bb623ba429e924d088ec5efa98ab486ed384202916d6c6567",
+        "source_capsule_id": "bg-8bb2b9c33592943d597a1d9b"
+      },
+      "runtime_stack": {
+        "dist_backend": "xccl",
+        "hostname": "c551-003.stampede3.tacc.utexas.edu",
+        "python": "3.12.11",
+        "runtime_backend_detail": "torch_ddp",
+        "torch_version": "2.13.0+xpu"
+      },
+      "runtime_workload_record": {
+        "activation_checkpointing": "disabled",
+        "global_batch_size": 32,
+        "hidden_size": 1024,
+        "learning_rate": 0.001,
+        "measured_steps": 20,
+        "micro_batch_size": 4,
+        "mlp_ratio": 4,
+        "model": "TinyTransformerLM",
+        "num_heads": 16,
+        "num_layers": 24,
+        "pipeline_microbatches": null,
+        "pipeline_stages": null,
+        "precision": "bf16",
+        "seed": 17,
+        "seq_len": 1024,
+        "vocab_size": 32768,
+        "warmup_steps": 5
+      }
+    }
+  },
+  "schema_version": "1.1.0",
+  "software": {
+    "code_commit": null,
+    "collective_library": {
+      "name": "xccl",
+      "version": null
+    },
+    "driver": null,
+    "environment_digest": null,
+    "framework": {
+      "name": "pytorch",
+      "python": "3.12.11",
+      "runtime": "torch_ddp",
+      "version": "2.13.0+xpu"
+    },
+    "launcher": null,
+    "nondefault_environment": {
+      "CCL_ZE_IPC_EXCHANGE": "sockets",
+      "SLURMD_NODENAME": "c551-003",
+      "SLURM_JOB_ID": "3375320",
+      "SLURM_JOB_NODELIST": "c551-003",
+      "SLURM_NNODES": "1",
+      "TORCH_NCCL_ASYNC_ERROR_HANDLING": "1",
+      "ZE_FLAT_DEVICE_HIERARCHY": "FLAT"
+    }
+  },
+  "topology": {
+    "devices_per_node": 8,
+    "interconnect": null,
+    "node_count": 1,
+    "rank_semantics": "tile",
+    "rank_to_device": null,
+    "world_size": 8
+  },
+  "transport": {
+    "deciding_environment": {
+      "CCL_ZE_IPC_EXCHANGE": "sockets",
+      "SLURM_JOB_ID": "3375320",
+      "SLURM_JOB_NODELIST": "c551-003",
+      "SLURM_NNODES": "1",
+      "TORCH_NCCL_ASYNC_ERROR_HANDLING": "1",
+      "ZE_FLAT_DEVICE_HIERARCHY": "FLAT"
+    },
+    "observed_backend": "xccl",
+    "observed_transport": null,
+    "requested_backend": "xccl"
+  },
+  "workload": {
+    "dataset": null,
+    "global_batch_size": 32,
+    "model": {
+      "hidden_size": 1024,
+      "mlp_ratio": 4,
+      "name": "TinyTransformerLM",
+      "num_heads": 16,
+      "num_layers": 24,
+      "vocab_size": 32768
+    },
+    "optimizer": null,
+    "per_rank_batch_size": 4,
+    "precision": "bf16",
+    "sequence_length": 1024,
+    "tokens_per_step": 32768,
+    "workload_hash": "a4a24416533f52f5aad0a3caf39f6f7ee16b0cbf667f765f1a7b7ca00f9b928c"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": "benchguard.p8_runtime_launcher_correction.v1",
+  "correction_id": "p8-launcher-c2",
+  "capability_c1_failure": {
+    "job_id": 3395627,
+    "group": "capability_c1",
+    "terminal_class": "pre_measurement_scheduler_step_launch_failure",
+    "scheduler_diagnostic": "Invalid generic resource (gres) specification",
+    "scientific_samples_produced": 0,
+    "source_tag": "p8-source-1f2f9840a296349d",
+    "stage_manifest_sha256": "3d9e99a6fcb533b5e613583acd0b3dd86cd7a6496ccf331e20ce170e24b5a9be",
+    "remote_seal_sha256": "d2b1c6d814485c5290170f91f2162bc8b559dbd5118a7448f9fc0b38dc5ffd32"
+  },
+  "launcher_delta": {
+    "scope": "scheduler_step_gpu_request_and_local_task_binding",
+    "remove_invalid_step_gres_specification": true,
+    "inherit_gpu_allocation_from_parent_job": true,
+    "bind_accelerator_by_slurm_localid": true,
+    "environment_or_dependency_change": false
+  },
+  "execution": {
+    "group": "capability_c2",
+    "job_name": "bg-p8-capability-c2",
+    "remote_namespace": "/scratch/08447/<user>/nnopp-h100/p8-corrections/launcher-c2",
+    "source_binding": "deferred_to_sealed_execution_authorization"
+  },
+  "invariants": {
+    "same_environment_locks": true,
+    "same_framework_versions": true,
+    "same_capability_requests": true,
+    "same_hypotheses_and_thresholds": true,
+    "same_output_schemas": true,
+    "no_prior_artifact_mutation": true
+  },
+  "seal": {
+    "algorithm": "sha256",
+    "canonical_payload_sha256": "218bf8bdd7ebde00433e93a1cd983b678b7ebfff08cdad336514584f68074416"
+  }
+}

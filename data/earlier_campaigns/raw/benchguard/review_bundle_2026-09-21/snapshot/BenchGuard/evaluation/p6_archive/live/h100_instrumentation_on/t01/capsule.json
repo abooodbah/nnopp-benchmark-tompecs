@@ -1,0 +1,796 @@
+{
+  "identity": {
+    "allocation_id": "3389107",
+    "archive": "live",
+    "capsule_id": "bg-dd8222e315971ebdeb94",
+    "config_id": "h100_instrumentation_on",
+    "execution_path": "live/h100_instrumentation_on/t01",
+    "hostnames": [
+      "c561-005"
+    ],
+    "repeat_id": "t01",
+    "timestamp": "2026-08-10T15:14:42.910891Z"
+  },
+  "integrity": {
+    "artifacts": [
+      {
+        "path": "bound/referenced_artifact/collect.py",
+        "role": "referenced_artifact",
+        "sha256": "3949162cb7de28f5207b8e81471db8973e6e53584cebf3f7827d5bfaae01d41b",
+        "size_bytes": 64056
+      },
+      {
+        "path": "bound/referenced_artifact/p6_anchor_common.py",
+        "role": "referenced_artifact",
+        "sha256": "7084cbf1352ae8fe6b90c75b1016b89eaac12cca3942198acee0938221f09d0f",
+        "size_bytes": 26722
+      },
+      {
+        "path": "bound/referenced_artifact/p6_h100_anchor.py",
+        "role": "referenced_artifact",
+        "sha256": "2d637d5d7e045f8d5fc7ec0f0645acf96d20fa471788d160d2e7e11c1aadb9c0",
+        "size_bytes": 176
+      },
+      {
+        "path": "bound/referenced_artifact/p6_h100_overhead_boundary.sbatch",
+        "role": "referenced_artifact",
+        "sha256": "f1f32d5682aed881719a5ecbab669bcdf3c62812701126a4ffb3da97f0bb6e4b",
+        "size_bytes": 3524
+      },
+      {
+        "path": "bound/referenced_artifact/p6_run_h100_anchor_node.sh",
+        "role": "referenced_artifact",
+        "sha256": "3a6b4f46132b40e974da4685b3be728b60220193b6405a50e7f5db7cdf4a75d1",
+        "size_bytes": 967
+      },
+      {
+        "path": "bound/referenced_artifact/p6_supervisor.py",
+        "role": "referenced_artifact",
+        "sha256": "92405829bb2ef549c8a4dfac72f26e7f11216d128fb2ba9dcd657822d3117b6f",
+        "size_bytes": 29267
+      },
+      {
+        "path": "bound/referenced_artifact/stage-manifest.sha256",
+        "role": "referenced_artifact",
+        "sha256": "bc90e07104026a4c4bc8a4829c24bb2e863c03ab2a37b6b7b12e5eeb4dcbc729",
+        "size_bytes": 1418
+      },
+      {
+        "path": "execution/hardware_inventory.json",
+        "role": "referenced_artifact",
+        "sha256": "130162dfbc591fd42bd1090978725f99cbf79abfb063a1f491b9b464cac9f36c",
+        "size_bytes": 2806
+      },
+      {
+        "path": "execution/post_run_manifest.json",
+        "role": "referenced_artifact",
+        "sha256": "f9fa3b290e9e501921898e70c3de5a383b2ed79b7eca9781988c535d22f039ad",
+        "size_bytes": 4033
+      },
+      {
+        "path": "execution/power_samples.csv",
+        "role": "referenced_artifact",
+        "sha256": "e2d131661d82e69b1a25863395b3e1a87a36c1d0f8fb832ee1db59b370db90b6",
+        "size_bytes": 28
+      },
+      {
+        "path": "execution/rank_records/rank-00000.json",
+        "role": "referenced_artifact",
+        "sha256": "9b779bf6d5e45e858285871cdab7f52db242b2d1c5c45da1cba846a570fb9a87",
+        "size_bytes": 240
+      },
+      {
+        "path": "execution/rank_records/rank-00001.json",
+        "role": "referenced_artifact",
+        "sha256": "7e85058bab6c819c2f9ff76648c4fcfd61b368381f424d0215bb9dddd3b740ff",
+        "size_bytes": 240
+      },
+      {
+        "path": "execution/rank_records/rank-00002.json",
+        "role": "referenced_artifact",
+        "sha256": "f44e996c48e1f2c31597473e22fb827dc6a148b56b155a5a19c481d042ba2dec",
+        "size_bytes": 240
+      },
+      {
+        "path": "execution/rank_records/rank-00003.json",
+        "role": "referenced_artifact",
+        "sha256": "b1b263e8a0eb540c1b89077c3584179f546b1e363169a1dc9502d4a39dd3dd10",
+        "size_bytes": 240
+      },
+      {
+        "path": "execution/raw_metrics.json",
+        "role": "raw_metrics",
+        "sha256": "e5c51817a83426fab03ed86c4f5b9dc801bb31565dff0f1b5e9490d1588fd2a3",
+        "size_bytes": 2032
+      },
+      {
+        "path": "execution/requested.json",
+        "role": "requested_configuration",
+        "sha256": "769098906f7e2593e528c8552b07e56c407b577acedc6d511a1729613d3cfd0c",
+        "size_bytes": 384
+      },
+      {
+        "path": "execution/resolved.bound.json",
+        "role": "resolved_configuration",
+        "sha256": "ddefceb97d617d0cc984a3ed80d6d78c6bc7be8be1f3fcdd481c9ecf3c6d0eae",
+        "size_bytes": 8531
+      },
+      {
+        "path": "execution/resolved.early.json",
+        "role": "referenced_artifact",
+        "sha256": "876134f4e7cb12d0177185a5e7aca364d3eb0d6377cc946198b192c08eea73ea",
+        "size_bytes": 5302
+      },
+      {
+        "path": "execution/runtime.log",
+        "role": "runtime_log",
+        "sha256": "30ce9bb9ace3ebbce8dad3f18abde6a0c312e94a992ce929c5f4b49302c55adb",
+        "size_bytes": 671
+      },
+      {
+        "path": "execution/status.json",
+        "role": "harness_status",
+        "sha256": "98b6460623ae2cb3ab38edf32f1b5de5738a68bac4b6c6ba646981fadf1e9ef5",
+        "size_bytes": 92
+      }
+    ],
+    "capsule_hash": "44a31955a185c2377594202670a7c366326d101295436245a1df051eaf8db222"
+  },
+  "observation": {
+    "communication": null,
+    "measurement_boundary": {
+      "clock": "time.perf_counter",
+      "id": "device-global-training-step-v1",
+      "measured_steps_included": 20,
+      "scope": "device",
+      "source_artifacts": [
+        "/scratch/08447/<user>/nnopp-h100/p6/overhead_boundary/h100_instrumentation_on/t01/raw_metrics.json"
+      ],
+      "start": "after input generation and device synchronization",
+      "stop": "after optimizer step and device synchronization",
+      "warmup_steps_excluded": 5
+    },
+    "memory_bytes": [
+      2539709440
+    ],
+    "power_watts": [
+      177.21,
+      174.82,
+      162.91,
+      164.04
+    ],
+    "step_time_ms": [
+      13.667292892932892,
+      13.506323099136353,
+      13.582976534962654,
+      13.475636020302773,
+      13.479072600603104,
+      13.395177200436592,
+      13.431208208203316,
+      13.417961075901985,
+      13.419589027762413,
+      13.48012313246727,
+      13.51134292781353,
+      13.405004516243935,
+      13.316107913851738,
+      13.316411525011063,
+      13.35027627646923,
+      13.354247435927391,
+      13.3503507822752,
+      13.475874438881874,
+      13.596175238490105,
+      13.486657291650772
+    ],
+    "throughput_tokens_per_s": [
+      2397548.6774666063,
+      2426122.917353822,
+      2412431.4663766804,
+      2431647.7493626876,
+      2431027.7843991905,
+      2446253.5664650993,
+      2439691.16493827,
+      2442099.7955382178,
+      2441803.540496631,
+      2430838.3297387925,
+      2425221.547189512,
+      2444460.198449941,
+      2460779.0964140454,
+      2460722.991209359,
+      2454481.040048274,
+      2453751.1497535324,
+      2454467.3420495396,
+      2431604.7280356553,
+      2410089.5601312495,
+      2429660.6113277446
+    ],
+    "tokens": [
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768
+    ]
+  },
+  "outcome": {
+    "error_signature": null,
+    "failure_stage": null,
+    "source": {
+      "authority": "process_exit_code",
+      "evidence": {
+        "exit_code": 0,
+        "path": "status.json",
+        "role": "harness_status"
+      },
+      "launcher_evidence": {
+        "exit_code": 0,
+        "path": "status.json",
+        "role": "harness_status"
+      },
+      "process_exit_code": 0,
+      "runtime_fact_evidence": {
+        "backend": {
+          "line": 4,
+          "path": "runtime.log",
+          "text": "BENCHGUARD_RUNTIME_FACT observed_backend=nccl basis=torch.distributed.get_backend"
+        },
+        "transport": null
+      }
+    },
+    "status": "native_success"
+  },
+  "planned_vs_resolved": {
+    "requested": {
+      "config_id": "h100_instrumentation_on",
+      "node_count": 1,
+      "paradigm": "ddp",
+      "platform": "stampede3-h100",
+      "repeat_id": "t01",
+      "requested": {
+        "collector_mode": "on",
+        "measurement_boundary": "device",
+        "rank_semantics": "device",
+        "transport": "intra-node-nccl"
+      },
+      "schema": "benchguard.requested_configuration.v1",
+      "workload": {
+        "measured_steps": 20,
+        "model": "TinyTransformerLM",
+        "warmup_steps": 5
+      },
+      "world_size": 4
+    },
+    "resolved": {
+      "benchguard_resolution": {
+        "rank_record_count": 4,
+        "source": "post_run_manifest",
+        "source_path": "/scratch/08447/<user>/nnopp-h100/p6/overhead_boundary/h100_instrumentation_on/t01/post_run_manifest.json",
+        "source_sha256": "f9fa3b290e9e501921898e70c3de5a383b2ed79b7eca9781988c535d22f039ad"
+      },
+      "config_id": "h100_instrumentation_on",
+      "cuda_inventory": {
+        "device_count": 4,
+        "devices": [
+          {
+            "index": 0,
+            "name": "NVIDIA H100",
+            "pci_identity": null,
+            "total_memory_bytes": 99951443968
+          },
+          {
+            "index": 1,
+            "name": "NVIDIA H100",
+            "pci_identity": null,
+            "total_memory_bytes": 99951443968
+          },
+          {
+            "index": 2,
+            "name": "NVIDIA H100",
+            "pci_identity": null,
+            "total_memory_bytes": 99951443968
+          },
+          {
+            "index": 3,
+            "name": "NVIDIA H100",
+            "pci_identity": null,
+            "total_memory_bytes": 99951443968
+          }
+        ]
+      },
+      "environment": {
+        "CCL_CONFIGURATION": "cpu_gpu_dpcpp",
+        "CCL_ROOT": "/opt/intel/oneapi/ccl/2021.11",
+        "FI_PROVIDER": "opx",
+        "I_MPI_CC": "icx",
+        "I_MPI_CXX": "icpx",
+        "I_MPI_F77": "ifx",
+        "I_MPI_F90": "ifx",
+        "I_MPI_FC": "ifx",
+        "I_MPI_HYDRA_BOOTSTRAP": "slurm",
+        "I_MPI_HYDRA_BOOTSTRAP_EXEC_EXTRA_ARGS": "--external-launcher",
+        "I_MPI_ROOT": "/opt/intel/oneapi/mpi/2021.11",
+        "I_MPI_STARTUP_MODE": "pmi_shm_netmod",
+        "PMI_FD": "11",
+        "PMI_JOBID": "3389107.1",
+        "PMI_RANK": "0",
+        "PMI_SIZE": "1",
+        "SLURM_CLUSTER_NAME": "stampede3",
+        "SLURM_COMMAND": "srun",
+        "SLURM_CONF": "/etc/slurm/slurm.conf",
+        "SLURM_CPUS_ON_NODE": "96",
+        "SLURM_CPUS_PER_TASK": "96",
+        "SLURM_CPU_BIND": "quiet,mask_cpu:0xFFFFFFFFFFFFFFFFFFFFFFFF",
+        "SLURM_CPU_BIND_LIST": "0xFFFFFFFFFFFFFFFFFFFFFFFF",
+        "SLURM_CPU_BIND_TYPE": "mask_cpu:",
+        "SLURM_CPU_BIND_VERBOSE": "quiet",
+        "SLURM_DISTRIBUTION": "cyclic",
+        "SLURM_GTIDS": "0",
+        "SLURM_JOBID": "3389107",
+        "SLURM_JOB_ACCOUNT": "<account>",
+        "SLURM_JOB_CPUS_PER_NODE": "96",
+        "SLURM_JOB_END_TIME": "1786378419",
+        "SLURM_JOB_GID": "816108",
+        "SLURM_JOB_ID": "3389107",
+        "SLURM_JOB_NAME": "bg-p6-h100-overhead",
+        "SLURM_JOB_NODELIST": "c561-005",
+        "SLURM_JOB_NUM_NODES": "1",
+        "SLURM_JOB_PARTITION": "h100",
+        "SLURM_JOB_QOS": "qdefault",
+        "SLURM_JOB_START_TIME": "1786374819",
+        "SLURM_JOB_UID": "877463",
+        "SLURM_JOB_USER": "<user>",
+        "SLURM_LAUNCH_NODE_IPADDR": "129.114.122.174",
+        "SLURM_LOCALID": "0",
+        "SLURM_MPI_TYPE": "pmi2",
+        "SLURM_NNODES": "1",
+        "SLURM_NODEID": "0",
+        "SLURM_NODELIST": "c561-005",
+        "SLURM_NPROCS": "1",
+        "SLURM_NTASKS": "1",
+        "SLURM_NTASKS_PER_NODE": "1",
+        "SLURM_PRIO_PROCESS": "0",
+        "SLURM_PROCID": "0",
+        "SLURM_QUEUE": "h100",
+        "SLURM_SRUN_COMM_HOST": "129.114.122.174",
+        "SLURM_SRUN_COMM_PORT": "46543",
+        "SLURM_STEPID": "1",
+        "SLURM_STEP_ID": "1",
+        "SLURM_STEP_LAUNCHER_PORT": "46543",
+        "SLURM_STEP_NODELIST": "c561-005",
+        "SLURM_STEP_NUM_NODES": "1",
+        "SLURM_STEP_NUM_TASKS": "1",
+        "SLURM_STEP_TASKS_PER_NODE": "1",
+        "SLURM_SUBMIT_DIR": "/home1/08447/<user>",
+        "SLURM_SUBMIT_HOST": "login4.stampede3.tacc.utexas.edu",
+        "SLURM_TACC_ACCOUNT": "<account>",
+        "SLURM_TACC_CORES": "1",
+        "SLURM_TACC_JOBNAME": "bg-p6-h100-overhead",
+        "SLURM_TACC_NCORES_SET": "1",
+        "SLURM_TACC_NNODES_SET": "1",
+        "SLURM_TACC_NODES": "1",
+        "SLURM_TACC_RUNLIMIT_MINS": "-2",
+        "SLURM_TASKS_PER_NODE": "1",
+        "SLURM_TASK_PID": "2936495",
+        "SLURM_TOPOLOGY_ADDR": "c561-005",
+        "SLURM_TOPOLOGY_ADDR_PATTERN": "node",
+        "SLURM_TRES_PER_TASK": "cpu:96",
+        "SLURM_UMASK": "0077",
+        "TORCH_NCCL_ASYNC_ERROR_HANDLING": "1"
+      },
+      "finished_at": "2026-08-10T15:14:34.278333Z",
+      "instrumentation": {
+        "power_sampler": "on",
+        "power_scope": "node"
+      },
+      "measurement_boundary": {
+        "clock": "time.perf_counter",
+        "id": "device-global-training-step-v1",
+        "measured_steps_included": 20,
+        "scope": "device",
+        "start": "after input generation and device synchronization",
+        "stop": "after optimizer step and device synchronization",
+        "warmup_steps_excluded": 5
+      },
+      "node_count": 1,
+      "paradigm": "ddp",
+      "platform": "stampede3-h100",
+      "rank_semantics": {
+        "basis": "one torch CUDA ordinal per local rank",
+        "value": "device",
+        "visible_device_count": 4
+      },
+      "rank_to_device_map": "global rank maps to LOCAL_RANK on each Slurm node",
+      "repeat_id": "t01",
+      "runtime_topology": {
+        "rank_record_artifacts": [
+          {
+            "path": "/scratch/08447/<user>/nnopp-h100/p6/overhead_boundary/h100_instrumentation_on/t01/rank_records/rank-00000.json",
+            "sha256": "9b779bf6d5e45e858285871cdab7f52db242b2d1c5c45da1cba846a570fb9a87",
+            "size_bytes": 240
+          },
+          {
+            "path": "/scratch/08447/<user>/nnopp-h100/p6/overhead_boundary/h100_instrumentation_on/t01/rank_records/rank-00001.json",
+            "sha256": "7e85058bab6c819c2f9ff76648c4fcfd61b368381f424d0215bb9dddd3b740ff",
+            "size_bytes": 240
+          },
+          {
+            "path": "/scratch/08447/<user>/nnopp-h100/p6/overhead_boundary/h100_instrumentation_on/t01/rank_records/rank-00002.json",
+            "sha256": "f44e996c48e1f2c31597473e22fb827dc6a148b56b155a5a19c481d042ba2dec",
+            "size_bytes": 240
+          },
+          {
+            "path": "/scratch/08447/<user>/nnopp-h100/p6/overhead_boundary/h100_instrumentation_on/t01/rank_records/rank-00003.json",
+            "sha256": "b1b263e8a0eb540c1b89077c3584179f546b1e363169a1dc9502d4a39dd3dd10",
+            "size_bytes": 240
+          }
+        ],
+        "rank_records": [
+          {
+            "accelerator": {
+              "backend": "nccl",
+              "device_name": "NVIDIA H100",
+              "kind": "cuda",
+              "visible_device_count": 4
+            },
+            "device": "cuda:0",
+            "hostname": "c561-005.stampede3.tacc.utexas.edu",
+            "local_rank": 0,
+            "phase": "pre_process_group_init",
+            "rank": 0,
+            "world_size": 4
+          },
+          {
+            "accelerator": {
+              "backend": "nccl",
+              "device_name": "NVIDIA H100",
+              "kind": "cuda",
+              "visible_device_count": 4
+            },
+            "device": "cuda:1",
+            "hostname": "c561-005.stampede3.tacc.utexas.edu",
+            "local_rank": 1,
+            "phase": "pre_process_group_init",
+            "rank": 1,
+            "world_size": 4
+          },
+          {
+            "accelerator": {
+              "backend": "nccl",
+              "device_name": "NVIDIA H100",
+              "kind": "cuda",
+              "visible_device_count": 4
+            },
+            "device": "cuda:2",
+            "hostname": "c561-005.stampede3.tacc.utexas.edu",
+            "local_rank": 2,
+            "phase": "pre_process_group_init",
+            "rank": 2,
+            "world_size": 4
+          },
+          {
+            "accelerator": {
+              "backend": "nccl",
+              "device_name": "NVIDIA H100",
+              "kind": "cuda",
+              "visible_device_count": 4
+            },
+            "device": "cuda:3",
+            "hostname": "c561-005.stampede3.tacc.utexas.edu",
+            "local_rank": 3,
+            "phase": "pre_process_group_init",
+            "rank": 3,
+            "world_size": 4
+          }
+        ],
+        "rank_to_device": [
+          {
+            "device": "cuda:0",
+            "hostname": "c561-005.stampede3.tacc.utexas.edu",
+            "rank": 0
+          },
+          {
+            "device": "cuda:1",
+            "hostname": "c561-005.stampede3.tacc.utexas.edu",
+            "rank": 1
+          },
+          {
+            "device": "cuda:2",
+            "hostname": "c561-005.stampede3.tacc.utexas.edu",
+            "rank": 2
+          },
+          {
+            "device": "cuda:3",
+            "hostname": "c561-005.stampede3.tacc.utexas.edu",
+            "rank": 3
+          }
+        ],
+        "world_size": 4
+      },
+      "schema": "benchguard.instrumented_anchor.v1",
+      "stack": {
+        "distributed_backend": "nccl",
+        "python_version": "3.12.11",
+        "runtime_backend_detail": "torch DistributedDataParallel",
+        "torch_version": "2.11.0+cu128"
+      },
+      "started_at": "2026-08-10T15:14:27.547035Z",
+      "status": "completed",
+      "workload": {
+        "activation_checkpointing": "disabled",
+        "dataset": "counter-seeded synthetic tokens",
+        "global_batch_size": 32,
+        "hidden_size": 512,
+        "learning_rate": 0.001,
+        "measured_steps": 20,
+        "micro_batch_size": 8,
+        "mlp_ratio": 4,
+        "model": "TinyTransformerLM",
+        "num_heads": 8,
+        "num_layers": 6,
+        "precision": "bf16",
+        "seed": 17,
+        "seq_len": 1024,
+        "tokens_per_step": 32768,
+        "vocab_size": 8192,
+        "warmup_steps": 5
+      },
+      "world_size": 4
+    }
+  },
+  "schema_version": "1.1.0",
+  "software": {
+    "code_commit": null,
+    "collective_library": {
+      "observed_backend": "nccl",
+      "packages": {}
+    },
+    "driver": {
+      "accelerator_vendor": "nvidia",
+      "accelerators": [
+        {
+          "index": 0,
+          "memory_mib": 95830,
+          "name": "NVIDIA H100",
+          "pci_bus_id": "00000000:4C:00.0",
+          "uuid": "GPU-721408c1-6faf-17df-db6e-e8294a6dc03e"
+        },
+        {
+          "index": 1,
+          "memory_mib": 95830,
+          "name": "NVIDIA H100",
+          "pci_bus_id": "00000000:5D:00.0",
+          "uuid": "GPU-5940e50a-862e-6181-7d9a-8a61d2c78963"
+        },
+        {
+          "index": 2,
+          "memory_mib": 95830,
+          "name": "NVIDIA H100",
+          "pci_bus_id": "00000000:CC:00.0",
+          "uuid": "GPU-3c7b5457-2560-29bf-7be6-b383be1c7f01"
+        },
+        {
+          "index": 3,
+          "memory_mib": 95830,
+          "name": "NVIDIA H100",
+          "pci_bus_id": "00000000:DC:00.0",
+          "uuid": "GPU-cdf4f311-7c2e-133b-2e63-daa6861b9e92"
+        }
+      ],
+      "host": {
+        "logical_cpu_count": 96,
+        "machine": "x86_64",
+        "processor": "x86_64",
+        "release": "5.14.0-611.24.1.el9_7.x86_64",
+        "system": "Linux"
+      },
+      "probe_evidence": {
+        "nvidia_smi": {
+          "available": true,
+          "returncode": 0,
+          "stderr": ""
+        },
+        "xpu_smi": {
+          "result": {
+            "available": false,
+            "device_count": 0,
+            "devices": [],
+            "runtime_version": null
+          },
+          "returncode": 0,
+          "source": "torch_xpu"
+        }
+      },
+      "version": "590.48.01"
+    },
+    "environment_digest": "aa6adb63cfcdb02b4ed7c81d4e97f2ec2c1999ceab893822a14f80f8f6dc04b9",
+    "framework": {
+      "packages": {
+        "deepspeed": "0.19.4",
+        "torch": "2.11.0+cu128"
+      },
+      "runtime": {
+        "cuda_available": true,
+        "cuda_runtime": "12.8",
+        "distributed_available": true,
+        "hip_runtime": null,
+        "version": "2.11.0+cu128",
+        "xpu_available": false
+      }
+    },
+    "launcher": {
+      "kind": "slurm",
+      "python_executable": "/scratch/08447/<user>/nnopp-h100/venv/bin/python",
+      "python_version": "3.12.11"
+    },
+    "nondefault_environment": {
+      "CCL_CONFIGURATION": "cpu_gpu_dpcpp",
+      "CCL_ROOT": "/opt/intel/oneapi/ccl/2021.11",
+      "CPATH": "/opt/intel/oneapi/ccl/2021.11/include:/opt/intel/oneapi/mpi/2021.11/include:/opt/intel/oneapi/mkl/2024.0/include:/opt/intel/oneapi/ipp/2021.10/include:/opt/intel/oneapi/ippcp/2021.9/include:/opt/intel/oneapi/dpl/2022.3/include:/opt/intel/oneapi/dpcpp-ct/2024.0/include:/scratch/projects/compilers/intel24.0/oneapi/dnnl/2024.0/include:/scratch/projects/compilers/intel24.0/oneapi/dal/2024.0/include/dal:/opt/intel/oneapi/dev-utilities/2024.0/include:/opt/intel/oneapi/compiler/2024.0/include:/opt/intel/oneapi/tbb/2021.11/include",
+      "FI_PROVIDER": "opx",
+      "I_MPI_CC": "icx",
+      "I_MPI_CXX": "icpx",
+      "I_MPI_F77": "ifx",
+      "I_MPI_F90": "ifx",
+      "I_MPI_FC": "ifx",
+      "I_MPI_HYDRA_BOOTSTRAP": "slurm",
+      "I_MPI_HYDRA_BOOTSTRAP_EXEC_EXTRA_ARGS": "--external-launcher",
+      "I_MPI_ROOT": "/opt/intel/oneapi/mpi/2021.11",
+      "I_MPI_STARTUP_MODE": "pmi_shm_netmod",
+      "LD_LIBRARY_PATH": "/opt/apps/python/3.12.11/lib:/opt/intel/oneapi/ccl/2021.11/lib:/opt/intel/oneapi/mpi/2021.11/lib:/opt/intel/oneapi/mkl/2024.0/lib:/opt/intel/oneapi/ipp/2021.10/lib:/opt/intel/oneapi/ippcp/2021.9/lib:/opt/intel/oneapi/dpl/2022.3/lib:/scratch/projects/compilers/intel24.0/oneapi/dnnl/2024.0/lib:/opt/intel/oneapi/debugger/2024.0/opt/debugger/lib:/scratch/projects/compilers/intel24.0/oneapi/dal/2024.0/lib:/opt/intel/oneapi/compiler/2024.0/include/sycl/ext/intel/esimd/emu:/opt/intel/oneapi/compiler/2024.0/opt/compiler/lib:/opt/intel/oneapi/compiler/2024.0/lib:/opt/intel/oneapi/tbb/2021.11/lib:/opt/intel/oneapi/compiler/2024.0/lib/clang/17/lib/x86_64-unknown-linux-gnu:/opt/apps/gcc/13.2.0/lib64:/opt/apps/gcc/13.2.0/lib:/usr/lib64",
+      "LIBRARY_PATH": "/opt/intel/oneapi/ccl/2021.11/lib:/opt/intel/oneapi/mpi/2021.11/lib:/opt/intel/oneapi/mkl/2024.0/lib:/opt/intel/oneapi/ipp/2021.10/lib:/opt/intel/oneapi/ippcp/2021.9/lib:/opt/intel/oneapi/dpl/2022.3/lib:/scratch/projects/compilers/intel24.0/oneapi/dnnl/2024.0/lib:/scratch/projects/compilers/intel24.0/oneapi/dal/2024.0/lib:/opt/intel/oneapi/compiler/2024.0/opt/compiler/lib:/opt/intel/oneapi/compiler/2024.0/lib:/opt/intel/oneapi/tbb/2021.11/lib",
+      "MPI_ROOT": "/opt/intel/oneapi/mpi/2021.11",
+      "OMPI_MCA_plm_slurm_args": "--external-launcher",
+      "OMP_NUM_THREADS": "1",
+      "ONEAPI_ROOT": "/opt/intel/oneapi",
+      "PATH": "/scratch/08447/<user>/nnopp-h100/venv/bin:/opt/apps/xalt/xalt/bin:/opt/apps/python/3.12.11/bin:/home1/apps/cmake/4.1.1/bin:/opt/apps/autotools/1.4/bin:/opt/intel/oneapi/mpi/2021.11/bin:/opt/intel/oneapi/mkl/2024.0/bin:/opt/intel/oneapi/inspector/2024.0/bin64:/opt/intel/oneapi/dpcpp-ct/2024.0/bin:/opt/intel/oneapi/debugger/2024.0/bin:/opt/intel/oneapi/dev-utilities/2024.0/bin:/opt/intel/oneapi/compiler/2024.0/bin/compiler:/opt/intel/oneapi/compiler/2024.0/bin:/opt/apps/gcc/13.2.0/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:.:/scratch/projects/tools",
+      "PYTHONPATH": "/scratch/08447/<user>/nnopp-h100/BenchGuard:/opt/apps/python/3.12.11:/opt/intel/oneapi/debugger/2024.0/opt/debugger",
+      "SLURM_CLUSTER_NAME": "stampede3",
+      "SLURM_COMMAND": "sbatch",
+      "SLURM_CONF": "/etc/slurm/slurm.conf",
+      "SLURM_CPUS_ON_NODE": "96",
+      "SLURM_CPUS_PER_TASK": "96",
+      "SLURM_GTIDS": "0",
+      "SLURM_JOBID": "3389107",
+      "SLURM_JOB_ACCOUNT": "<account>",
+      "SLURM_JOB_CPUS_PER_NODE": "96",
+      "SLURM_JOB_END_TIME": "1786378419",
+      "SLURM_JOB_GID": "816108",
+      "SLURM_JOB_ID": "3389107",
+      "SLURM_JOB_NAME": "bg-p6-h100-overhead",
+      "SLURM_JOB_NODELIST": "c561-005",
+      "SLURM_JOB_NUM_NODES": "1",
+      "SLURM_JOB_PARTITION": "h100",
+      "SLURM_JOB_QOS": "qdefault",
+      "SLURM_JOB_START_TIME": "1786374819",
+      "SLURM_JOB_UID": "877463",
+      "SLURM_JOB_USER": "<user>",
+      "SLURM_LOCALID": "0",
+      "SLURM_NNODES": "1",
+      "SLURM_NODEID": "0",
+      "SLURM_NODELIST": "c561-005",
+      "SLURM_NPROCS": "1",
+      "SLURM_NTASKS": "1",
+      "SLURM_NTASKS_PER_NODE": "1",
+      "SLURM_PRIO_PROCESS": "0",
+      "SLURM_PROCID": "0",
+      "SLURM_QUEUE": "h100",
+      "SLURM_SUBMIT_DIR": "/home1/08447/<user>",
+      "SLURM_SUBMIT_HOST": "login4.stampede3.tacc.utexas.edu",
+      "SLURM_TACC_ACCOUNT": "<account>",
+      "SLURM_TACC_CORES": "1",
+      "SLURM_TACC_JOBNAME": "bg-p6-h100-overhead",
+      "SLURM_TACC_NCORES_SET": "1",
+      "SLURM_TACC_NNODES_SET": "1",
+      "SLURM_TACC_NODES": "1",
+      "SLURM_TACC_RUNLIMIT_MINS": "60",
+      "SLURM_TASKS_PER_NODE": "1",
+      "SLURM_TASK_PID": "2936334",
+      "SLURM_TOPOLOGY_ADDR": "c561-005",
+      "SLURM_TOPOLOGY_ADDR_PATTERN": "node",
+      "SLURM_TRES_PER_TASK": "cpu:96",
+      "VIRTUAL_ENV": "/scratch/08447/<user>/nnopp-h100/venv"
+    }
+  },
+  "topology": {
+    "devices_per_node": 4,
+    "interconnect": {
+      "infiniband_devices": [
+        {
+          "firmware_version": "4.2.5",
+          "name": "hfi1_0",
+          "node_guid": "0011:7501:0179:e330",
+          "node_type": "1: CA"
+        },
+        {
+          "firmware_version": "28.41.1000",
+          "name": "mlx5_0",
+          "node_guid": "a088:c203:003c:ca64",
+          "node_type": "1: CA"
+        }
+      ],
+      "network_interfaces": [
+        "eno12409np1",
+        "eno8303",
+        "eno8403",
+        "ens6f1np1",
+        "ibp203s0",
+        "ibp92s0",
+        "lo"
+      ]
+    },
+    "node_count": 1,
+    "rank_semantics": "card",
+    "rank_to_device": [
+      {
+        "device": "cuda:0",
+        "hostname": "c561-005.stampede3.tacc.utexas.edu",
+        "rank": 0
+      },
+      {
+        "device": "cuda:1",
+        "hostname": "c561-005.stampede3.tacc.utexas.edu",
+        "rank": 1
+      },
+      {
+        "device": "cuda:2",
+        "hostname": "c561-005.stampede3.tacc.utexas.edu",
+        "rank": 2
+      },
+      {
+        "device": "cuda:3",
+        "hostname": "c561-005.stampede3.tacc.utexas.edu",
+        "rank": 3
+      }
+    ],
+    "world_size": 4
+  },
+  "transport": {
+    "deciding_environment": {
+      "CCL_CONFIGURATION": "cpu_gpu_dpcpp",
+      "CCL_ROOT": "/opt/intel/oneapi/ccl/2021.11",
+      "FI_PROVIDER": "opx",
+      "I_MPI_CC": "icx",
+      "I_MPI_CXX": "icpx",
+      "I_MPI_F77": "ifx",
+      "I_MPI_F90": "ifx",
+      "I_MPI_FC": "ifx",
+      "I_MPI_HYDRA_BOOTSTRAP": "slurm",
+      "I_MPI_HYDRA_BOOTSTRAP_EXEC_EXTRA_ARGS": "--external-launcher",
+      "I_MPI_ROOT": "/opt/intel/oneapi/mpi/2021.11",
+      "I_MPI_STARTUP_MODE": "pmi_shm_netmod",
+      "OMPI_MCA_plm_slurm_args": "--external-launcher"
+    },
+    "observed_backend": "nccl",
+    "observed_transport": null,
+    "requested_backend": null
+  },
+  "workload": {
+    "dataset": {
+      "specification": "counter-seeded synthetic tokens"
+    },
+    "global_batch_size": 32,
+    "model": {
+      "name": "TinyTransformerLM"
+    },
+    "optimizer": null,
+    "per_rank_batch_size": 8,
+    "precision": "bf16",
+    "sequence_length": 1024,
+    "tokens_per_step": 32768,
+    "workload_hash": "3a40d01d4824ae00f71eb4c37e1dd3b5dcb21dc151cc9937c89dea7a56a43f81"
+  }
+}

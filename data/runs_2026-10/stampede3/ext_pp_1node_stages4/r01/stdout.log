@@ -1,0 +1,36 @@
+Warning: The cache directory for DeepSpeed Triton autotune, /home1/08447/<user>/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.
+Warning: The cache directory for DeepSpeed Triton autotune, /home1/08447/<user>/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.Warning: The cache directory for DeepSpeed Triton autotune, /home1/08447/<user>/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.
+
+Warning: The cache directory for DeepSpeed Triton autotune, /home1/08447/<user>/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.
+SEED_LAYERS=False BASE_SEED=1234 SEED_FN=None
+Using topology: {ProcessCoord(pipe=0, data=0): 0, ProcessCoord(pipe=1, data=0): 1, ProcessCoord(pipe=2, data=0): 2, ProcessCoord(pipe=3, data=0): 3}
+stage=0 layers=2
+     0: Embed
+     1: Block
+stage=1 layers=2
+     2: Block
+     3: Block
+stage=2 layers=2
+     4: Block
+     5: Block
+stage=3 layers=2
+     6: Block
+     7: Head
+  loss: loss_fn
+[2026-10-22 17:12:48,609] [WARNING] [engine.py:1963:_do_optimizer_sanity_check] **** BF16 gradient accumulation is not safe numerically with large number of accumulation steps, proceed with caution *****
+[2026-10-22 17:12:48,609] [WARNING] [engine.py:1963:_do_optimizer_sanity_check] **** BF16 gradient accumulation is not safe numerically with large number of accumulation steps, proceed with caution *****
+[2026-10-22 17:12:48,609] [WARNING] [engine.py:1963:_do_optimizer_sanity_check] **** BF16 gradient accumulation is not safe numerically with large number of accumulation steps, proceed with caution *****
+[2026-10-22 17:12:48,609] [WARNING] [engine.py:1963:_do_optimizer_sanity_check] **** BF16 gradient accumulation is not safe numerically with large number of accumulation steps, proceed with caution *****
+begin bf16_optimizer
+MA 0.02 GB         Max_MA 0.04 GB         CA 0.06 GB         Max_CA 0 GB 
+CPU Virtual Memory:  used = 22.52 GB, percent = 2.2%
+before initializing group 0
+MA 0.02 GB         Max_MA 0.02 GB         CA 0.06 GB         Max_CA 0 GB 
+CPU Virtual Memory:  used = 22.53 GB, percent = 2.2%
+after initializing group 0
+MA 0.06 GB         Max_MA 0.06 GB         CA 0.09 GB         Max_CA 0 GB 
+CPU Virtual Memory:  used = 22.53 GB, percent = 2.2%
+end bf16_ optimizer
+MA 0.06 GB         Max_MA 0.06 GB         CA 0.09 GB         Max_CA 0 GB 
+CPU Virtual Memory:  used = 22.53 GB, percent = 2.2%
+{"config": "ext_pp_1node_stages4", "repeat": "r01", "mean_ms": 28.76, "mtok_s": 0.285, "steps_w": 640.5890909090909, "ga": 8}

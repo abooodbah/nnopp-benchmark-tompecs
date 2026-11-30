@@ -1,0 +1,123 @@
+{
+ "schema": "nnopp_tompecs_run_v1",
+ "run_id": "p4_large_ddp_3g_default_r01",
+ "round": "r01",
+ "paradigm": "ddp",
+ "world_size": 3,
+ "status": "N",
+ "failure_class": "",
+ "workload": {
+  "size": "large",
+  "parameters": 705133568,
+  "vocab_size": 8192,
+  "hidden_size": 1536,
+  "num_layers": 24,
+  "num_heads": 24,
+  "mlp_ratio": 4,
+  "seq_len": 1024,
+  "micro_batch_size": 4,
+  "global_batch_size": 12,
+  "per_rank_batch": 4,
+  "warmup_steps": 3,
+  "measured_steps": 30,
+  "precision": "bf16",
+  "seed": 17
+ },
+ "stack": {
+  "torch_version": "2.11.0+cu128",
+  "dist_backend": "nccl",
+  "runtime_backend_detail": "torch_ddp",
+  "python": "3.12.13",
+  "hostname": "c301-002.ls6.tacc.utexas.edu"
+ },
+ "cuda_inventory": {
+  "device_count": 3,
+  "devices": [
+   {
+    "index": 0,
+    "name": "NVIDIA A100-PCIE-40GB",
+    "total_memory_bytes": 42406903808
+   },
+   {
+    "index": 1,
+    "name": "NVIDIA A100-PCIE-40GB",
+    "total_memory_bytes": 42406903808
+   },
+   {
+    "index": 2,
+    "name": "NVIDIA A100-PCIE-40GB",
+    "total_memory_bytes": 42406903808
+   }
+  ]
+ },
+ "env": {
+  "SLURM_JOB_GID": "816108",
+  "SLURM_JOB_END_TIME": "1795092219",
+  "SLURM_JOB_START_TIME": "1795085019",
+  "SLURM_JOB_NODELIST": "c301-002",
+  "SLURM_JOB_CPUS_PER_NODE": "128",
+  "NNOPP_SIZE": "large",
+  "SLURM_JOB_NAME": "nnopp-tompecs-gpu",
+  "SLURM_JOBID": "3595350",
+  "SLURM_JOB_QOS": "qdefault",
+  "SLURM_JOB_NUM_NODES": "1",
+  "SLURM_JOB_UID": "877463",
+  "SLURM_JOB_PARTITION": "gpu-a100-dev",
+  "SLURM_JOB_USER": "<user>",
+  "SLURM_JOB_ACCOUNT": "<account>",
+  "SLURM_JOB_ID": "3595350",
+  "TORCH_NCCL_ASYNC_ERROR_HANDLING": "1"
+ },
+ "ranks": [
+  {
+   "rank": 0,
+   "status": "completed",
+   "failure_class": "",
+   "alloc": 18640913920,
+   "res": 19658702848
+  },
+  {
+   "rank": 1,
+   "status": "completed",
+   "failure_class": "",
+   "alloc": 18640913920,
+   "res": 19658702848
+  },
+  {
+   "rank": 2,
+   "status": "completed",
+   "failure_class": "",
+   "alloc": 18640913920,
+   "res": 19658702848
+  }
+ ],
+ "summary_row": {
+  "run_id": "p4_large_ddp_3g_default_r01",
+  "round": "r01",
+  "model": "W-large",
+  "method": "ddp",
+  "gpus": 3,
+  "nccl_p2p_level": "default",
+  "status": "N",
+  "t_session_start": 1795088954279040543,
+  "t_warmup_start": 1795089002021439136,
+  "t_steady_start": 1795089015901240642,
+  "t_steady_end": 1795089142801367060,
+  "t_session_end": 1795089143223753637,
+  "tokens_steady": 368640,
+  "loss_first": 9.175895690917969,
+  "loss_last": 9.115296363830566,
+  "peak_mem_alloc_gib": 17.360703945159912,
+  "peak_mem_res_gib": 18.30859375,
+  "warmup_steps": 3,
+  "measured_steps": 30,
+  "tokens_per_step": 12288,
+  "steady_s": 126.900126418,
+  "steady_tok_s": 2904.961645079265,
+  "failure_class": "",
+  "job_id": "3595350",
+  "host": "c301-002.ls6.tacc.utexas.edu"
+ },
+ "started_at": "2026-11-19T11:49:25Z",
+ "finished_at": "2026-11-19T11:52:23Z"
+}

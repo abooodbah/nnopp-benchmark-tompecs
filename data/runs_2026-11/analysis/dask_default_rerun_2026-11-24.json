@@ -1,0 +1,1288 @@
+{
+ "meta": {
+  "definitions": "(windows as analysis/scripts/cpu_metrics.py, docstring lines 13 to 16):\n  T_ss    one session's steady-state time per batch: mean of timings.resident_batch_seconds (batches 2..K).\n  T_sess  one session's complete-session time: timings.end_to_end_seconds (fresh process launch to exit).\n  Pair    one default (14 x 8) and one 112 x 1 session with the same pair index, both ok, in the same Slurm job.\n  D_W     mean over pairs of T_W(default) - T_W(112 x 1); Q_W mean over pairs of T_W(default) / T_W(112 x 1).\n  U       T_ref,ss / (P T_ss) at P = 112 task slots; T_ref,ss is T_ss of the same job's serial session.\n  E_sess  T_ref,sess / (P T_sess); rho = E_sess / U.\n  Intervals are Student-t 95% over pairs or sessions. The serial reference is one session and is held fixed, so the\n  interval of U comes from the interval of T_ss alone.\nA failed run is listed and excluded; it is never filled.",
+  "harness_sha256": "b2b31040d0c3df32417aeb4cccdb854bd9e005635291bb907b06e6c65f6284bb",
+  "versions": "utc 2026-11-24T09:14:21Z job 3610263 host c302-005.ls6.tacc.utexas.edu\nb83a411ca7bcc985e6f8543404b8a3ae  /scratch/08447/<user>/nnopp-usefulness/dask_default_rerun/code/benchmark_harness_cputime_settings.py\nCPU(s):              128\nSocket(s):           2\nNUMA node(s):        2\nModel name:          AMD EPYC 7763 64-Core Processor\n              total        used        free      shared  buff/cache   available\nMem:            250          17         231           0           1         228\ntmpfs           126G     0  126G   0% /dev/shm\ndask 2026.8.0 distributed 2026.8.0 nprocesses_nthreads(112) = (14, 8)\nLocalCluster (self, name=None, n_workers=None, threads_per_worker=None, processes=None, loop=None, start=None, host=None, ip=None, scheduler_port=0, silence_logs=30, dashboard_address=':8787', worker_dashboard_address=None, services=None, worker_services=None, service_kwargs=None, asynchronous=False, security=None, protocol=None, blocked_handlers=None, interface=None, worker_class=None, scheduler_kwargs=None, scheduler_sync_interval=1, **worker_kwargs)\nworker-saturation 1.1 work-stealing True\njoblib 1.5.3 ray 2.58.0 sklearn 1.8.0\n"
+ },
+ "campaign": {
+  "dask": {
+   "T_ss": 4.598688963626046,
+   "E_ss": 0.4598612853570992,
+   "T_sess": 28.15979098349635,
+   "E_sess": 0.3019886305379845,
+   "cohorts": 4,
+   "sessions": 6
+  },
+  "loky": {
+   "T_ss": 4.116029014325856,
+   "E_ss": 0.5137862270674362,
+   "T_sess": 23.21647804400709,
+   "E_sess": 0.36628883585282146,
+   "cohorts": 4,
+   "sessions": 6
+  },
+  "serial": {
+   "T_ss": 236.8530099903049,
+   "T_sess": 952.440912118298
+  }
+ },
+ "gates": {
+  "valid_pairs": 12,
+  "pairs_job": "3610263",
+  "pairs_in_other_jobs": [],
+  "min_pairs": 10,
+  "pairs_ok": true,
+  "serial_ok": true,
+  "serial_same_job": true,
+  "pairs_missing": [],
+  "pass": true
+ },
+ "runs": [
+  {
+   "run_id": "pre_n56_k1_dask_default",
+   "attempt": 1,
+   "phase": "pre",
+   "pair": "pre",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 56,
+   "batches": 1,
+   "status": "ok",
+   "T_ss": null,
+   "T_sess": 11.235908408183604,
+   "resident": [],
+   "launch_to_exit_s": 12.618575116,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "pre_n56_k1_dask_benchmark",
+   "attempt": 1,
+   "phase": "pre",
+   "pair": "pre",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 56,
+   "batches": 1,
+   "status": "ok",
+   "T_ss": null,
+   "T_sess": 13.845994306262583,
+   "resident": [],
+   "launch_to_exit_s": 15.004075737,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "pre_n56_k1_serial_benchmark",
+   "attempt": 1,
+   "phase": "pre",
+   "pair": "pre",
+   "backend": "serial",
+   "settings": "benchmark",
+   "tasks": 56,
+   "batches": 1,
+   "status": "ok",
+   "T_ss": null,
+   "T_sess": 85.43069550581276,
+   "resident": [],
+   "launch_to_exit_s": 87.03512961,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p01",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p01",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.029618008993566,
+   "T_sess": 27.315445030108094,
+   "resident": [
+    4.173004807904363,
+    3.8489713920280337,
+    4.066877827048302
+   ],
+   "launch_to_exit_s": 28.976868839,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p01",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p01",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.63564700090016,
+   "T_sess": 31.950439050793648,
+   "resident": [
+    4.83019404578954,
+    4.668205853085965,
+    4.408541103824973
+   ],
+   "launch_to_exit_s": 33.118212362,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p02",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p02",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.618980065609018,
+   "T_sess": 31.325223817955703,
+   "resident": [
+    4.83005280001089,
+    4.481906562112272,
+    4.5449808347038925
+   ],
+   "launch_to_exit_s": 32.700764479,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p02",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p02",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.103222861420363,
+   "T_sess": 26.62431570282206,
+   "resident": [
+    4.140608344227076,
+    4.064837263897061,
+    4.104222976136953
+   ],
+   "launch_to_exit_s": 27.89602543,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p03",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p03",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.083557466665904,
+   "T_sess": 26.747593480162323,
+   "resident": [
+    4.251642140094191,
+    4.021137043833733,
+    3.9778932160697877
+   ],
+   "launch_to_exit_s": 27.994984605,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p03",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p03",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.556273261240373,
+   "T_sess": 30.19042642088607,
+   "resident": [
+    4.4924775226973,
+    4.498000240884721,
+    4.678342020139098
+   ],
+   "launch_to_exit_s": 31.441555597,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p04",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p04",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.590610478228579,
+   "T_sess": 31.578507853206247,
+   "resident": [
+    4.584336848463863,
+    4.7167585720308125,
+    4.470736014191061
+   ],
+   "launch_to_exit_s": 33.038118099,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p04",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p04",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.190054501717289,
+   "T_sess": 27.110595469828695,
+   "resident": [
+    4.195481124799699,
+    4.211648715194315,
+    4.163033665157855
+   ],
+   "launch_to_exit_s": 29.262751701,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p05",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p05",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 3.900351387603829,
+   "T_sess": 26.1600947342813,
+   "resident": [
+    3.921723324805498,
+    3.8697087951004505,
+    3.9096220429055393
+   ],
+   "launch_to_exit_s": 27.876546118,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p05",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p05",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.516959551566591,
+   "T_sess": 30.58954597869888,
+   "resident": [
+    4.4736596047878265,
+    4.369555382989347,
+    4.707663666922599
+   ],
+   "launch_to_exit_s": 31.663411567,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p06",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p06",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.589835174381733,
+   "T_sess": 31.18036610307172,
+   "resident": [
+    4.612556295003742,
+    4.433119693305343,
+    4.7238295348361135
+   ],
+   "launch_to_exit_s": 32.567759261,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p06",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p06",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.077128464976947,
+   "T_sess": 26.334029268007725,
+   "resident": [
+    4.137787552084774,
+    4.138604974839836,
+    3.9549928680062294
+   ],
+   "launch_to_exit_s": 27.589631572,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p07",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p07",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.026870718691498,
+   "T_sess": 26.41170752607286,
+   "resident": [
+    4.111228329129517,
+    3.9386332649737597,
+    4.030750561971217
+   ],
+   "launch_to_exit_s": 27.661369012,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p07",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p07",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.707593018033852,
+   "T_sess": 31.15994618460536,
+   "resident": [
+    4.657291709911078,
+    4.693058279342949,
+    4.772429064847529
+   ],
+   "launch_to_exit_s": 32.197681648,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p08",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p08",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.591076030395925,
+   "T_sess": 30.669673695694655,
+   "resident": [
+    4.630783854983747,
+    4.5937513848766685,
+    4.54869285132736
+   ],
+   "launch_to_exit_s": 31.644776578,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p08",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p08",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.024970851838589,
+   "T_sess": 25.934905886184424,
+   "resident": [
+    4.101330579724163,
+    3.8549143779091537,
+    4.11866759788245
+   ],
+   "launch_to_exit_s": 26.90091651,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p09",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p09",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 3.9485058981614807,
+   "T_sess": 25.046444030012935,
+   "resident": [
+    4.10629189806059,
+    3.901242058724165,
+    3.8379837376996875
+   ],
+   "launch_to_exit_s": 26.222652463,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p09",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p09",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.5120260260688765,
+   "T_sess": 29.875939291901886,
+   "resident": [
+    4.374060940928757,
+    4.621896232012659,
+    4.540120905265212
+   ],
+   "launch_to_exit_s": 30.96540032,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p10",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p10",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.532196243448804,
+   "T_sess": 31.43918793508783,
+   "resident": [
+    4.7656560759060085,
+    4.4466577102430165,
+    4.3842749441973865
+   ],
+   "launch_to_exit_s": 32.416325932,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p10",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p10",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.0078857458817465,
+   "T_sess": 25.96232169587165,
+   "resident": [
+    4.048402997665107,
+    3.917910668067634,
+    4.057343571912497
+   ],
+   "launch_to_exit_s": 27.120706145,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p11",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p11",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 3.922408160753548,
+   "T_sess": 25.240083313081414,
+   "resident": [
+    3.999237420037389,
+    3.975341327022761,
+    3.7926457352004945
+   ],
+   "launch_to_exit_s": 26.525213922,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p11",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p11",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.664295514579862,
+   "T_sess": 31.526459348853678,
+   "resident": [
+    4.729746407829225,
+    4.682725202757865,
+    4.580414933152497
+   ],
+   "launch_to_exit_s": 32.632755173,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_benchmark_p12",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p12",
+   "backend": "dask",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.57236850913614,
+   "T_sess": 31.141681659035385,
+   "resident": [
+    4.514690392185003,
+    4.782500038854778,
+    4.419915096368641
+   ],
+   "launch_to_exit_s": 32.587913555,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_dask_default_p12",
+   "attempt": 1,
+   "phase": "pair",
+   "pair": "p12",
+   "backend": "dask",
+   "settings": "default",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 4.011208492796868,
+   "T_sess": 26.393358251079917,
+   "resident": [
+    4.0012720404192805,
+    4.093635224271566,
+    3.938718213699758
+   ],
+   "launch_to_exit_s": 27.430630892,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  },
+  {
+   "run_id": "n168_k4_serial_ref",
+   "attempt": 1,
+   "phase": "ref",
+   "pair": "ref",
+   "backend": "serial",
+   "settings": "benchmark",
+   "tasks": 168,
+   "batches": 4,
+   "status": "ok",
+   "T_ss": 239.14713866387805,
+   "T_sess": 962.3361171097495,
+   "resident": [
+    239.62062838859856,
+    239.35008240211755,
+    238.47070520091802
+   ],
+   "launch_to_exit_s": 963.385828847,
+   "job": "3610263",
+   "host": "c302-005.ls6.tacc.utexas.edu",
+   "final": true,
+   "error": null
+  }
+ ],
+ "excluded": [],
+ "consistency_11_23": {
+  "n_pairs": 3,
+  "reference": {
+   "T_ss": 236.8530099903049,
+   "T_sess": 952.440912118298,
+   "label": "campaign serial T_1 (cpu_metrics.csv; the 11-23 job had no serial run)"
+  },
+  "per_setting": {
+   "default": {
+    "T_ss": {
+     "n": 3,
+     "mean": 4.042122767462084,
+     "sd": 0.06109824449785433,
+     "half_width": 0.15178870326747756,
+     "lo": 3.8903340641946067,
+     "hi": 4.193911470729562,
+     "values": [
+      4.0753876166418195,
+      4.079370606768255,
+      3.971610078976179
+     ]
+    },
+    "T_sess": {
+     "n": 3,
+     "mean": 27.152729218049597,
+     "sd": 1.0394866769491276,
+     "half_width": 2.582436468587383,
+     "lo": 24.570292749462215,
+     "hi": 29.73516568663698,
+     "values": [
+      27.266225632978603,
+      28.130810211179778,
+      26.061151809990406
+     ]
+    },
+    "U": 0.5231803038724544,
+    "E_sess": 0.3131890222544926,
+    "rho": 0.5986254068365017,
+    "U_interval": [
+     0.5042450305711154,
+     0.5435931678038004
+    ],
+    "E_sess_interval": [
+     0.28598921576427017,
+     0.34610644659608614
+    ]
+   },
+   "benchmark": {
+    "T_ss": {
+     "n": 3,
+     "mean": 4.57734479682727,
+     "sd": 0.09614723181607325,
+     "half_width": 0.23886224162515568,
+     "lo": 4.3384825552021145,
+     "hi": 4.816207038452426,
+     "values": [
+      4.622708442931374,
+      4.642417716638495,
+      4.46690823091194
+     ]
+    },
+    "T_sess": {
+     "n": 3,
+     "mean": 31.054178974203143,
+     "sd": 0.342839128532044,
+     "half_width": 0.851728346320303,
+     "lo": 30.20245062788284,
+     "hi": 31.905907320523447,
+     "values": [
+      30.836962842848152,
+      30.87616615393199,
+      31.44940792582929
+     ]
+    },
+    "U": 0.4620056193355586,
+    "E_sess": 0.27384194321821254,
+    "rho": 0.5927242694840879,
+    "U_interval": [
+     0.43909221528194675,
+     0.4874420931426473
+    ],
+    "E_sess_interval": [
+     0.26653173125315877,
+     0.28156446045113737
+    ]
+   }
+  },
+  "paired": {
+   "T_ss": {
+    "D": {
+     "n": 3,
+     "mean": -0.5352220293651851,
+     "sd": 0.0354579467900326,
+     "half_width": 0.08808953199916043,
+     "lo": -0.6233115613643456,
+     "hi": -0.44713249736602473,
+     "values": [
+      -0.5473208262895541,
+      -0.5630471098702401,
+      -0.4952981519357613
+     ]
+    },
+    "Q": {
+     "n": 3,
+     "mean": 0.8831456284777205,
+     "sd": 0.0053698851603871944,
+     "half_width": 0.013340610878256371,
+     "lo": 0.8698050175994642,
+     "hi": 0.8964862393559768,
+     "values": [
+      0.8816016988641221,
+      0.8787168358736288,
+      0.8891183506954107
+     ]
+    },
+    "pairs_default_faster": 3,
+    "classification": "default faster"
+   },
+   "T_sess": {
+    "D": {
+     "n": 3,
+     "mean": -3.9014497561535486,
+     "sd": 1.352131067029978,
+     "half_width": 3.359150872483067,
+     "lo": -7.260600628636616,
+     "hi": -0.5422988836704814,
+     "values": [
+      -3.5707372098695487,
+      -2.7453559427522123,
+      -5.388256115838885
+     ]
+    },
+    "Q": {
+     "n": 3,
+     "mean": 0.8746533202034064,
+     "sd": 0.04203014778792577,
+     "half_width": 0.10441710205100471,
+     "lo": 0.7702362181524016,
+     "hi": 0.9790704222544111,
+     "values": [
+      0.8842059372686344,
+      0.91108494723518,
+      0.8286690761064048
+     ]
+    },
+    "pairs_default_faster": 3,
+    "classification": "default faster"
+   }
+  }
+ },
+ "prediction_hash": {
+  "recorded": "81ff234f9f4bbe2a553ef4c7766962e61baacd975c2430a2e481ad646ec6eecf",
+  "local": "81ff234f9f4bbe2a553ef4c7766962e61baacd975c2430a2e481ad646ec6eecf",
+  "cluster_copy": "81ff234f9f4bbe2a553ef4c7766962e61baacd975c2430a2e481ad646ec6eecf"
+ },
+ "same_job": {
+  "n_pairs": 12,
+  "reference": {
+   "T_ss": 239.14713866387805,
+   "T_sess": 962.3361171097495,
+   "label": "same-job serial session"
+  },
+  "per_setting": {
+   "default": {
+    "T_ss": {
+     "n": 12,
+     "mean": 4.027148546625136,
+     "sd": 0.08083338801415249,
+     "half_width": 0.051359430751593195,
+     "lo": 3.9757891158735426,
+     "hi": 4.078507977376729,
+     "values": [
+      4.029618008993566,
+      4.103222861420363,
+      4.083557466665904,
+      4.190054501717289,
+      3.900351387603829,
+      4.077128464976947,
+      4.026870718691498,
+      4.024970851838589,
+      3.9485058981614807,
+      4.0078857458817465,
+      3.922408160753548,
+      4.011208492796868
+     ]
+    },
+    "T_sess": {
+     "n": 12,
+     "mean": 26.273407865626115,
+     "sd": 0.672126924913845,
+     "half_width": 0.4270519534619785,
+     "lo": 25.846355912164135,
+     "hi": 26.700459819088096,
+     "values": [
+      27.315445030108094,
+      26.62431570282206,
+      26.747593480162323,
+      27.110595469828695,
+      26.1600947342813,
+      26.334029268007725,
+      26.41170752607286,
+      25.934905886184424,
+      25.046444030012935,
+      25.96232169587165,
+      25.240083313081414,
+      26.393358251079917
+     ]
+    },
+    "U": 0.5302119563700486,
+    "E_sess": 0.3270335848266525,
+    "rho": 0.6167978313156095,
+    "U_interval": [
+     0.5235351558322281,
+     0.537061259354488
+    ],
+    "E_sess_interval": [
+     0.3218029508902267,
+     0.3324370673029643
+    ]
+   },
+   "benchmark": {
+    "T_ss": {
+     "n": 12,
+     "mean": 4.5906550727991595,
+     "sd": 0.05913953214514618,
+     "half_width": 0.03757571939652542,
+     "lo": 4.553079353402634,
+     "hi": 4.628230792195685,
+     "values": [
+      4.63564700090016,
+      4.618980065609018,
+      4.556273261240373,
+      4.590610478228579,
+      4.516959551566591,
+      4.589835174381733,
+      4.707593018033852,
+      4.591076030395925,
+      4.5120260260688765,
+      4.532196243448804,
+      4.664295514579862,
+      4.57236850913614
+     ]
+    },
+    "T_sess": {
+     "n": 12,
+     "mean": 31.052283111649256,
+     "sd": 0.607208043757334,
+     "half_width": 0.3858041861329018,
+     "lo": 30.666478925516355,
+     "hi": 31.438087297782157,
+     "values": [
+      31.950439050793648,
+      31.325223817955703,
+      30.19042642088607,
+      31.578507853206247,
+      30.58954597869888,
+      31.18036610307172,
+      31.15994618460536,
+      30.669673695694655,
+      29.875939291901886,
+      31.43918793508783,
+      31.526459348853678,
+      31.141681659035385
+     ]
+    },
+    "U": 0.46512802108587603,
+    "E_sess": 0.2767038651880989,
+    "rho": 0.5948982917479646,
+    "U_interval": [
+     0.46135173576465666,
+     0.46896663637175345
+    ],
+    "E_sess_interval": [
+     0.27330819074717155,
+     0.2801849792008295
+    ]
+   }
+  },
+  "paired": {
+   "T_ss": {
+    "D": {
+     "n": 12,
+     "mean": -0.5635065261740239,
+     "sd": 0.0911503487456493,
+     "half_width": 0.057914559062724295,
+     "lo": -0.6214210852367481,
+     "hi": -0.5055919671112996,
+     "values": [
+      -0.6060289919065935,
+      -0.5157572041886551,
+      -0.47271579457446933,
+      -0.40055597651129027,
+      -0.6166081639627614,
+      -0.5127067094047861,
+      -0.6807222993423538,
+      -0.5661051785573363,
+      -0.5635201279073958,
+      -0.5243104975670576,
+      -0.7418873538263142,
+      -0.5611600163392723
+     ]
+    },
+    "Q": {
+     "n": 12,
+     "mean": 0.8773430410777797,
+     "sd": 0.01899568588404736,
+     "half_width": 0.01206936437663525,
+     "lo": 0.8652736767011444,
+     "hi": 0.889412405454415,
+     "values": [
+      0.8692676573973571,
+      0.8883395908051723,
+      0.8962494636579853,
+      0.9127445078577313,
+      0.8634904393268461,
+      0.8882951805619361,
+      0.855399076187206,
+      0.8766944448731954,
+      0.875107075036452,
+      0.8843142552962181,
+      0.8409433211280697,
+      0.8772714808051872
+     ]
+    },
+    "pairs_default_faster": 12,
+    "classification": "default faster"
+   },
+   "T_sess": {
+    "D": {
+     "n": 12,
+     "mean": -4.778875246023138,
+     "sd": 0.6606653497407965,
+     "half_width": 0.4197695669275764,
+     "lo": -5.198644812950715,
+     "hi": -4.359105679095562,
+     "values": [
+      -4.6349940206855536,
+      -4.700908115133643,
+      -3.442832940723747,
+      -4.467912383377552,
+      -4.429451244417578,
+      -4.846336835063994,
+      -4.7482386585325,
+      -4.734767809510231,
+      -4.829495261888951,
+      -5.476866239216179,
+      -6.286376035772264,
+      -4.748323407955468
+     ]
+    },
+    "Q": {
+     "n": 12,
+     "mean": 0.8462179258642964,
+     "sd": 0.02015387234306413,
+     "half_width": 0.012805245906540813,
+     "lo": 0.8334126799577556,
+     "hi": 0.8590231717708373,
+     "values": [
+      0.8549317581108351,
+      0.8499321779007029,
+      0.8859627587657405,
+      0.8585141386620675,
+      0.855197221707637,
+      0.8445708809497731,
+      0.8476172381556173,
+      0.8456205352398357,
+      0.8383483372789546,
+      0.8257949203228719,
+      0.8005999986801295,
+      0.847525144597392
+     ]
+    },
+    "pairs_default_faster": 12,
+    "classification": "default faster"
+   }
+  }
+ },
+ "serial_resident": [
+  239.62062838859856,
+  239.35008240211755,
+  238.47070520091802
+ ],
+ "campaign_reference": {
+  "n_pairs": 12,
+  "reference": {
+   "T_ss": 236.8530099903049,
+   "T_sess": 952.440912118298,
+   "label": "campaign serial T_1 (cpu_metrics.csv)"
+  },
+  "per_setting": {
+   "default": {
+    "T_ss": {
+     "n": 12,
+     "mean": 4.027148546625136,
+     "sd": 0.08083338801415249,
+     "half_width": 0.051359430751593195,
+     "lo": 3.9757891158735426,
+     "hi": 4.078507977376729,
+     "values": [
+      4.029618008993566,
+      4.103222861420363,
+      4.083557466665904,
+      4.190054501717289,
+      3.900351387603829,
+      4.077128464976947,
+      4.026870718691498,
+      4.024970851838589,
+      3.9485058981614807,
+      4.0078857458817465,
+      3.922408160753548,
+      4.011208492796868
+     ]
+    },
+    "T_sess": {
+     "n": 12,
+     "mean": 26.273407865626115,
+     "sd": 0.672126924913845,
+     "half_width": 0.4270519534619785,
+     "lo": 25.846355912164135,
+     "hi": 26.700459819088096,
+     "values": [
+      27.315445030108094,
+      26.62431570282206,
+      26.747593480162323,
+      27.110595469828695,
+      26.1600947342813,
+      26.334029268007725,
+      26.41170752607286,
+      25.934905886184424,
+      25.046444030012935,
+      25.96232169587165,
+      25.240083313081414,
+      26.393358251079917
+     ]
+    },
+    "U": 0.5251256548613801,
+    "E_sess": 0.3236708674731066,
+    "rho": 0.6163684148292994,
+    "U_interval": [
+     0.5185129045967393,
+     0.5319092527637583
+    ],
+    "E_sess_interval": [
+     0.31849401744244504,
+     0.32901878873144036
+    ]
+   },
+   "benchmark": {
+    "T_ss": {
+     "n": 12,
+     "mean": 4.5906550727991595,
+     "sd": 0.05913953214514618,
+     "half_width": 0.03757571939652542,
+     "lo": 4.553079353402634,
+     "hi": 4.628230792195685,
+     "values": [
+      4.63564700090016,
+      4.618980065609018,
+      4.556273261240373,
+      4.590610478228579,
+      4.516959551566591,
+      4.589835174381733,
+      4.707593018033852,
+      4.591076030395925,
+      4.5120260260688765,
+      4.532196243448804,
+      4.664295514579862,
+      4.57236850913614
+     ]
+    },
+    "T_sess": {
+     "n": 12,
+     "mean": 31.052283111649256,
+     "sd": 0.607208043757334,
+     "half_width": 0.3858041861329018,
+     "lo": 30.666478925516355,
+     "hi": 31.438087297782157,
+     "values": [
+      31.950439050793648,
+      31.325223817955703,
+      30.19042642088607,
+      31.578507853206247,
+      30.58954597869888,
+      31.18036610307172,
+      31.15994618460536,
+      30.669673695694655,
+      29.875939291901886,
+      31.43918793508783,
+      31.526459348853678,
+      31.141681659035385
+     ]
+    },
+    "U": 0.46066606709379754,
+    "E_sess": 0.2738586623330024,
+    "rho": 0.5944841217862944,
+    "U_interval": [
+     0.4569260075224801,
+     0.46446785870098345
+    ],
+    "E_sess_interval": [
+     0.2704979038575883,
+     0.2773039818492549
+    ]
+   }
+  },
+  "paired": {
+   "T_ss": {
+    "D": {
+     "n": 12,
+     "mean": -0.5635065261740239,
+     "sd": 0.0911503487456493,
+     "half_width": 0.057914559062724295,
+     "lo": -0.6214210852367481,
+     "hi": -0.5055919671112996,
+     "values": [
+      -0.6060289919065935,
+      -0.5157572041886551,
+      -0.47271579457446933,
+      -0.40055597651129027,
+      -0.6166081639627614,
+      -0.5127067094047861,
+      -0.6807222993423538,
+      -0.5661051785573363,
+      -0.5635201279073958,
+      -0.5243104975670576,
+      -0.7418873538263142,
+      -0.5611600163392723
+     ]
+    },
+    "Q": {
+     "n": 12,
+     "mean": 0.8773430410777797,
+     "sd": 0.01899568588404736,
+     "half_width": 0.01206936437663525,
+     "lo": 0.8652736767011444,
+     "hi": 0.889412405454415,
+     "values": [
+      0.8692676573973571,
+      0.8883395908051723,
+      0.8962494636579853,
+      0.9127445078577313,
+      0.8634904393268461,
+      0.8882951805619361,
+      0.855399076187206,
+      0.8766944448731954,
+      0.875107075036452,
+      0.8843142552962181,
+      0.8409433211280697,
+      0.8772714808051872
+     ]
+    },
+    "pairs_default_faster": 12,
+    "classification": "default faster"
+   },
+   "T_sess": {
+    "D": {
+     "n": 12,
+     "mean": -4.778875246023138,
+     "sd": 0.6606653497407965,
+     "half_width": 0.4197695669275764,
+     "lo": -5.198644812950715,
+     "hi": -4.359105679095562,
+     "values": [
+      -4.6349940206855536,
+      -4.700908115133643,
+      -3.442832940723747,
+      -4.467912383377552,
+      -4.429451244417578,
+      -4.846336835063994,
+      -4.7482386585325,
+      -4.734767809510231,
+      -4.829495261888951,
+      -5.476866239216179,
+      -6.286376035772264,
+      -4.748323407955468
+     ]
+    },
+    "Q": {
+     "n": 12,
+     "mean": 0.8462179258642964,
+     "sd": 0.02015387234306413,
+     "half_width": 0.012805245906540813,
+     "lo": 0.8334126799577556,
+     "hi": 0.8590231717708373,
+     "values": [
+      0.8549317581108351,
+      0.8499321779007029,
+      0.8859627587657405,
+      0.8585141386620675,
+      0.855197221707637,
+      0.8445708809497731,
+      0.8476172381556173,
+      0.8456205352398357,
+      0.8383483372789546,
+      0.8257949203228719,
+      0.8005999986801295,
+      0.847525144597392
+     ]
+    },
+    "pairs_default_faster": 12,
+    "classification": "default faster"
+   }
+  }
+ },
+ "bridge": {
+  "B1_T_ss_112x1_rel_diff": -0.0017469959134943647,
+  "B1_pass": true,
+  "B2_U_112x1_minus_campaign": 0.005266735728776839,
+  "B2_pass": true,
+  "serial_T_ss_ratio_to_campaign": 1.00968587510738,
+  "T_sess_112x1_ratio_to_campaign": 1.1027171021918492
+ },
+ "outcome": "A"
+}

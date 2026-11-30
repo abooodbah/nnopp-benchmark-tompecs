@@ -1,0 +1,51 @@
+{
+ "schema": "nnopp_ext_run_v1",
+ "config_id": "ext_jax_ls6_4node",
+ "repeat_id": "r03",
+ "paradigm": "jax",
+ "world_size": 12,
+ "node_count": 4,
+ "workload": {
+  "model": "TinyTransformerLM shapes in pure JAX",
+  "vocab_size": 8192,
+  "hidden_size": 512,
+  "num_layers": 6,
+  "num_heads": 8,
+  "mlp_ratio": 4,
+  "seq_len": 1024,
+  "micro_batch_size": 8,
+  "global_batch_size": 96,
+  "warmup_steps": 5,
+  "measured_steps": 200,
+  "precision": "fp32 params, bf16 compute",
+  "seed": 17
+ },
+ "stack": {
+  "jax_version": "0.11.0",
+  "runtime_backend_detail": "jax.sharding Mesh data parallel",
+  "python": "3.12.11",
+  "hostname": "c302-004.ls6.tacc.utexas.edu"
+ },
+ "env": {
+  "SLURM_JOB_GID": "816108",
+  "SLURM_JOB_END_TIME": "1792373717",
+  "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+  "SLURM_JOB_START_TIME": "1792370717",
+  "SLURM_JOB_NODELIST": "c302-004,c306-001,c308-004,c315-011",
+  "SLURM_JOB_CPUS_PER_NODE": "128(x4)",
+  "SLURM_JOB_NAME": "nnopp-ext-ls6-4n",
+  "SLURM_JOBID": "3516150",
+  "SLURM_JOB_QOS": "qdefault",
+  "SLURM_JOB_NUM_NODES": "4",
+  "SLURM_JOB_UID": "877463",
+  "JAX_PLATFORMS": "cuda",
+  "SLURM_JOB_PARTITION": "gpu-a100",
+  "SLURM_JOB_USER": "<user>",
+  "SLURM_JOB_ACCOUNT": "<account>",
+  "XLA_FLAGS": "--xla_gpu_cuda_data_dir=/scratch/08447/<user>/nnopp-ext-ls6/cuda-nvcc/nvidia/cuda_nvcc",
+  "SLURM_JOB_ID": "3516150"
+ },
+ "started_at": "2026-10-19T01:00:11Z",
+ "finished_at": "2026-10-19T01:01:18Z",
+ "status": "completed"
+}

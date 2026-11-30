@@ -1,0 +1,110 @@
+{
+  "identity": {
+    "allocation_id": "3389107",
+    "archive": "live",
+    "capsule_id": "p6-receipt-bg-26bfb561280994d5753d",
+    "config_id": "receipt_h100_instrumentation_off",
+    "execution_path": "live/h100_instrumentation_off/t04",
+    "hostnames": null,
+    "repeat_id": "t04",
+    "timestamp": null
+  },
+  "integrity": {
+    "artifacts": [
+      {
+        "path": "execution/collection_receipt.json",
+        "role": "sealed-collection-receipt",
+        "sha256": "77b9c84fb35693f75bbbf00b923dc513af707864af9779bbd9461e7c751217f8",
+        "size_bytes": 4063
+      },
+      {
+        "path": "execution/capsule.json",
+        "role": "source-run-capsule",
+        "sha256": "1f492b591e3010219647fca79f4beae21914d9f933890232ef4152adbc32c39d",
+        "size_bytes": 27154
+      }
+    ],
+    "capsule_hash": "834a9bf2bd7885268b4a054c81a134ad3de5c233a4c881a56794bbd41efbab0b"
+  },
+  "observation": {
+    "communication": null,
+    "measurement_boundary": {
+      "clock": "time.perf_counter_ns",
+      "id": "sealed-host-observation-v1",
+      "scope": "host"
+    },
+    "memory_bytes": [
+      27154
+    ],
+    "power_watts": null,
+    "step_time_ms": [
+      7628.329179
+    ],
+    "throughput_tokens_per_s": null,
+    "tokens": null,
+    "verification": null
+  },
+  "outcome": {
+    "error_signature": null,
+    "failure_stage": null,
+    "source": {
+      "authority": "sealed verification artifact"
+    },
+    "status": "native_success"
+  },
+  "planned_vs_resolved": {
+    "requested": {
+      "measurement": "supervisor receipt",
+      "source_capsule_id": "bg-26bfb561280994d5753d"
+    },
+    "resolved": {
+      "measurement": "supervisor receipt",
+      "receipt_hash": "70d1cfc146a7c27e82b91bb39add456ab1750b79eb9e19884ae59b4093cf3f75",
+      "source_capsule_hash": "3337658be38a320b07c3a2545985c79adf910dc336c8b6d7addaff61352d5722",
+      "source_capsule_id": "bg-26bfb561280994d5753d"
+    }
+  },
+  "schema_version": "1.1.0",
+  "software": {
+    "code_commit": null,
+    "collective_library": null,
+    "driver": null,
+    "environment_digest": null,
+    "framework": {
+      "name": "BenchGuard"
+    },
+    "launcher": {
+      "name": "benchguard.p6_evidence"
+    },
+    "nondefault_environment": null
+  },
+  "topology": {
+    "devices_per_node": null,
+    "interconnect": null,
+    "node_count": null,
+    "rank_semantics": "not_applicable",
+    "rank_to_device": null,
+    "world_size": null
+  },
+  "transport": {
+    "deciding_environment": null,
+    "observed_backend": null,
+    "observed_transport": null,
+    "requested_backend": null
+  },
+  "workload": {
+    "dataset": {
+      "kind": "sealed execution evidence"
+    },
+    "global_batch_size": null,
+    "model": {
+      "name": "BenchGuard P6 evidence adapter"
+    },
+    "optimizer": null,
+    "per_rank_batch_size": null,
+    "precision": null,
+    "sequence_length": null,
+    "tokens_per_step": null,
+    "workload_hash": "061388e6077ea0ce0a8ea574e9e46f27fee57527d5618ee5b5d7c197acdfad0f"
+  }
+}

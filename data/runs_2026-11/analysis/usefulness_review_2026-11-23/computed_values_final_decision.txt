@@ -1,0 +1,96 @@
+=== 1. Worker counts in the CPU records ===
+main CPU campaign: 28 conditions.csv files under results/, 3358 condition rows (the continuation files are cumulative, so rows repeat across files)
+  dask: rows per worker count 4: 12, 14: 213, 56: 213, 112: 213
+  joblib: rows per worker count 4: 12, 14: 217, 56: 213, 112: 537
+  joblib_threading: rows per worker count 14: 213, 56: 417, 112: 215
+  ray: rows per worker count 4: 12, 14: 213, 56: 213, 112: 213
+  serial: rows per worker count 1: 232
+  rows with a library (not serial) at 1 worker: 0
+analysis/cpu_metrics.csv: 384 strong_scaling rows; worker counts [14, 56, 112]; 32 (platform, case, window) groups; groups where the four libraries do not share one T1: 0
+  rows with backend serial: 12 (consistency and cpu_memory rows; P = 1)
+11-22 usefulness job: worker counts [14, 56, 112, 128]; 11-23 job: 112 task slots only
+
+=== 2. CPU, case N=168, K=4: efficiency against the library's own 14-worker run, beside the serial reference ===
+E_own(P) = 14 T_m(14) / (P T_m(P)); E_serial(P) = T_serial / (P T_m(P)); E_own = E_serial(P) / E_serial(14)
+Lonestar6, complete session:
+  Loky: serial reference at 14, 56, 112: 0.906, 0.591, 0.366; own 14-worker reference at 56, 112: 0.653, 0.404; difference at 112: +0.038
+  Threading: serial reference at 14, 56, 112: 0.903, 0.600, 0.319; own 14-worker reference at 56, 112: 0.665, 0.353; difference at 112: +0.034
+  Dask: serial reference at 14, 56, 112: 0.834, 0.550, 0.302; own 14-worker reference at 56, 112: 0.659, 0.362; difference at 112: +0.060
+  Ray: serial reference at 14, 56, 112: 0.775, 0.425, 0.238; own 14-worker reference at 56, 112: 0.548, 0.306; difference at 112: +0.069
+  order at 112, serial reference: Loky, Threading, Dask, Ray; own reference: Loky, Dask, Threading, Ray; order changes
+Lonestar6, steady state:
+  Loky: serial reference at 14, 56, 112: 0.967, 0.769, 0.514; own 14-worker reference at 56, 112: 0.795, 0.531; difference at 112: +0.017
+  Threading: serial reference at 14, 56, 112: 0.959, 0.719, 0.449; own 14-worker reference at 56, 112: 0.750, 0.468; difference at 112: +0.019
+  Dask: serial reference at 14, 56, 112: 0.915, 0.746, 0.460; own 14-worker reference at 56, 112: 0.816, 0.503; difference at 112: +0.043
+  Ray: serial reference at 14, 56, 112: 0.945, 0.758, 0.495; own 14-worker reference at 56, 112: 0.802, 0.524; difference at 112: +0.029
+  order at 112, serial reference: Loky, Ray, Dask, Threading; own reference: Loky, Ray, Dask, Threading; same order
+Stampede3, complete session:
+  Loky: serial reference at 14, 56, 112: 0.912, 0.589, 0.376; own 14-worker reference at 56, 112: 0.646, 0.412; difference at 112: +0.036
+  Threading: serial reference at 14, 56, 112: 0.769, 0.554, 0.324; own 14-worker reference at 56, 112: 0.720, 0.422; difference at 112: +0.097
+  Dask: serial reference at 14, 56, 112: 0.883, 0.541, 0.290; own 14-worker reference at 56, 112: 0.613, 0.328; difference at 112: +0.038
+  Ray: serial reference at 14, 56, 112: 0.801, 0.408, 0.239; own 14-worker reference at 56, 112: 0.509, 0.298; difference at 112: +0.059
+  order at 112, serial reference: Loky, Threading, Dask, Ray; own reference: Threading, Loky, Dask, Ray; order changes
+Stampede3, steady state:
+  Loky: serial reference at 14, 56, 112: 0.975, 0.717, 0.504; own 14-worker reference at 56, 112: 0.736, 0.516; difference at 112: +0.013
+  Threading: serial reference at 14, 56, 112: 0.802, 0.638, 0.468; own 14-worker reference at 56, 112: 0.796, 0.583; difference at 112: +0.115
+  Dask: serial reference at 14, 56, 112: 0.973, 0.714, 0.416; own 14-worker reference at 56, 112: 0.734, 0.428; difference at 112: +0.011
+  Ray: serial reference at 14, 56, 112: 0.967, 0.623, 0.432; own 14-worker reference at 56, 112: 0.644, 0.447; difference at 112: +0.015
+  order at 112, serial reference: Loky, Threading, Ray, Dask; own reference: Threading, Loky, Ray, Dask; order changes
+
+=== 3. Final values: steady-state reference efficiency ===
+CPU, 112 workers, case N=168, K=4, reference: serial run on the same platform (analysis/cpu_metrics.csv):
+  Lonestar6: T_ref 236.85 s; Loky 0.514, Threading 0.449, Dask 0.460, Ray 0.495
+  Stampede3: T_ref 297.68 s; Loky 0.504, Threading 0.468, Dask 0.416, Ray 0.432
+GPU, W-small, Stampede3 H100, 4 GPUs, reference: October one-GPU DDP (analysis/gpu_ext2610.csv):
+  DDP: U 0.868 [0.857, 0.878]; efficiency against its own smallest scale 0.868
+  FSDP2: U 0.265 [0.264, 0.267]; efficiency against its own smallest scale 0.877
+  Megatron Core: U 0.328 [0.328, 0.329]; efficiency against its own smallest scale 0.978
+  JAX: U 0.939 [0.936, 0.942]; efficiency against its own smallest scale 0.949
+  TP: U 0.309 [0.306, 0.313]; efficiency against its own smallest scale 0.313
+  PP: U 0.104 [0.101, 0.105]; efficiency against its own smallest scale 0.720
+GPU, W-small, Lonestar6 A100, reference: October one-GPU DDP:
+  DDP at 3 GPUs: direct copies 0.718, default 0.129
+  FSDP2 at 3 GPUs: direct copies 0.355, default 0.097
+  Megatron Core at 3 GPUs: direct copies 0.325, default 0.104
+  Megatron Core at 6 GPUs: direct copies 0.233, default 0.095
+  DDP at 6 GPUs: direct copies 0.419, default 0.117
+  JAX at 3 GPUs: 0.226
+  PP at 2 GPUs: 0.184
+  PP at 4 GPUs: 0.131
+GPU, W-large, Lonestar6 A100, 11-22 runs, steady-state tokens/s, reference: one-GPU DDP of the same job, paired by round:
+  X_ref 20395 tokens/s
+  DDP: 1 GPU 1.000 [1.000, 1.000]; 2 GPUs direct 0.602 [0.596, 0.608], default 0.601 [0.593, 0.610]; 3 GPUs direct 0.512 [0.506, 0.518], default 0.052 [0.043, 0.061]; own-reference efficiency at 3 GPUs direct 0.512 [0.506, 0.518]
+  FSDP2: 1 GPU 0.759 [0.595, 0.924]; 2 GPUs direct 0.386 [0.273, 0.500], default 0.431 [0.363, 0.499]; 3 GPUs direct 0.357 [0.278, 0.437], default 0.075 [0.072, 0.077]; own-reference efficiency at 3 GPUs direct 0.474 [0.308, 0.640]
+  Megatron Core: 1 GPU 0.408 [0.406, 0.410]; 2 GPUs direct 0.222 [0.221, 0.224], default 0.222 [0.219, 0.225]; 3 GPUs direct 0.197 [0.195, 0.198], default 0.024 [0.023, 0.025]; own-reference efficiency at 3 GPUs direct 0.482 [0.480, 0.483]
+  TP: 1 GPU 0.540 [0.536, 0.543]; 2 GPUs direct 0.223 [0.111, 0.334], default 0.262 [0.208, 0.317]; 3 GPUs direct 0.210 [0.145, 0.276], default 0.045 [0.041, 0.049]; own-reference efficiency at 3 GPUs direct 0.390 [0.270, 0.510]
+Other platforms, archived ladders (analysis/gpu_performance.csv, uniform estimator), reference: that platform's one-device DDP run:
+  Rented H100 SXM (1 node) at 2: 0.946
+  Rented H100 SXM (1 node) at 4: 0.829
+  Rented H100 SXM (1 node) at 8: 0.547
+  Rented H100 SXM TP (1 node) at 2: 0.624
+  Rented H100 SXM TP (1 node) at 4: 0.577
+  Rented H100 SXM TP (1 node) at 8: 0.423
+  Rented H100 SXM PP (1 node) at 2: 1.158  (above 1)
+  Rented H100 SXM PP (1 node) at 4: 0.597
+  Rented H100 SXM PP (1 node) at 8: 0.292
+  Rented H100 SXM (2 nodes) at 4: 0.926
+  Rented H100 SXM (2 nodes) at 8: 0.737
+  Rented H100 SXM (2 nodes) at 16: 0.532
+  Rented H100 SXM TP (2 nodes) at 4: 0.627
+  Rented H100 SXM TP (2 nodes) at 8: 0.614
+  Rented H100 SXM TP (2 nodes) at 16: 0.414
+  Rented H100 SXM PP (2 nodes) at 4: 0.604
+  Rented H100 SXM PP (2 nodes) at 8: 0.278
+  Rented H100 SXM PP (2 nodes) at 16: 0.269
+  Stampede3 PVC (native XCCL) at 2: 0.842
+  Stampede3 PVC (native XCCL) at 4: 0.804
+  Stampede3 PVC (native XCCL) at 8: 0.771
+  Stampede3 PVC (socket fallback) at 2: 0.253
+  Stampede3 PVC (socket fallback) at 4: 0.176
+  Stampede3 PVC (socket fallback) at 8: 0.130
+one-device runs in analysis/gpu_performance.csv (tokens/s): Rented H100 SXM (1 node) 300963; Rented H100 SXM TP (1 node) 210655; Stampede3 H100 683497; Stampede3 H100 TP 685736; Stampede3 PVC (native XCCL) 237733
+archived Stampede3 H100 data-parallel ladder (10 runs per scale), own one-GPU reference: 2 GPUs 0.905, 4 GPUs 0.892, 8 GPUs 0.831
+October Stampede3 H100 data parallelism at 4 GPUs against the October one-GPU run: 0.868; against the archived one-GPU run: 0.858
+U divided by kTok/s per GPU on the six Stampede3 rows: 0.001480, 0.001480, 0.001480, 0.001480, 0.001480, 0.001480
+S_log check, Lonestar6 Loky steady state: from 14 workers 0.792; with the serial run as the point P = 1 0.899; tab:scal prints 0.90
+values above 1 in the final set: 1: archived|Rented H100 SXM PP (1 node)|2 1.158

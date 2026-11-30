@@ -1,0 +1,52 @@
+=== Reading 1 (count is a candidate), CPU, 11-22 ===
+Loky: recommendation 112, R 66.6, U(10) 0.719
+Threading: recommendation 112, R 68.0, U(10) 0.700
+Dask: recommendation 128, R 84.7, U(10) 0.690
+Ray: recommendation 112, R 109.8, U(10) 0.796
+
+=== Count fixed: U(10) per method (GPU 11-22 from computed_values.json; CPU 11-23 from computed_values_cpu_defaults.json) ===
+DDP 2g: R of the pick 545.3, U(10) 0.977
+DDP 3g: R of the pick 436.8, U(10) 0.966
+FSDP2 2g: R of the pick 832.2, U(10) 0.891
+FSDP2 3g: R of the pick 614.3, U(10) 0.979
+Megatron Core 2g: R of the pick 1415.5, U(10) 0.989
+Megatron Core 3g: R of the pick 1093.2, U(10) 0.982
+TP 2g: R of the pick 1202.3, U(10) 0.992
+TP 3g: R of the pick 1023.4, U(10) 0.987
+Loky 112 slots: R_default 65.4, U(10) 0.888 [0.828, 0.947]
+Threading 112 slots: R_default 72.0, U(10) 0.906 [0.846, 0.966]
+Dask 112 slots: R_default 68.5, U(10) 0.901 [0.898, 0.904]
+Ray 112 slots: R_default 113.8, U(10) 0.903 [0.879, 0.928]
+
+=== Opinion 3's payoff from opinion 1's pair: payoff = (1 - U)(1 - H*) when the alternative is selected ===
+DDP 3 GPUs: U 0.111, H* 0.044, (1-U)(1-H*) 0.850; 1 - (C + R_sel)/R_default of means 0.850; mean of per-round payoffs 0.850
+FSDP2 3 GPUs: U 0.225, H* 0.062, (1-U)(1-H*) 0.727; 1 - (C + R_sel)/R_default of means 0.727; mean of per-round payoffs 0.727
+Megatron Core 3 GPUs: U 0.131, H* 0.028, (1-U)(1-H*) 0.844; 1 - (C + R_sel)/R_default of means 0.844; mean of per-round payoffs 0.844
+TP 3 GPUs: U 0.226, H* 0.037, (1-U)(1-H*) 0.745; 1 - (C + R_sel)/R_default of means 0.745; mean of per-round payoffs 0.745
+DDP 2 GPUs: payoff 0.000 (before the cap -0.153)
+FSDP2 2 GPUs: payoff 0.000 (before the cap -0.220)
+Megatron Core 2 GPUs: payoff 0.000 (before the cap -0.098)
+TP 2 GPUs: payoff 0.000 (before the cap -0.082)
+Loky 112 slots: payoff 0.000 (before the cap -1.061)
+Threading 112 slots: payoff 0.000 (before the cap -1.017)
+Dask 112 slots: payoff 0.000 (before the cap -1.098)
+Ray 112 slots: payoff 0.000 (before the cap -1.015)
+
+=== Common-reference efficiency figures quoted by opinion 2 ===
+Megatron Core, W-small, 4 Stampede3 H100: own-reference E_ss 0.978, common-reference U 0.328
+Lonestar6 A100 W-small DDP: archived ladder at 24 GPUs (default settings) U 0.100; October run at 6 GPUs, direct copies U 0.419, default settings U 0.117
+largest common-reference value in the data: 1.158 (Rented H100 SXM PP (1 node)|2)
+largest |common-reference U_sess - stored E_sess| over the CPU rows: 1.1e-16
+FSDP2 W-large 3 GPUs: common reference 0.351 [0.280, 0.422]; own one-GPU reference 0.457 [0.310, 0.604]
+
+=== Reuse horizons and the Dask gap quoted by opinions 1 and 2 ===
+H* at 3 GPUs: 0.028 to 0.062; U at 3 GPUs: DDP 0.111, FSDP2 0.225, Megatron Core 0.131, TP 0.226
+Dask: default faster by 14.7% of the benchmark setting's time; benchmark / default 1.172
+U* one-case rule on Lonestar6: H* 20.1 against the fixed default; tasks per trace 1120; H* x tasks = 22545
+
+=== Workload recorded in the 11-23 run configs (cpu_defaults_slim.json) ===
+workload field: ['20newsgroups']; dataset directory name: ['20newsgroups']; records: 116
+Loky, case N=168, K=4: benchmark 26.08 s, default 25.60 s, default - benchmark -0.48 [-1.22, 0.26], distinguishable False
+Threading, case N=168, K=4: benchmark 30.26 s, default 30.40 s, default - benchmark 0.14 [-4.57, 4.85], distinguishable False
+Dask, case N=168, K=4: benchmark 31.05 s, default 27.15 s, default - benchmark -3.90 [-7.26, -0.54], distinguishable True
+Ray, case N=168, K=4: benchmark 39.78 s, default 39.05 s, default - benchmark -0.73 [-8.95, 7.49], distinguishable False

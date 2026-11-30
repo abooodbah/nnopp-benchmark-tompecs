@@ -1,0 +1,819 @@
+{
+  "hard_cap_su": 35.0,
+  "system": "stampede3",
+  "partition": "spr",
+  "account": "<account>",
+  "cpu_only": true,
+  "rate_su_per_node_hour": 2.0,
+  "minimum_billed_hours": 0.25,
+  "jobs": [
+    {
+      "campaign": "qualification01",
+      "maximum_su": 1.0,
+      "requested_minutes": 30,
+      "nodes": 1,
+      "snapshot_sha256": "00eb8679491a82fece5d21c26e716de455bd573aa1b76441be7f4c7b81779c0f",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/qualification01_00eb8679491a",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T06:38:27.896036+00:00",
+      "job_id": "3536067",
+      "elapsed_seconds": 270,
+      "start": "2026-09-25T02:15:32",
+      "end": "2026-09-25T02:20:02",
+      "accounted_su": 0.5,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "qualification_ls6_01",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 0.5,
+      "requested_minutes": 30,
+      "nodes": 1,
+      "snapshot_sha256": "ffc3d40f8c9a5f0e9e44cfd8f0107ebfe8a35539e32284b28b314e2198a169ec",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/qualification_ls6_01_ffc3d40f8c9a",
+      "state": "REJECTED_CONFIRMED",
+      "reserved_utc": "2026-09-25T06:50:25.610658+00:00",
+      "accounted_su": 0.0,
+      "accounting_basis": "TACC pre-submit wrapper explicitly rejected lowercase project before assigning a job ID; successful matching squeue/sacct query contains no study job",
+      "rejection_receipt": "logs/qualification_ls6_01_submission.txt",
+      "rejection_check": "logs/qualification_ls6_01_rejection_check.txt"
+    },
+    {
+      "campaign": "qualification_ls6_02",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 0.5,
+      "requested_minutes": 30,
+      "nodes": 1,
+      "snapshot_sha256": "8130ef12813edd7846dd65e75949c93d223c68d458768ef45a41c19c85ff5dcb",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/qualification_ls6_02_8130ef12813e",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T06:51:29.078173+00:00",
+      "job_id": "3469542",
+      "elapsed_seconds": 253,
+      "start": "2026-09-25T01:51:36",
+      "end": "2026-09-25T01:55:49",
+      "accounted_su": 0.25,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "qualification_ls6_scale01",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 0.6666666666666666,
+      "requested_minutes": 40,
+      "nodes": 1,
+      "snapshot_sha256": "40a385eb40a9f236585f640fc688acf3559067e709b3335bd1017e7f5246da2a",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/qualification_ls6_scale01_40a385eb40a9",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T06:57:04.425374+00:00",
+      "job_id": "3469548",
+      "elapsed_seconds": 479,
+      "start": "2026-09-25T01:57:37",
+      "end": "2026-09-25T02:05:36",
+      "accounted_su": 0.25,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "qualification_ls6_threads01",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 0.6666666666666666,
+      "requested_minutes": 40,
+      "nodes": 1,
+      "snapshot_sha256": "5bf4f336a3977fed41f05ca4c775b170327d68163aae7d2f3994dc5bb18da63d",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/qualification_ls6_threads01_5bf4f336a397",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T07:04:24.421981+00:00",
+      "job_id": "3469550",
+      "elapsed_seconds": 445,
+      "start": "2026-09-25T02:05:39",
+      "end": "2026-09-25T02:13:04",
+      "accounted_su": 0.25,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "bundle_qualification_ls6_02",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 0.5,
+      "requested_minutes": 15,
+      "nodes": 2,
+      "snapshot_sha256": "a5615be5c6a8c1f7a9bd9c5b28ebf2832a3d192df07579050999aa08047c9f81",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/bundle_qualification_ls6_02_a5615be5c6a8",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T07:19:52.678082+00:00",
+      "blocks": [
+        {
+          "block_id": "n00",
+          "matrix": "configs/bundle_qualification_ls6_02_n00.json",
+          "campaign_id": "bundle_qualification_ls6_02_n00",
+          "matrix_sha256": "edea16deb7ed2279b4320a356e5fdbba2408cd95d20bc170cc079882767a3ad6"
+        },
+        {
+          "block_id": "n01",
+          "matrix": "configs/bundle_qualification_ls6_02_n01.json",
+          "campaign_id": "bundle_qualification_ls6_02_n01",
+          "matrix_sha256": "5308a481881f10639dde4e2bd57b15b1bc38e37af138f06f85857de8eb578756"
+        }
+      ],
+      "job_id": "3469561",
+      "elapsed_seconds": 169,
+      "start": "2026-09-25T02:20:39",
+      "end": "2026-09-25T02:23:28",
+      "accounted_su": 0.5,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "qualification_spr_current01",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 1.6666666666666667,
+      "requested_minutes": 25,
+      "nodes": 2,
+      "snapshot_sha256": "d1983dd693f969e9eea4b41795034f250a9a60d445f7f9d0d0a307b90fa41402",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/qualification_spr_current01_d1983dd693f9",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T07:22:22.005214+00:00",
+      "blocks": [
+        {
+          "block_id": "n00",
+          "matrix": "configs/qualification_spr_current01_n00.json",
+          "campaign_id": "qualification_spr_current01_n00",
+          "matrix_sha256": "a8a4e5289c6c5f108e1e40d659d05c1ff6e4ee17246514c3eb5dd28b11f04709"
+        },
+        {
+          "block_id": "n01",
+          "matrix": "configs/qualification_spr_current01_n01.json",
+          "campaign_id": "qualification_spr_current01_n01",
+          "matrix_sha256": "2871a5904a22c66f4a795c27812063f37d14bfde5357a46b7fb6194493b3dd9f"
+        }
+      ],
+      "job_id": "3536135",
+      "elapsed_seconds": 742,
+      "start": "2026-09-25T02:31:22",
+      "end": "2026-09-25T02:43:44",
+      "accounted_su": 1.0,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "calibration_ls6_01",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 2.5,
+      "requested_minutes": 75,
+      "nodes": 2,
+      "snapshot_sha256": "bef3e270bb35d85b4aaa343d22bf9097829796cf96db1a325efcbc2c213491a5",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/calibration_ls6_01_bef3e270bb35",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T07:26:39.011546+00:00",
+      "blocks": [
+        {
+          "block_id": "n00",
+          "matrix": "configs/calibration_ls6_01_n00.json",
+          "campaign_id": "calibration_ls6_01_n00",
+          "matrix_sha256": "239ecb98cb7cf2c948d6f51030b96a8e327abacf962ca7b1ad5635aca36a27db"
+        },
+        {
+          "block_id": "n01",
+          "matrix": "configs/calibration_ls6_01_n01.json",
+          "campaign_id": "calibration_ls6_01_n01",
+          "matrix_sha256": "dab411ad819e73d6c8135d0efa8fc081ab33cf159f059b26c6f0292f20036522"
+        }
+      ],
+      "job_id": "3469564",
+      "elapsed_seconds": 2360,
+      "start": "2026-09-25T02:27:38",
+      "end": "2026-09-25T03:06:58",
+      "accounted_su": 1.3111111111111111,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "calibration_stampede3_01",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 5.0,
+      "requested_minutes": 75,
+      "nodes": 2,
+      "snapshot_sha256": "3788df944e81bcfa02d860e09f8f0309037855c870d1d43e4f9cd108d8b5bebc",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/calibration_stampede3_01_3788df944e81",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T07:45:11.476425+00:00",
+      "blocks": [
+        {
+          "block_id": "n00",
+          "matrix": "configs/calibration_stampede3_01_n00.json",
+          "campaign_id": "calibration_stampede3_01_n00",
+          "matrix_sha256": "c78b90bbed9131eb00dc332eaa7b65ab4a7809b434a6792609fce8616decaf89"
+        },
+        {
+          "block_id": "n01",
+          "matrix": "configs/calibration_stampede3_01_n01.json",
+          "campaign_id": "calibration_stampede3_01_n01",
+          "matrix_sha256": "8da63c77139e23eb1376f7eff1301861646669919a8236402000d2cfff80e0b4"
+        }
+      ],
+      "job_id": "3536153",
+      "elapsed_seconds": 2938,
+      "start": "2026-09-25T02:47:15",
+      "end": "2026-09-25T03:36:13",
+      "accounted_su": 3.2644444444444445,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "validation_ls6_01",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 2.5,
+      "requested_minutes": 75,
+      "nodes": 2,
+      "snapshot_sha256": "5b3aaa01cf1af69a80c2fa6b699293d66de2c6a38a944b57dc2763928cd87479",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/validation_ls6_01_5b3aaa01cf1a",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T08:16:48.540456+00:00",
+      "blocks": [
+        {
+          "block_id": "n00",
+          "matrix": "configs/validation_ls6_01_n00.json",
+          "campaign_id": "validation_ls6_01_n00",
+          "matrix_sha256": "425b7575cb1694c91a52a90e9a52da25e48c6e0239d19823db672c53298cd74e"
+        },
+        {
+          "block_id": "n01",
+          "matrix": "configs/validation_ls6_01_n01.json",
+          "campaign_id": "validation_ls6_01_n01",
+          "matrix_sha256": "b52c5edd87538f97292a7eed3c9e03e3bdd36511ccbddff320be3188d0877040"
+        }
+      ],
+      "job_id": "3469593",
+      "elapsed_seconds": 2828,
+      "start": "2026-09-25T03:17:38",
+      "end": "2026-09-25T04:04:46",
+      "accounted_su": 1.5711111111111111,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "validation_stampede3_01",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 5.0,
+      "requested_minutes": 75,
+      "nodes": 2,
+      "snapshot_sha256": "91d5a8b675818bd03e63ba8fb3ed1e7daa64763fc0749f7502a318bc1b36aaab",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/validation_stampede3_01_91d5a8b67581",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T08:43:44.932800+00:00",
+      "blocks": [
+        {
+          "block_id": "n00",
+          "matrix": "configs/validation_stampede3_01_n00.json",
+          "campaign_id": "validation_stampede3_01_n00",
+          "matrix_sha256": "cd833f535a8a24b44a0a01921ce78b29d476244e25c6bfd8cd0db6b40c6311e4"
+        },
+        {
+          "block_id": "n01",
+          "matrix": "configs/validation_stampede3_01_n01.json",
+          "campaign_id": "validation_stampede3_01_n01",
+          "matrix_sha256": "f4f5c8cf68066d476f22553014e539723de379270df1ca7af9bc6649621efe82"
+        }
+      ],
+      "job_id": "3536210",
+      "elapsed_seconds": 3576,
+      "start": "2026-09-25T04:16:51",
+      "end": "2026-09-25T05:16:27",
+      "accounted_su": 3.973333333333333,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "validation_ls6_02",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 2.5,
+      "requested_minutes": 75,
+      "nodes": 2,
+      "snapshot_sha256": "b88149ab7a876dbe15f4d1626490221873f9223c1da0681f239531375f0ab0ff",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/validation_ls6_02_b88149ab7a87",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T09:15:51.295221+00:00",
+      "blocks": [
+        {
+          "block_id": "n02",
+          "matrix": "configs/validation_ls6_02_n02.json",
+          "campaign_id": "validation_ls6_02_n02",
+          "matrix_sha256": "5f8192f213dd3eece241c027760f245ea78391991a12fee0658de08a22fa0655"
+        },
+        {
+          "block_id": "n03",
+          "matrix": "configs/validation_ls6_02_n03.json",
+          "campaign_id": "validation_ls6_02_n03",
+          "matrix_sha256": "064ceda46ff076e10591d28870646e0cf22bbd0755b17d9e846e93229f7e1542"
+        }
+      ],
+      "job_id": "3469615",
+      "elapsed_seconds": 2822,
+      "start": "2026-09-25T04:16:39",
+      "end": "2026-09-25T05:03:41",
+      "accounted_su": 1.5677777777777777,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "validation_ls6_03",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 1.25,
+      "requested_minutes": 75,
+      "nodes": 1,
+      "snapshot_sha256": "a512e13ef76f12011b2ced9a08270d9de60f10e32d708f75b79599617beefc79",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/validation_ls6_03_a512e13ef76f",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T10:22:08.330768+00:00",
+      "blocks": [
+        {
+          "block_id": "n04",
+          "matrix": "configs/validation_ls6_03_n04.json",
+          "campaign_id": "validation_ls6_03_n04",
+          "matrix_sha256": "68e3967adadbe889bebd4ee329f9c30a00d5ce5f7ad458849d4a8da5dfe48d04"
+        }
+      ],
+      "job_id": "3469660",
+      "elapsed_seconds": 2850,
+      "start": "2026-09-25T05:22:10",
+      "end": "2026-09-25T06:09:40",
+      "accounted_su": 0.7916666666666666,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "validation_stampede3_02",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 5.0,
+      "requested_minutes": 75,
+      "nodes": 2,
+      "snapshot_sha256": "9990ce06246cc5efa8e0192727e0b5247bc966b3388c0b38d64fcebb1cbee9d5",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/validation_stampede3_02_9990ce06246c",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T10:44:34.071589+00:00",
+      "blocks": [
+        {
+          "block_id": "n02",
+          "matrix": "configs/validation_stampede3_02_n02.json",
+          "campaign_id": "validation_stampede3_02_n02",
+          "matrix_sha256": "edc52bfa0eeb7d65cb1a5868e2995f88d3abf87eb5b2724e11311db74290463e"
+        },
+        {
+          "block_id": "n03",
+          "matrix": "configs/validation_stampede3_02_n03.json",
+          "campaign_id": "validation_stampede3_02_n03",
+          "matrix_sha256": "3954f763c3cce747442eba3f35850a692c8b5dbe883d61064e025de3357dec61"
+        }
+      ],
+      "job_id": "3536311",
+      "elapsed_seconds": 3579,
+      "start": "2026-09-25T08:41:40",
+      "end": "2026-09-25T09:41:19",
+      "accounted_su": 3.9766666666666666,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "validation_ls6_04",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 1.25,
+      "requested_minutes": 75,
+      "nodes": 1,
+      "snapshot_sha256": "5d937da77439db9b6ddf3581f476be3e195b32aee0238c8323ef365dcf2695a1",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/validation_ls6_04_5d937da77439",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T11:38:21.341090+00:00",
+      "blocks": [
+        {
+          "block_id": "n05",
+          "matrix": "configs/validation_ls6_04_n05.json",
+          "campaign_id": "validation_ls6_04_n05",
+          "matrix_sha256": "3bc4df69c9d02882af9ce0c72e74ffc78fcee70ad6fc6ad78af2bc924ab899f9"
+        }
+      ],
+      "job_id": "3469694",
+      "elapsed_seconds": 2830,
+      "start": "2026-09-25T06:38:23",
+      "end": "2026-09-25T07:25:33",
+      "accounted_su": 0.7861111111111111,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "validation_stampede3_03",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 2.5,
+      "requested_minutes": 75,
+      "nodes": 1,
+      "snapshot_sha256": "42117d8def72ac6d6b09b6c06a8ceb6af904d1d1e9ff3beec3b316b496744651",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/validation_stampede3_03_42117d8def72",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T15:24:15.720645+00:00",
+      "blocks": [
+        {
+          "block_id": "n04",
+          "matrix": "configs/validation_stampede3_03_n04.json",
+          "campaign_id": "validation_stampede3_03_n04",
+          "matrix_sha256": "7b9aaf5bf8b94d5ae785569a37d2b8273bc9a14125f414f266933c188696775b"
+        }
+      ],
+      "job_id": "3536802",
+      "elapsed_seconds": 3555,
+      "start": "2026-09-25T10:48:21",
+      "end": "2026-09-25T11:47:36",
+      "accounted_su": 1.975,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "validation_stampede3_04",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 2.5,
+      "requested_minutes": 75,
+      "nodes": 1,
+      "snapshot_sha256": "94c6b5da20849ce0bf7bc30bf438febd603b1568df870f010aa2e475b7366b5c",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/validation_stampede3_04_94c6b5da2084",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T17:31:42.707377+00:00",
+      "blocks": [
+        {
+          "block_id": "n05",
+          "matrix": "configs/validation_stampede3_04_n05.json",
+          "campaign_id": "validation_stampede3_04_n05",
+          "matrix_sha256": "0772c29cee31ec5bc60de1446a64cde9e08d6ee0965eb7927b85b0b0d7494ad4"
+        }
+      ],
+      "job_id": "3537187",
+      "elapsed_seconds": 3590,
+      "start": "2026-09-25T12:31:44",
+      "end": "2026-09-25T13:31:34",
+      "accounted_su": 1.9944444444444445,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "dense_ls6_01",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 0.6666666666666666,
+      "requested_minutes": 40,
+      "nodes": 1,
+      "snapshot_sha256": "9e05ca64882cb1d2d845a0630631d1ec994d03435f6d3e28913fcc4c458df6b8",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/dense_ls6_01_9e05ca64882c",
+      "state": "FAILED",
+      "reserved_utc": "2026-09-25T19:13:49.577400+00:00",
+      "job_id": "3470477",
+      "elapsed_seconds": 799,
+      "start": "2026-09-25T14:13:51",
+      "end": "2026-09-25T14:27:10",
+      "accounted_su": 0.25,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement",
+      "operational_reconciliation": {
+        "path": "results/control/retirements/dense_terminal_20260925/ls6_operational_review.json",
+        "sha256": "1c4818c9746488f09757debe62f803ef5e003accec0842a9fa09f62891c09e0e"
+      }
+    },
+    {
+      "campaign": "dense_stampede3_01",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 1.3333333333333333,
+      "requested_minutes": 40,
+      "nodes": 1,
+      "snapshot_sha256": "9e05ca64882cb1d2d845a0630631d1ec994d03435f6d3e28913fcc4c458df6b8",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/dense_stampede3_01_9e05ca64882c",
+      "state": "FAILED",
+      "reserved_utc": "2026-09-25T19:23:07.526154+00:00",
+      "job_id": "3537533",
+      "elapsed_seconds": 243,
+      "start": "2026-09-25T14:25:06",
+      "end": "2026-09-25T14:29:09",
+      "accounted_su": 0.5,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement",
+      "operational_reconciliation": {
+        "path": "results/control/retirements/dense_terminal_20260925/stampede3_operational_review.json",
+        "sha256": "cb65b1110465868fc4a1d7e511d08f87c9c86d8b784b08e0f26e9652c572a51b"
+      }
+    },
+    {
+      "campaign": "decision_confirmation_ls6_01",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 0.25,
+      "requested_minutes": 15,
+      "nodes": 1,
+      "snapshot_sha256": "e5801289ebd937e9236fe794061fea12de2f1b34e120a3602602734a84473a6b",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/decision_confirmation_ls6_01_e5801289ebd9",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T20:32:45.203686+00:00",
+      "scientific_phase": "decision_confirmation",
+      "matrix": {
+        "path": "configs/decision_confirmation_ls6_01.json",
+        "sha256": "aebffe435643d94ac83f18774de5563a3074dec375ffb2375fd4a383b30e476b"
+      },
+      "selection_receipt": {
+        "path": "configs/decision_confirmation_selection.json",
+        "sha256": "10587d0a60828b90ae7d8c9ccd279c36714fd6cac7e8f12ee4e433520cafe351"
+      },
+      "cohort_index": 1,
+      "confirmation_protocol": {
+        "path": "configs/protocols/decision_confirmation_20260925.md",
+        "sha256": "44e1a94b8c5a37d1d1ab92e6cd414ba9efb69458d48b5b25bd39c660be38ba32"
+      },
+      "admission_version": "confirmation-admission-1",
+      "job_id": "3470581",
+      "elapsed_seconds": 360,
+      "start": "2026-09-25T16:21:22",
+      "end": "2026-09-25T16:27:22",
+      "accounted_su": 0.25,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "decision_confirmation_stampede3_01",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 0.5,
+      "requested_minutes": 15,
+      "nodes": 1,
+      "snapshot_sha256": "e5801289ebd937e9236fe794061fea12de2f1b34e120a3602602734a84473a6b",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/decision_confirmation_stampede3_01_e5801289ebd9",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T20:39:46.117833+00:00",
+      "scientific_phase": "decision_confirmation",
+      "matrix": {
+        "path": "configs/decision_confirmation_stampede3_01.json",
+        "sha256": "0d54e42d828671b282f0e65c09c13e585292568b38a2ced270ef210ad9dd63a0"
+      },
+      "selection_receipt": {
+        "path": "configs/decision_confirmation_selection.json",
+        "sha256": "10587d0a60828b90ae7d8c9ccd279c36714fd6cac7e8f12ee4e433520cafe351"
+      },
+      "cohort_index": 1,
+      "confirmation_protocol": {
+        "path": "configs/protocols/decision_confirmation_20260925.md",
+        "sha256": "44e1a94b8c5a37d1d1ab92e6cd414ba9efb69458d48b5b25bd39c660be38ba32"
+      },
+      "admission_version": "confirmation-admission-1",
+      "job_id": "3537737",
+      "elapsed_seconds": 390,
+      "start": "2026-09-25T15:39:56",
+      "end": "2026-09-25T15:46:26",
+      "accounted_su": 0.5,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "decision_confirmation_stampede3_02",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 0.5,
+      "requested_minutes": 15,
+      "nodes": 1,
+      "snapshot_sha256": "e53dbe558cf754dcb36af5cb8f308b3ff9f99031b89917a2b719af45924144b3",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/decision_confirmation_stampede3_02_e53dbe558cf7",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T21:07:51.731421+00:00",
+      "scientific_phase": "decision_confirmation",
+      "matrix": {
+        "path": "configs/decision_confirmation_stampede3_02.json",
+        "sha256": "5547085a00200ee0fdb79df292da4e001ef576f58d7f7d83a5a5bec2a5e70573"
+      },
+      "selection_receipt": {
+        "path": "configs/decision_confirmation_selection.json",
+        "sha256": "10587d0a60828b90ae7d8c9ccd279c36714fd6cac7e8f12ee4e433520cafe351"
+      },
+      "cohort_index": 2,
+      "confirmation_protocol": {
+        "path": "configs/protocols/decision_confirmation_20260925.md",
+        "sha256": "44e1a94b8c5a37d1d1ab92e6cd414ba9efb69458d48b5b25bd39c660be38ba32"
+      },
+      "admission_version": "confirmation-admission-1",
+      "job_id": "3537853",
+      "elapsed_seconds": 392,
+      "start": "2026-09-25T16:07:53",
+      "end": "2026-09-25T16:14:25",
+      "accounted_su": 0.5,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "decision_confirmation_ls6_02",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 0.25,
+      "requested_minutes": 15,
+      "nodes": 1,
+      "snapshot_sha256": "590dbd98d35e4a122c7993dee0a7a3f78c602da59ec3605183e77589598440e9",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/decision_confirmation_ls6_02_590dbd98d35e",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T21:54:20.180356+00:00",
+      "scientific_phase": "decision_confirmation",
+      "matrix": {
+        "path": "configs/decision_confirmation_ls6_02.json",
+        "sha256": "2af4095328f8861efff89e3db576d05712ea0d03f3bbefb8431f15af1df8d089"
+      },
+      "selection_receipt": {
+        "path": "configs/decision_confirmation_selection.json",
+        "sha256": "10587d0a60828b90ae7d8c9ccd279c36714fd6cac7e8f12ee4e433520cafe351"
+      },
+      "cohort_index": 2,
+      "confirmation_protocol": {
+        "path": "configs/protocols/decision_confirmation_20260925.md",
+        "sha256": "44e1a94b8c5a37d1d1ab92e6cd414ba9efb69458d48b5b25bd39c660be38ba32"
+      },
+      "admission_version": "confirmation-admission-1",
+      "job_id": "3470791",
+      "elapsed_seconds": 361,
+      "start": "2026-09-25T16:54:22",
+      "end": "2026-09-25T17:00:23",
+      "accounted_su": 0.25,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "decision_confirmation_stampede3_03",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 0.5,
+      "requested_minutes": 15,
+      "nodes": 1,
+      "snapshot_sha256": "590dbd98d35e4a122c7993dee0a7a3f78c602da59ec3605183e77589598440e9",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/decision_confirmation_stampede3_03_590dbd98d35e",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T22:01:20.665702+00:00",
+      "scientific_phase": "decision_confirmation",
+      "matrix": {
+        "path": "configs/decision_confirmation_stampede3_03.json",
+        "sha256": "d0fe5754bc47a962a5cf7ffd8d146e51558d4c911f93089f6b5a7d4592c47199"
+      },
+      "selection_receipt": {
+        "path": "configs/decision_confirmation_selection.json",
+        "sha256": "10587d0a60828b90ae7d8c9ccd279c36714fd6cac7e8f12ee4e433520cafe351"
+      },
+      "cohort_index": 3,
+      "confirmation_protocol": {
+        "path": "configs/protocols/decision_confirmation_20260925.md",
+        "sha256": "44e1a94b8c5a37d1d1ab92e6cd414ba9efb69458d48b5b25bd39c660be38ba32"
+      },
+      "admission_version": "confirmation-admission-1",
+      "job_id": "3538040",
+      "elapsed_seconds": 399,
+      "start": "2026-09-25T17:01:22",
+      "end": "2026-09-25T17:08:01",
+      "accounted_su": 0.5,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "decision_confirmation_ls6_03",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 0.25,
+      "requested_minutes": 15,
+      "nodes": 1,
+      "snapshot_sha256": "bd8cb17ab107b0f7059cb31234b367f478d2c8c8eb6ec6ae737bb2fab60fb279",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/decision_confirmation_ls6_03_bd8cb17ab107",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T22:31:35.695670+00:00",
+      "scientific_phase": "decision_confirmation",
+      "matrix": {
+        "path": "configs/decision_confirmation_ls6_03.json",
+        "sha256": "8896d2a80979e384c51d6de4e4e6ecf483282473c33047d94e3ba7b146c83a15"
+      },
+      "selection_receipt": {
+        "path": "configs/decision_confirmation_selection.json",
+        "sha256": "10587d0a60828b90ae7d8c9ccd279c36714fd6cac7e8f12ee4e433520cafe351"
+      },
+      "cohort_index": 3,
+      "confirmation_protocol": {
+        "path": "configs/protocols/decision_confirmation_20260925.md",
+        "sha256": "44e1a94b8c5a37d1d1ab92e6cd414ba9efb69458d48b5b25bd39c660be38ba32"
+      },
+      "admission_version": "confirmation-admission-1",
+      "job_id": "3470855",
+      "elapsed_seconds": 364,
+      "start": "2026-09-25T17:31:37",
+      "end": "2026-09-25T17:37:41",
+      "accounted_su": 0.25,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "decision_confirmation_stampede3_04",
+      "system": "stampede3",
+      "partition": "spr",
+      "account": "<account>",
+      "rate_su_per_node_hour": 2.0,
+      "maximum_su": 0.5,
+      "requested_minutes": 15,
+      "nodes": 1,
+      "snapshot_sha256": "bd8cb17ab107b0f7059cb31234b367f478d2c8c8eb6ec6ae737bb2fab60fb279",
+      "remote_snapshot": "/work2/08447/<user>/stampede3/journal_benchmark_cpu_20260925/snapshots/decision_confirmation_stampede3_04_bd8cb17ab107",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T22:39:27.143452+00:00",
+      "scientific_phase": "decision_confirmation",
+      "matrix": {
+        "path": "configs/decision_confirmation_stampede3_04.json",
+        "sha256": "b7a658eebe40fb0ad9c22481510711add0a16b8d8f9f748cb620979f28409f4a"
+      },
+      "selection_receipt": {
+        "path": "configs/decision_confirmation_selection.json",
+        "sha256": "10587d0a60828b90ae7d8c9ccd279c36714fd6cac7e8f12ee4e433520cafe351"
+      },
+      "cohort_index": 4,
+      "confirmation_protocol": {
+        "path": "configs/protocols/decision_confirmation_20260925.md",
+        "sha256": "44e1a94b8c5a37d1d1ab92e6cd414ba9efb69458d48b5b25bd39c660be38ba32"
+      },
+      "admission_version": "confirmation-admission-1",
+      "job_id": "3538173",
+      "elapsed_seconds": 401,
+      "start": "2026-09-25T17:39:30",
+      "end": "2026-09-25T17:46:11",
+      "accounted_su": 0.5,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    },
+    {
+      "campaign": "decision_confirmation_ls6_04",
+      "system": "ls6",
+      "partition": "development",
+      "account": "<account>",
+      "rate_su_per_node_hour": 1.0,
+      "maximum_su": 0.25,
+      "requested_minutes": 15,
+      "nodes": 1,
+      "snapshot_sha256": "0de96c2319c5e721da9edc051f61baacd8e11e92fe8daf50310dbb106f5eaf50",
+      "remote_snapshot": "/work/08447/<user>/ls6/journal_benchmark_cpu_20260925/snapshots/decision_confirmation_ls6_04_0de96c2319c5",
+      "state": "COMPLETED",
+      "reserved_utc": "2026-09-25T23:14:39.477566+00:00",
+      "scientific_phase": "decision_confirmation",
+      "matrix": {
+        "path": "configs/decision_confirmation_ls6_04.json",
+        "sha256": "8083ba35ec08145e02ee49a5af856810ca3b56df26be98a8b9fb0784a1b46de2"
+      },
+      "selection_receipt": {
+        "path": "configs/decision_confirmation_selection.json",
+        "sha256": "10587d0a60828b90ae7d8c9ccd279c36714fd6cac7e8f12ee4e433520cafe351"
+      },
+      "cohort_index": 4,
+      "confirmation_protocol": {
+        "path": "configs/protocols/decision_confirmation_20260925.md",
+        "sha256": "44e1a94b8c5a37d1d1ab92e6cd414ba9efb69458d48b5b25bd39c660be38ba32"
+      },
+      "admission_version": "confirmation-admission-1",
+      "job_id": "3470958",
+      "elapsed_seconds": 359,
+      "start": "2026-09-25T18:14:41",
+      "end": "2026-09-25T18:20:40",
+      "accounted_su": 0.25,
+      "accounting_basis": "published rate applied to sacct elapsed and allocated nodes; provisional until TACC charge statement"
+    }
+  ],
+  "reserved_or_spent_su": 27.711666666666666,
+  "note": "Only root may submit study jobs or mutate this ledger. Completed charges must retain failed allocations and billing floors."
+}

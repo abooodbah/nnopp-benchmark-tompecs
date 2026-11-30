@@ -1,0 +1,390 @@
+{
+ "summary": {
+  "A_ls6_p10": {
+   "runs": 99,
+   "with_power": 67,
+   "scales": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     4,
+     12
+    ],
+    [
+     8,
+     24
+    ]
+   ]
+  },
+  "B_stampede3_p9_overhead": {
+   "runs": 64,
+   "with_power": 32,
+   "scales": [
+    [
+     2,
+     8
+    ]
+   ]
+  },
+  "C_stampede3_p6_instr_on": {
+   "runs": 10,
+   "with_power": 10,
+   "scales": [
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  "D_stampede3_legacy": {
+   "runs": 124,
+   "with_power": 124,
+   "scales": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     8
+    ]
+   ]
+  },
+  "E_rented_h100": {
+   "runs": 60,
+   "with_power": 60,
+   "scales": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     2,
+     16
+    ]
+   ]
+  }
+ },
+ "ppse": [
+  {
+   "ladder": "LS6 A100 DDP W-small weak, nodes 1/2/4/8 (5 blocks)",
+   "scale": 1,
+   "n_runs": 5,
+   "mean_cluster_w": 292.94300000000004,
+   "mean_tokens_per_s": 136378.49927492105,
+   "S_P_scaled": 1.0,
+   "PIR_P": 1.0,
+   "PPSE_P": 1.0,
+   "mean_w_per_sampled_gpu": 97.64766666666667,
+   "mean_j_per_step": 52.78864833024911,
+   "mean_mj_per_token": 2.147975599375371
+  },
+  {
+   "ladder": "LS6 A100 DDP W-small weak, nodes 1/2/4/8 (5 blocks)",
+   "scale": 2,
+   "n_runs": 5,
+   "mean_cluster_w": 566.8052733333334,
+   "mean_tokens_per_s": 245898.82384242574,
+   "S_P_scaled": 1.8030615173930473,
+   "PIR_P": 1.9348653947468732,
+   "PPSE_P": 0.9318795624172765,
+   "mean_w_per_sampled_gpu": 94.46754555555556,
+   "mean_j_per_step": 113.29775047317273,
+   "mean_mj_per_token": 2.3050486343012033
+  },
+  {
+   "ladder": "LS6 A100 DDP W-small weak, nodes 1/2/4/8 (5 blocks)",
+   "scale": 4,
+   "n_runs": 5,
+   "mean_cluster_w": 1068.95776,
+   "mean_tokens_per_s": 472706.105793879,
+   "S_P_scaled": 3.466133652350624,
+   "PIR_P": 3.6490298795328777,
+   "PPSE_P": 0.9498781228928531,
+   "mean_w_per_sampled_gpu": 89.07981333333333,
+   "mean_j_per_step": 222.33185361258035,
+   "mean_mj_per_token": 2.2616765707659945
+  },
+  {
+   "ladder": "LS6 A100 DDP W-small weak, nodes 1/2/4/8 (5 blocks)",
+   "scale": 8,
+   "n_runs": 5,
+   "mean_cluster_w": 2133.5251042183622,
+   "mean_tokens_per_s": 847989.7654677223,
+   "S_P_scaled": 6.217913893877706,
+   "PIR_P": 7.283072489249998,
+   "PPSE_P": 0.8537487307802452,
+   "mean_w_per_sampled_gpu": 88.89687934243176,
+   "mean_j_per_step": 496.50281235079865,
+   "mean_mj_per_token": 2.5253438941996187
+  },
+  {
+   "ladder": "Stampede3 H100 legacy ladder6r8 DDP W-small weak, GPUs 1/2/4/8 (10 reps)",
+   "scale": 1,
+   "n_runs": 10,
+   "mean_cluster_w": 94.21216666666666,
+   "mean_tokens_per_s": 683496.6468504099,
+   "S_P_scaled": 1.0,
+   "PIR_P": 1.0,
+   "PPSE_P": 1.0,
+   "mean_w_per_sampled_gpu": 74.62334722222222,
+   "mean_j_per_step": 1.1293294682721606,
+   "mean_mj_per_token": 0.1378576011074415
+  },
+  {
+   "ladder": "Stampede3 H100 legacy ladder6r8 DDP W-small weak, GPUs 1/2/4/8 (10 reps)",
+   "scale": 2,
+   "n_runs": 10,
+   "mean_cluster_w": 209.2274,
+   "mean_tokens_per_s": 1237104.834338112,
+   "S_P_scaled": 1.8099647453118592,
+   "PIR_P": 2.220810829457625,
+   "PPSE_P": 0.8150017648076292,
+   "mean_w_per_sampled_gpu": 86.08485,
+   "mean_j_per_step": 2.77102615319835,
+   "mean_mj_per_token": 0.16913001423329774
+  },
+  {
+   "ladder": "Stampede3 H100 legacy ladder6r8 DDP W-small weak, GPUs 1/2/4/8 (10 reps)",
+   "scale": 4,
+   "n_runs": 10,
+   "mean_cluster_w": 429.95216666666664,
+   "mean_tokens_per_s": 2439672.9570622807,
+   "S_P_scaled": 3.5694000377389234,
+   "PIR_P": 4.563658621586384,
+   "PPSE_P": 0.7821356358373177,
+   "mean_w_per_sampled_gpu": 107.48804166666666,
+   "mean_j_per_step": 5.77587299403781,
+   "mean_mj_per_token": 0.17626565533562655
+  },
+  {
+   "ladder": "Stampede3 H100 legacy ladder6r8 DDP W-small weak, GPUs 1/2/4/8 (10 reps)",
+   "scale": 8,
+   "n_runs": 10,
+   "mean_cluster_w": 880.2172666666668,
+   "mean_tokens_per_s": 4545983.7811032785,
+   "S_P_scaled": 6.651069616875842,
+   "PIR_P": 9.342925630624496,
+   "PPSE_P": 0.7118829668380089,
+   "mean_w_per_sampled_gpu": 110.02715833333335,
+   "mean_j_per_step": 12.689018303448428,
+   "mean_mj_per_token": 0.19361905370252117
+  },
+  {
+   "ladder": "Stampede3 H100 legacy W-medium DDP, GPUs 1/2/4 (ladder1, 5 reps) + 8 (ladder5gdr GDR-off, 3 reps)",
+   "scale": 1,
+   "n_runs": 5,
+   "mean_cluster_w": 143.2411111111111,
+   "mean_tokens_per_s": 74285.78161042681,
+   "S_P_scaled": 1.0,
+   "PIR_P": 1.0,
+   "PPSE_P": 1.0,
+   "mean_w_per_sampled_gpu": 86.28818253968254,
+   "mean_j_per_step": 7.898518920939975,
+   "mean_mj_per_token": 1.9283493459326109
+  },
+  {
+   "ladder": "Stampede3 H100 legacy W-medium DDP, GPUs 1/2/4 (ladder1, 5 reps) + 8 (ladder5gdr GDR-off, 3 reps)",
+   "scale": 2,
+   "n_runs": 5,
+   "mean_cluster_w": 316.4882222222222,
+   "mean_tokens_per_s": 125799.08716509337,
+   "S_P_scaled": 1.6934477155374792,
+   "PIR_P": 2.2094789670873505,
+   "PPSE_P": 0.7664466332394508,
+   "mean_w_per_sampled_gpu": 112.75386805555556,
+   "mean_j_per_step": 20.607690469081945,
+   "mean_mj_per_token": 2.5155872154641044
+  },
+  {
+   "ladder": "Stampede3 H100 legacy W-medium DDP, GPUs 1/2/4 (ladder1, 5 reps) + 8 (ladder5gdr GDR-off, 3 reps)",
+   "scale": 4,
+   "n_runs": 5,
+   "mean_cluster_w": 602.2028888888889,
+   "mean_tokens_per_s": 253813.7457990978,
+   "S_P_scaled": 3.416720404587791,
+   "PIR_P": 4.204120480619313,
+   "PPSE_P": 0.8127075378402264,
+   "mean_w_per_sampled_gpu": 150.55072222222222,
+   "mean_j_per_step": 38.87350106625005,
+   "mean_mj_per_token": 2.3726502115631134
+  },
+  {
+   "ladder": "Stampede3 H100 legacy W-medium DDP, GPUs 1/2/4 (ladder1, 5 reps) + 8 (ladder5gdr GDR-off, 3 reps)",
+   "scale": 8,
+   "n_runs": 3,
+   "mean_cluster_w": 1190.9325925925925,
+   "mean_tokens_per_s": 322976.7216644352,
+   "S_P_scaled": 4.347759620518039,
+   "PIR_P": 8.314181475936714,
+   "PPSE_P": 0.5229329709847595,
+   "mean_w_per_sampled_gpu": 148.86657407407407,
+   "mean_j_per_step": 120.83172990405518,
+   "mean_mj_per_token": 3.6874917573259025
+  },
+  {
+   "ladder": "Rented H100 DDP weak, GPUs 1/2/4/8/16 (3 reps; whole-run window)",
+   "scale": 1,
+   "n_runs": 3,
+   "mean_cluster_w": 121.78370274170275,
+   "mean_tokens_per_s": 300962.7657564077,
+   "S_P_scaled": 1.0,
+   "PIR_P": 1.0,
+   "PPSE_P": 1.0,
+   "mean_w_per_sampled_gpu": 121.78370274170275,
+   "mean_j_per_step": 3.315287326092046,
+   "mean_mj_per_token": 0.40469815992334546
+  },
+  {
+   "ladder": "Rented H100 DDP weak, GPUs 1/2/4/8/16 (3 reps; whole-run window)",
+   "scale": 2,
+   "n_runs": 3,
+   "mean_cluster_w": 252.1958585858586,
+   "mean_tokens_per_s": 569658.3923671381,
+   "S_P_scaled": 1.8927869397246515,
+   "PIR_P": 2.070850638535384,
+   "PPSE_P": 0.9140142241563743,
+   "mean_w_per_sampled_gpu": 126.09792929292928,
+   "mean_j_per_step": 7.284145598209654,
+   "mean_mj_per_token": 0.4445889647344759
+  },
+  {
+   "ladder": "Rented H100 DDP weak, GPUs 1/2/4/8/16 (3 reps; whole-run window)",
+   "scale": 4,
+   "n_runs": 3,
+   "mean_cluster_w": 510.21853675213674,
+   "mean_tokens_per_s": 998006.9838059982,
+   "S_P_scaled": 3.3160480210823224,
+   "PIR_P": 4.189546920200687,
+   "PPSE_P": 0.7915051637429752,
+   "mean_w_per_sampled_gpu": 127.55463418803419,
+   "mean_j_per_step": 16.75520736797689,
+   "mean_mj_per_token": 0.5113283498528104
+  },
+  {
+   "ladder": "Rented H100 DDP weak, GPUs 1/2/4/8/16 (3 reps; whole-run window)",
+   "scale": 8,
+   "n_runs": 3,
+   "mean_cluster_w": 1013.8857120239624,
+   "mean_tokens_per_s": 1317716.3283475623,
+   "S_P_scaled": 4.3783367189484546,
+   "PIR_P": 8.325298781351426,
+   "PPSE_P": 0.5259074579708632,
+   "mean_w_per_sampled_gpu": 126.73571400299528,
+   "mean_j_per_step": 50.48097967971811,
+   "mean_mj_per_token": 0.7702786206011676
+  },
+  {
+   "ladder": "Rented H100 DDP weak, GPUs 1/2/4/8/16 (3 reps; whole-run window)",
+   "scale": 16,
+   "n_runs": 3,
+   "mean_cluster_w": 2044.8770485844905,
+   "mean_tokens_per_s": 2563660.9329775553,
+   "S_P_scaled": 8.518199673419147,
+   "PIR_P": 16.79105662373868,
+   "PPSE_P": 0.5073057559329756,
+   "mean_w_per_sampled_gpu": 127.80481553653065,
+   "mean_j_per_step": 104.70623698552386,
+   "mean_mj_per_token": 0.7988451918451224
+  },
+  {
+   "ladder": "Rented H100 TP weak, GPUs 1/2/4/8/16 (3 reps; whole-run window)",
+   "scale": 1,
+   "n_runs": 3,
+   "mean_cluster_w": 123.87238554720135,
+   "mean_tokens_per_s": 210654.7268226447,
+   "S_P_scaled": 1.0,
+   "PIR_P": 1.0,
+   "PPSE_P": 1.0,
+   "mean_w_per_sampled_gpu": 123.87238554720135,
+   "mean_j_per_step": 4.820815388663664,
+   "mean_mj_per_token": 0.5884784409989825
+  },
+  {
+   "ladder": "Rented H100 TP weak, GPUs 1/2/4/8/16 (3 reps; whole-run window)",
+   "scale": 2,
+   "n_runs": 3,
+   "mean_cluster_w": 256.7906461352657,
+   "mean_tokens_per_s": 375867.52182247635,
+   "S_P_scaled": 1.7842824013103122,
+   "PIR_P": 2.073025759541993,
+   "PPSE_P": 0.8607140519587779,
+   "mean_w_per_sampled_gpu": 128.39532306763286,
+   "mean_j_per_step": 11.196522375683768,
+   "mean_mj_per_token": 0.68338149265648
+  },
+  {
+   "ladder": "Rented H100 TP weak, GPUs 1/2/4/8/16 (3 reps; whole-run window)",
+   "scale": 4,
+   "n_runs": 3,
+   "mean_cluster_w": 520.8485538461538,
+   "mean_tokens_per_s": 694595.9253622888,
+   "S_P_scaled": 3.2973194375414416,
+   "PIR_P": 4.2047188446829855,
+   "PPSE_P": 0.7841949864759727,
+   "mean_w_per_sampled_gpu": 130.21213846153844,
+   "mean_j_per_step": 24.663497147079866,
+   "mean_mj_per_token": 0.7526702010217244
+  },
+  {
+   "ladder": "Rented H100 TP weak, GPUs 1/2/4/8/16 (3 reps; whole-run window)",
+   "scale": 8,
+   "n_runs": 3,
+   "mean_cluster_w": 1043.1177389663183,
+   "mean_tokens_per_s": 1017567.3463638878,
+   "S_P_scaled": 4.830498521025841,
+   "PIR_P": 8.420906195988614,
+   "PPSE_P": 0.5736316743828471,
+   "mean_w_per_sampled_gpu": 130.38971737078978,
+   "mean_j_per_step": 67.31790569531518,
+   "mean_mj_per_token": 1.0271897231340816
+  },
+  {
+   "ladder": "Rented H100 TP weak, GPUs 1/2/4/8/16 (3 reps; whole-run window)",
+   "scale": 16,
+   "n_runs": 3,
+   "mean_cluster_w": 2086.795362830936,
+   "mean_tokens_per_s": 1994412.818669013,
+   "S_P_scaled": 9.467686050777095,
+   "PIR_P": 16.846332244370693,
+   "PPSE_P": 0.5620028094804305,
+   "mean_w_per_sampled_gpu": 130.4247101769335,
+   "mean_j_per_step": 137.26331585894823,
+   "mean_mj_per_token": 1.0472359913555012
+  }
+ ]
+}

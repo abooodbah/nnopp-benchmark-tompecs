@@ -1,0 +1,72 @@
+{
+ "schema": "pvc_anchor_run_v1",
+ "config_id": "h100s3_ws_tp_1node_scale_2",
+ "repeat_id": "r01",
+ "paradigm": "tp",
+ "world_size": 2,
+ "node_count": 1,
+ "workload": {
+  "model": "TinyTransformerLM",
+  "vocab_size": 8192,
+  "hidden_size": 512,
+  "num_layers": 6,
+  "num_heads": 8,
+  "mlp_ratio": 4,
+  "seq_len": 1024,
+  "micro_batch_size": 8,
+  "global_batch_size": 16,
+  "pipeline_stages": null,
+  "pipeline_microbatches": null,
+  "warmup_steps": 5,
+  "measured_steps": 20,
+  "precision": "bf16",
+  "seed": 17,
+  "learning_rate": 0.001,
+  "activation_checkpointing": "disabled"
+ },
+ "stack": {
+  "torch_version": "2.11.0+cu128",
+  "dist_backend": "nccl",
+  "runtime_backend_detail": "torch.distributed.tensor.parallel",
+  "python": "3.12.11",
+  "hostname": "c562-005.stampede3.tacc.utexas.edu"
+ },
+ "cuda_inventory": {
+  "device_count": 4,
+  "devices": [
+   {
+    "index": 0,
+    "name": "NVIDIA H100",
+    "total_memory_bytes": 99951443968
+   },
+   {
+    "index": 1,
+    "name": "NVIDIA H100",
+    "total_memory_bytes": 99951443968
+   },
+   {
+    "index": 2,
+    "name": "NVIDIA H100",
+    "total_memory_bytes": 99951443968
+   },
+   {
+    "index": 3,
+    "name": "NVIDIA H100",
+    "total_memory_bytes": 99951443968
+   }
+  ]
+ },
+ "env": {
+  "SLURM_JOB_ID": "3373807",
+  "SLURM_JOB_NODELIST": "c562-005",
+  "SLURM_NNODES": "1",
+  "SLURMD_NODENAME": "c562-005",
+  "CCL_ROOT": "/opt/intel/oneapi/ccl/2021.11",
+  "CCL_CONFIGURATION": "cpu_gpu_dpcpp",
+  "FI_PROVIDER": "opx",
+  "TORCH_NCCL_ASYNC_ERROR_HANDLING": "1"
+ },
+ "started_at": "2026-08-05T03:24:13Z",
+ "finished_at": "2026-08-05T03:24:20Z",
+ "status": "completed"
+}

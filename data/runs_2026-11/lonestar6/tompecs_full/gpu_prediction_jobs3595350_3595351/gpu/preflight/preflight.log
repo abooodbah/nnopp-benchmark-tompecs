@@ -1,0 +1,45 @@
+== powercap 2026-11-19T10:43:40Z
+total 0
+drwxr-xr-x  2 root root 0 Nov 16 19:13 .
+drwxr-xr-x 67 root root 0 Nov 16 02:49 ..
+lrwxrwxrwx  1 root root 0 Nov 19 04:43 intel-rapl -> ../../devices/virtual/powercap/intel-rapl
+lrwxrwxrwx  1 root root 0 Nov 16 19:13 intel-rapl:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0
+lrwxrwxrwx  1 root root 0 Nov 16 19:13 intel-rapl:0:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0/intel-rapl:0:0
+lrwxrwxrwx  1 root root 0 Nov 16 19:13 intel-rapl:1 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:1
+lrwxrwxrwx  1 root root 0 Nov 16 19:13 intel-rapl:1:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:1/intel-rapl:1:0
+== cat /sys/class/powercap/intel-rapl:0/energy_uj
+56447886007
+exit=0
+== lscpu model
+Model name:          AMD EPYC 7763 64-Core Processor
+== nvidia-smi
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-6bb2536d-5714-6221-78d1-2d47b24a93b0)
+GPU 1: NVIDIA A100-PCIE-40GB (UUID: GPU-f16cb56f-aaa7-fa33-ecca-fed0c2b1c2b5)
+GPU 2: NVIDIA A100-PCIE-40GB (UUID: GPU-ddd9cd58-554e-7987-93ff-b66ca982d2de)
+	[4mGPU0	GPU1	GPU2	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	SYS	SYS	NODE	0-63	0		N/A
+GPU1	SYS	 X 	NODE	SYS	64-127	1		N/A
+GPU2	SYS	NODE	 X 	SYS	64-127	1		N/A
+NIC0	NODE	SYS	SYS	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0
+
+== 10 Hz power log check: 291 lines
+gpu 0: 97 samples, mean gap 100.2 ms, max gap 101.5 ms, gaps > 200 ms: 0
+gpu 1: 97 samples, mean gap 100.2 ms, max gap 101.3 ms, gaps > 200 ms: 0
+gpu 2: 97 samples, mean gap 100.2 ms, max gap 100.3 ms, gaps > 200 ms: 0
+== TP on 3 GPUs W-large heads 24 True hidden 1536 True MLP width 6144 True
+== TP on 3 GPUs W-xl heads 40 False hidden 2560 False MLP width 10240 False
+== W-xl FSDP2 dry run (1 + 2 steps, SYS, micro-batch 1): C,13.581098556518555,16.9921875,

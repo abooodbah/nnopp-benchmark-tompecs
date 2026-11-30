@@ -1,0 +1,43 @@
+{
+  "device_count": 4,
+  "generated_at": "2026-03-21T09:17:27Z",
+  "launcher_kind": "srun+torchrun",
+  "microbatch_count": 8,
+  "node_count": 2,
+  "paradigm": "pp",
+  "planned_stage_layout": [
+    {
+      "planned_global_ranks": [
+        0
+      ],
+      "stage_index": 0
+    },
+    {
+      "planned_global_ranks": [
+        1
+      ],
+      "stage_index": 1
+    },
+    {
+      "planned_global_ranks": [
+        2
+      ],
+      "stage_index": 2
+    },
+    {
+      "planned_global_ranks": [
+        3
+      ],
+      "stage_index": 3
+    }
+  ],
+  "runtime_backend": "deepspeed",
+  "scale_label": "SCALE-4",
+  "source_refs": {
+    "deepspeed_config": "resolved_deepspeed_config.json",
+    "stderr": "coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1/raw_runs/pp_multi_node_scale_4/trial03/logs/worker_%N_rank%t.stderr.log",
+    "stdout": "coordination/outputs/agent3_engine/telemetry/task208_tpds_observed_wave_v1/raw_runs/pp_multi_node_scale_4/trial03/logs/worker_%N_rank%t.stdout.log"
+  },
+  "stage_count": 4,
+  "status": "success"
+}

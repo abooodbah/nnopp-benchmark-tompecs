@@ -1,0 +1,90 @@
+JOB 3595350 start 2026-11-19T10:43:40Z host c301-002.ls6.tacc.utexas.edu
+RUN pf_xl_fsdp2_3g_sys_dry exit=0 151288 ms {"run_id": "pf_xl_fsdp2_3g_sys_dry", "status": "C", "steady_tok_s": 1216.1377823427185, "peak_alloc_gib": 13.58, "failure": ""}
+== powercap 2026-11-19T10:43:40Z
+total 0
+drwxr-xr-x  2 root root 0 Nov 16 19:13 .
+drwxr-xr-x 67 root root 0 Nov 16 02:49 ..
+lrwxrwxrwx  1 root root 0 Nov 19 04:43 intel-rapl -> ../../devices/virtual/powercap/intel-rapl
+lrwxrwxrwx  1 root root 0 Nov 16 19:13 intel-rapl:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0
+lrwxrwxrwx  1 root root 0 Nov 16 19:13 intel-rapl:0:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0/intel-rapl:0:0
+lrwxrwxrwx  1 root root 0 Nov 16 19:13 intel-rapl:1 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:1
+lrwxrwxrwx  1 root root 0 Nov 16 19:13 intel-rapl:1:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:1/intel-rapl:1:0
+== cat /sys/class/powercap/intel-rapl:0/energy_uj
+56447886007
+exit=0
+== lscpu model
+Model name:          AMD EPYC 7763 64-Core Processor
+== nvidia-smi
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-6bb2536d-5714-6221-78d1-2d47b24a93b0)
+GPU 1: NVIDIA A100-PCIE-40GB (UUID: GPU-f16cb56f-aaa7-fa33-ecca-fed0c2b1c2b5)
+GPU 2: NVIDIA A100-PCIE-40GB (UUID: GPU-ddd9cd58-554e-7987-93ff-b66ca982d2de)
+	[4mGPU0	GPU1	GPU2	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	SYS	SYS	NODE	0-63	0		N/A
+GPU1	SYS	 X 	NODE	SYS	64-127	1		N/A
+GPU2	SYS	NODE	 X 	SYS	64-127	1		N/A
+NIC0	NODE	SYS	SYS	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0
+
+== 10 Hz power log check: 291 lines
+gpu 0: 97 samples, mean gap 100.2 ms, max gap 101.5 ms, gaps > 200 ms: 0
+gpu 1: 97 samples, mean gap 100.2 ms, max gap 101.3 ms, gaps > 200 ms: 0
+gpu 2: 97 samples, mean gap 100.2 ms, max gap 100.3 ms, gaps > 200 ms: 0
+== TP on 3 GPUs W-large heads 24 True hidden 1536 True MLP width 6144 True
+== TP on 3 GPUs W-xl heads 40 False hidden 2560 False MLP width 10240 False
+== W-xl FSDP2 dry run (1 + 2 steps, SYS, micro-batch 1): C,13.581098556518555,16.9921875,
+RUN p1_large_ddp_3g_SYS_r01 exit=0 72602 ms {"run_id": "p1_large_ddp_3g_SYS_r01", "status": "C", "steady_tok_s": 31340.375903586144, "peak_alloc_gib": 17.36, "failure": ""}
+RUN p1_large_fsdp2_3g_SYS_r01 exit=0 105296 ms {"run_id": "p1_large_fsdp2_3g_SYS_r01", "status": "C", "steady_tok_s": 20470.845342432254, "peak_alloc_gib": 7.62, "failure": ""}
+RUN p1_large_megatron_3g_SYS_r01 exit=0 168217 ms {"run_id": "p1_large_megatron_3g_SYS_r01", "status": "C", "steady_tok_s": 12020.22382311506, "peak_alloc_gib": 21.83, "failure": ""}
+RUN p1_large_tp_3g_SYS_r01 exit=0 50452 ms {"run_id": "p1_large_tp_3g_SYS_r01", "status": "C", "steady_tok_s": 14892.49179496985, "peak_alloc_gib": 8.33, "failure": ""}
+RUN p1_large_ddp_3g_default_r01 exit=0 120974 ms {"run_id": "p1_large_ddp_3g_default_r01", "status": "N", "steady_tok_s": 3111.383369849985, "peak_alloc_gib": 17.36, "failure": ""}
+RUN p1_large_fsdp2_3g_default_r01 exit=0 116479 ms {"run_id": "p1_large_fsdp2_3g_default_r01", "status": "N", "steady_tok_s": 3865.337083423255, "peak_alloc_gib": 7.62, "failure": ""}
+RUN p1_large_megatron_3g_default_r01 exit=0 142380 ms {"run_id": "p1_large_megatron_3g_default_r01", "status": "N", "steady_tok_s": 1461.7907934352509, "peak_alloc_gib": 21.83, "failure": ""}
+RUN p1_large_tp_3g_default_r01 exit=0 66646 ms {"run_id": "p1_large_tp_3g_default_r01", "status": "N", "steady_tok_s": 2388.4865358947627, "peak_alloc_gib": 8.33, "failure": ""}
+RUN p5a_xl_fsdp2_3g_SYS_r01 exit=0 195654 ms {"run_id": "p5a_xl_fsdp2_3g_SYS_r01", "status": "C", "steady_tok_s": 1159.4612786404346, "peak_alloc_gib": 13.58, "failure": ""}
+RUN p5b_xl_fsdp2_3g_default_r01 exit=0 422315 ms {"run_id": "p5b_xl_fsdp2_3g_default_r01", "status": "N", "steady_tok_s": 147.37920671269816, "peak_alloc_gib": 13.58, "failure": ""}
+RUN p5c_xl_ddp_3g_SYS_r01 exit=1 79693 ms {"run_id": "p5c_xl_ddp_3g_SYS_r01", "status": "U", "steady_tok_s": "", "peak_alloc_gib": 38.17, "failure": "cuda_out_of_memory"}
+RUN p5a_xl_fsdp2_3g_SYS_r02 exit=0 176622 ms {"run_id": "p5a_xl_fsdp2_3g_SYS_r02", "status": "C", "steady_tok_s": 1263.648410939166, "peak_alloc_gib": 13.58, "failure": ""}
+RUN p5b_xl_fsdp2_3g_default_r02 exit=0 592760 ms {"run_id": "p5b_xl_fsdp2_3g_default_r02", "status": "N", "steady_tok_s": 104.59376628398427, "peak_alloc_gib": 13.58, "failure": ""}
+RUN p5a_xl_fsdp2_3g_SYS_r03 exit=0 224550 ms {"run_id": "p5a_xl_fsdp2_3g_SYS_r03", "status": "C", "steady_tok_s": 1211.5090559361788, "peak_alloc_gib": 13.58, "failure": ""}
+RUN p5b_xl_fsdp2_3g_default_r03 exit=0 614794 ms {"run_id": "p5b_xl_fsdp2_3g_default_r03", "status": "N", "steady_tok_s": 106.28881297266908, "peak_alloc_gib": 13.58, "failure": ""}
+RUN p5a_xl_fsdp2_3g_SYS_r04 exit=0 213663 ms {"run_id": "p5a_xl_fsdp2_3g_SYS_r04", "status": "C", "steady_tok_s": 1355.158251864211, "peak_alloc_gib": 13.58, "failure": ""}
+RUN p5a_xl_fsdp2_3g_SYS_r05 exit=0 200631 ms {"run_id": "p5a_xl_fsdp2_3g_SYS_r05", "status": "C", "steady_tok_s": 1124.363219926395, "peak_alloc_gib": 13.58, "failure": ""}
+RUN p2_large_ddp_1g_default_r01 exit=0 68158 ms {"run_id": "p2_large_ddp_1g_default_r01", "status": "N", "steady_tok_s": 20351.267729677267, "peak_alloc_gib": 14.74, "failure": ""}
+RUN p3_large_ddp_3g_SYS_r01 exit=0 98144 ms {"run_id": "p3_large_ddp_3g_SYS_r01", "status": "C", "steady_tok_s": 31306.854852225537, "peak_alloc_gib": 17.36, "failure": ""}
+RUN p4_large_ddp_3g_default_r01 exit=0 202866 ms {"run_id": "p4_large_ddp_3g_default_r01", "status": "N", "steady_tok_s": 2904.961645079265, "peak_alloc_gib": 17.36, "failure": ""}
+RUN p2_large_fsdp2_1g_default_r01 exit=0 77237 ms {"run_id": "p2_large_fsdp2_1g_default_r01", "status": "N", "steady_tok_s": 14620.19418992665, "peak_alloc_gib": 12.89, "failure": ""}
+RUN p3_large_fsdp2_3g_SYS_r01 exit=0 135967 ms {"run_id": "p3_large_fsdp2_3g_SYS_r01", "status": "C", "steady_tok_s": 20941.832236256687, "peak_alloc_gib": 7.62, "failure": ""}
+RUN p4_large_fsdp2_3g_default_r01 exit=0 133575 ms {"run_id": "p4_large_fsdp2_3g_default_r01", "status": "N", "steady_tok_s": 4697.419443310722, "peak_alloc_gib": 7.62, "failure": ""}
+RUN p2_large_megatron_1g_default_r01 exit=0 134130 ms {"run_id": "p2_large_megatron_1g_default_r01", "status": "N", "steady_tok_s": 8309.041124249934, "peak_alloc_gib": 21.83, "failure": ""}
+RUN p3_large_megatron_3g_SYS_r01 exit=0 129895 ms {"run_id": "p3_large_megatron_3g_SYS_r01", "status": "C", "steady_tok_s": 12024.057147053914, "peak_alloc_gib": 21.83, "failure": ""}
+RUN p4_large_megatron_3g_default_r01 exit=0 186607 ms {"run_id": "p4_large_megatron_3g_default_r01", "status": "N", "steady_tok_s": 1492.7286897110837, "peak_alloc_gib": 21.83, "failure": ""}
+RUN p2_large_tp_1g_default_r01 exit=0 51672 ms {"run_id": "p2_large_tp_1g_default_r01", "status": "N", "steady_tok_s": 10930.843352574951, "peak_alloc_gib": 10.69, "failure": ""}
+RUN p3_large_tp_3g_SYS_r01 exit=0 88581 ms {"run_id": "p3_large_tp_3g_SYS_r01", "status": "C", "steady_tok_s": 12808.026104018436, "peak_alloc_gib": 8.33, "failure": ""}
+RUN p4_large_tp_3g_default_r01 exit=0 88426 ms {"run_id": "p4_large_tp_3g_default_r01", "status": "N", "steady_tok_s": 2788.525289851911, "peak_alloc_gib": 8.33, "failure": ""}
+RUN p2_large_fsdp2_1g_default_r02 exit=0 100858 ms {"run_id": "p2_large_fsdp2_1g_default_r02", "status": "N", "steady_tok_s": 11377.735595665852, "peak_alloc_gib": 12.89, "failure": ""}
+RUN p3_large_fsdp2_3g_SYS_r02 exit=0 125943 ms {"run_id": "p3_large_fsdp2_3g_SYS_r02", "status": "C", "steady_tok_s": 22543.03092252339, "peak_alloc_gib": 7.62, "failure": ""}
+RUN p4_large_fsdp2_3g_default_r02 exit=0 137500 ms {"run_id": "p4_large_fsdp2_3g_default_r02", "status": "N", "steady_tok_s": 3971.436546291637, "peak_alloc_gib": 7.62, "failure": ""}
+RUN p2_large_megatron_1g_default_r02 exit=0 106994 ms {"run_id": "p2_large_megatron_1g_default_r02", "status": "N", "steady_tok_s": 8298.731353336585, "peak_alloc_gib": 21.83, "failure": ""}
+RUN p3_large_megatron_3g_SYS_r02 exit=0 133985 ms {"run_id": "p3_large_megatron_3g_SYS_r02", "status": "C", "steady_tok_s": 12004.662283047182, "peak_alloc_gib": 21.83, "failure": ""}
+RUN p4_large_megatron_3g_default_r02 exit=0 265672 ms {"run_id": "p4_large_megatron_3g_default_r02", "status": "N", "steady_tok_s": 1476.8590767261333, "peak_alloc_gib": 21.83, "failure": ""}
+RUN p2_large_tp_1g_default_r02 exit=0 90615 ms {"run_id": "p2_large_tp_1g_default_r02", "status": "N", "steady_tok_s": 10938.120767060758, "peak_alloc_gib": 10.69, "failure": ""}
+RUN p3_large_tp_3g_SYS_r02 exit=0 142336 ms {"run_id": "p3_large_tp_3g_SYS_r02", "status": "C", "steady_tok_s": 11997.818346706379, "peak_alloc_gib": 8.33, "failure": ""}
+RUN p4_large_tp_3g_default_r02 exit=0 145572 ms {"run_id": "p4_large_tp_3g_default_r02", "status": "N", "steady_tok_s": 2564.6832371179735, "peak_alloc_gib": 8.33, "failure": ""}
+RUN p2_large_ddp_1g_default_r02 exit=0 94774 ms {"run_id": "p2_large_ddp_1g_default_r02", "status": "N", "steady_tok_s": 20405.45677755301, "peak_alloc_gib": 14.74, "failure": ""}
+RUN p3_large_ddp_3g_SYS_r02 exit=0 145794 ms {"run_id": "p3_large_ddp_3g_SYS_r02", "status": "C", "steady_tok_s": 31376.13739509628, "peak_alloc_gib": 17.36, "failure": ""}
+RUN p4_large_ddp_3g_default_r02 exit=0 203648 ms {"run_id": "p4_large_ddp_3g_default_r02", "status": "N", "steady_tok_s": 3104.9859658955243, "peak_alloc_gib": 17.36, "failure": ""}
+RUN p2_large_megatron_1g_default_r03 exit=0 175295 ms {"run_id": "p2_large_megatron_1g_default_r03", "status": "N", "steady_tok_s": 8327.21612047902, "peak_alloc_gib": 21.83, "failure": ""}
+STOP before p3_large_megatron_3g_SYS_r03: needs 202s, 59s left

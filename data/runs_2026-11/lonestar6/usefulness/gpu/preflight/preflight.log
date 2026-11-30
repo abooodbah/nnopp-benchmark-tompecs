@@ -1,0 +1,28 @@
+== 2026-11-22T02:04:14Z c301-001.ls6.tacc.utexas.edu
+GPU 0: NVIDIA A100-PCIE-40GB (UUID: GPU-fa9e7095-75a8-8bcf-d6b2-9b1500bf8153)
+GPU 1: NVIDIA A100-PCIE-40GB (UUID: GPU-582a4431-f318-d4dc-6430-05ea91b35d6a)
+GPU 2: NVIDIA A100-PCIE-40GB (UUID: GPU-31d056e7-31a7-9830-3009-94b3cc1bd78d)
+	[4mGPU0	GPU1	GPU2	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	SYS	SYS	NODE	0-63	0		N/A
+GPU1	SYS	 X 	NODE	SYS	64-127	1		N/A
+GPU2	SYS	NODE	 X 	SYS	64-127	1		N/A
+NIC0	NODE	SYS	SYS	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0
+
+== code md5
+7a1c89ca0609919efb4c764634758692  /scratch/08447/<user>/nnopp-usefulness/gpu/code/h100_anchor_bench.py
+8b6e1a4b657fe573c5e44de562f9695f  /scratch/08447/<user>/nnopp-usefulness/gpu/code/nnopp_tompecs_bench.py
+2bd86625c2422811f5c6e292eb220d13  /scratch/08447/<user>/nnopp-usefulness/gpu/code/power_log.py

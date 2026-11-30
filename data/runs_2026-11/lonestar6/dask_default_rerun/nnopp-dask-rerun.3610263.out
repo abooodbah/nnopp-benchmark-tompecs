@@ -1,0 +1,46 @@
+JOB 3610263 start 2026-11-24T09:14:21Z host c302-005.ls6.tacc.utexas.edu
+harness md5 b83a411ca7bcc985e6f8543404b8a3ae
+prediction_dask_default_rerun_2026-11-24.md: OK
+utc 2026-11-24T09:14:21Z job 3610263 host c302-005.ls6.tacc.utexas.edu
+b83a411ca7bcc985e6f8543404b8a3ae  /scratch/08447/<user>/nnopp-usefulness/dask_default_rerun/code/benchmark_harness_cputime_settings.py
+CPU(s):              128
+Socket(s):           2
+NUMA node(s):        2
+Model name:          AMD EPYC 7763 64-Core Processor
+              total        used        free      shared  buff/cache   available
+Mem:            250          17         231           0           1         228
+tmpfs           126G     0  126G   0% /dev/shm
+dask 2026.8.0 distributed 2026.8.0 nprocesses_nthreads(112) = (14, 8)
+LocalCluster (self, name=None, n_workers=None, threads_per_worker=None, processes=None, loop=None, start=None, host=None, ip=None, scheduler_port=0, silence_logs=30, dashboard_address=':8787', worker_dashboard_address=None, services=None, worker_services=None, service_kwargs=None, asynchronous=False, security=None, protocol=None, blocked_handlers=None, interface=None, worker_class=None, scheduler_kwargs=None, scheduler_sync_interval=1, **worker_kwargs)
+worker-saturation 1.1 work-stealing True
+joblib 1.5.3 ray 2.58.0 sklearn 1.8.0
+RUN pre_n56_k1_dask_default a1 exit=0 status=ok e2e=11.235908408183604 t_ss=na 12618 ms
+RUN pre_n56_k1_dask_benchmark a1 exit=0 status=ok e2e=13.845994306262583 t_ss=na 15004 ms
+RUN pre_n56_k1_serial_benchmark a1 exit=0 status=ok e2e=85.43069550581276 t_ss=na 87035 ms
+RUN n168_k4_dask_default_p01 a1 exit=0 status=ok e2e=27.315445030108094 t_ss=4.029618008993566 28976 ms
+RUN n168_k4_dask_benchmark_p01 a1 exit=0 status=ok e2e=31.950439050793648 t_ss=4.63564700090016 33118 ms
+RUN n168_k4_dask_benchmark_p02 a1 exit=0 status=ok e2e=31.325223817955703 t_ss=4.618980065609018 32700 ms
+RUN n168_k4_dask_default_p02 a1 exit=0 status=ok e2e=26.62431570282206 t_ss=4.103222861420363 27896 ms
+RUN n168_k4_dask_default_p03 a1 exit=0 status=ok e2e=26.747593480162323 t_ss=4.083557466665904 27994 ms
+RUN n168_k4_dask_benchmark_p03 a1 exit=0 status=ok e2e=30.19042642088607 t_ss=4.556273261240373 31441 ms
+RUN n168_k4_dask_benchmark_p04 a1 exit=0 status=ok e2e=31.578507853206247 t_ss=4.590610478228579 33038 ms
+RUN n168_k4_dask_default_p04 a1 exit=0 status=ok e2e=27.110595469828695 t_ss=4.190054501717289 29262 ms
+RUN n168_k4_dask_default_p05 a1 exit=0 status=ok e2e=26.1600947342813 t_ss=3.900351387603829 27876 ms
+RUN n168_k4_dask_benchmark_p05 a1 exit=0 status=ok e2e=30.58954597869888 t_ss=4.516959551566591 31663 ms
+RUN n168_k4_dask_benchmark_p06 a1 exit=0 status=ok e2e=31.18036610307172 t_ss=4.589835174381733 32567 ms
+RUN n168_k4_dask_default_p06 a1 exit=0 status=ok e2e=26.334029268007725 t_ss=4.077128464976947 27589 ms
+RUN n168_k4_dask_default_p07 a1 exit=0 status=ok e2e=26.41170752607286 t_ss=4.026870718691498 27661 ms
+RUN n168_k4_dask_benchmark_p07 a1 exit=0 status=ok e2e=31.15994618460536 t_ss=4.707593018033852 32197 ms
+RUN n168_k4_dask_benchmark_p08 a1 exit=0 status=ok e2e=30.669673695694655 t_ss=4.591076030395925 31644 ms
+RUN n168_k4_dask_default_p08 a1 exit=0 status=ok e2e=25.934905886184424 t_ss=4.024970851838589 26900 ms
+RUN n168_k4_dask_default_p09 a1 exit=0 status=ok e2e=25.046444030012935 t_ss=3.9485058981614807 26222 ms
+RUN n168_k4_dask_benchmark_p09 a1 exit=0 status=ok e2e=29.875939291901886 t_ss=4.5120260260688765 30965 ms
+RUN n168_k4_dask_benchmark_p10 a1 exit=0 status=ok e2e=31.43918793508783 t_ss=4.532196243448804 32416 ms
+RUN n168_k4_dask_default_p10 a1 exit=0 status=ok e2e=25.96232169587165 t_ss=4.0078857458817465 27120 ms
+RUN n168_k4_dask_default_p11 a1 exit=0 status=ok e2e=25.240083313081414 t_ss=3.922408160753548 26525 ms
+RUN n168_k4_dask_benchmark_p11 a1 exit=0 status=ok e2e=31.526459348853678 t_ss=4.664295514579862 32632 ms
+RUN n168_k4_dask_benchmark_p12 a1 exit=0 status=ok e2e=31.141681659035385 t_ss=4.57236850913614 32587 ms
+RUN n168_k4_dask_default_p12 a1 exit=0 status=ok e2e=26.393358251079917 t_ss=4.011208492796868 27430 ms
+RUN n168_k4_serial_ref a1 exit=0 status=ok e2e=962.3361171097495 t_ss=239.14713866387805 963385 ms
+second pass (retries failed runs once) 2026-11-24T09:44:38Z
+ALL DONE 2026-11-24T09:44:38Z done_markers=28
